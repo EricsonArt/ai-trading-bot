@@ -1,24 +1,4 @@
 {
- "bb3f5ddf56": {
-  "name": "Trend spadkowy + brak momentum",
-  "source": "internet research: Bot's mistakes: ema_trend, d_ema200, r_16; arXiv research on factor portfolios and Boolean rules.",
-  "rule": "d_ema200 < -0.00106 and ema_trend < -0.00081 and r_16 < 0.00602",
-  "why": "Sygna\u0142 kupna z dodatnim momentum przy spadkowym trendzie 50/200 to klasyczny b\u0142\u0105d. Regu\u0142a wymaga spadkowego trendu i s\u0142abego kr\u00f3tkoterminowego momentum, aby odrzuci\u0107 sygna\u0142y w trendzie spadkowym.",
-  "gain": 0.0,
-  "tested_at": 1795401459108,
-  "model_version": 104,
-  "adopted": false
- },
- "c4ef9f80d5": {
-  "name": "BTC spada + alfa ujemna + niska wolumen",
-  "source": "internet research: Bot's mistakes: rel_r96, vz; CoinDesk news on BTC drops and Binance shutdown.",
-  "rule": "btc_r96 < -0.01231 and rel_r96 < -0.005 and vz < 0.8",
-  "why": "Sygna\u0142 kupna przy spadaj\u0105cym BTC i ujemnej alfie wzgl\u0119dem BTC to sygna\u0142, kt\u00f3ry bot ju\u017c \u017ale realizuje. Niska wolumen dodatkowo sugeruje brak potwierdzenia i s\u0142ab\u0105 p\u0142ynno\u015b\u0107.",
-  "gain": 0.0,
-  "tested_at": 1795401459108,
-  "model_version": 104,
-  "adopted": false
- },
  "185a871df7": {
   "name": "unikaj vz <= 0.4027",
   "source": "own mistakes (auto)",
@@ -796,6 +776,26 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1795938482827,
+  "model_version": 115,
+  "adopted": false
+ },
+ "ae1b13b2b6": {
+  "name": "Kupno na dnie dzisiejszego zakresu przy s\u0142abym Bitcoinie",
+  "source": "internet research: B\u0142\u0105d botu: btc_r96 < -0.01231 oraz r_96 < -0.005",
+  "rule": "range_pos < 0.3 and btc_r96 < -0.01231",
+  "why": "Kupno na dnie dzisiejszego zakresu (range_pos < 0.3) oznacza, \u017ce cena spad\u0142a dzi\u015b, a Bitcoin jest s\u0142aby. To sugeruje, \u017ce model kupuje na dnie, co jest ryzykowne. Dodanie filtra btc_r96 < -0.01231 eliminuje sygna\u0142y, gdy Bitcoin jest w g\u0142\u0119bokim spadku.",
+  "gain": 0.0,
+  "tested_at": 1795950235083,
+  "model_version": 115,
+  "adopted": false
+ },
+ "4e5b91c97b": {
+  "name": "Wolumen i zmienno\u015b\u0107 potwierdzaj\u0105 sygna\u0142",
+  "source": "internet research: B\u0142\u0105d botu: r_96 < -0.01231 and rel_r96 < -0.005 and vz < 0.7",
+  "rule": "vz > 0.7 and vol_ratio > 0.8 and r_96 > -0.005",
+  "why": "To przeciwie\u0144stwo poprzedniego filtra - sygna\u0142 zostaje tylko gdy wolumen i zmienno\u015b\u0107 s\u0105 wysokie (potwierdzenie), a kr\u00f3tkoterminowy zwrot jest dodatni. To eliminuje sygna\u0142y, kt\u00f3re by\u0142y generowane na niskim wolumenie i niskiej zmienno\u015bci, co by\u0142o g\u0142\u00f3wnym b\u0142\u0119dem botu.",
+  "gain": 0.0,
+  "tested_at": 1795950235083,
   "model_version": 115,
   "adopted": false
  }
