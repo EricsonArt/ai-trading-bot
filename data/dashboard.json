@@ -1,5 +1,5 @@
 {
- "generated_at": 1795899707695,
+ "generated_at": 1795916629613,
  "last_candle": 1795898700000,
  "start_ts": 1790508600000,
  "start_cash": 1000.0,
@@ -12073,7 +12073,7 @@
    {
     "name": "Konto g\u0142\u00f3wne handlowa\u0142o na papierze 90+ dni",
     "ok": false,
-    "value": "62 dni"
+    "value": "63 dni"
    },
    {
     "name": "Co najmniej 100 zamkni\u0119tych transakcji",
@@ -13867,26 +13867,28 @@
   "regime": "bear"
  },
  "brain": {
-  "created_at": 1795898849413,
-  "source": "local",
-  "model": "mimo2.6:9b",
+  "created_at": 1795916629605,
+  "source": "cloud",
+  "model": "qwen3:4b",
   "directives": {
    "risk_level": 0.2,
-   "min_confidence_adj": 0.05,
+   "min_confidence_adj": -0.02,
    "symbol_bias": {
-    "TRX": "avoid",
-    "XRP": "avoid",
-    "ETH": "avoid"
+    "TRX": "reduce",
+    "XRP": "avoid"
    },
    "regime": "bear"
   },
-  "reasoning": "Rynek jest w silnej bessie: BTC -26.9% w 30 dni, ETH -30.1%, SOL -30.8%, Fear 10 (Extreme Fear). Main straci\u0142 0.27% i ma tylko jedn\u0105 zamkni\u0119t\u0105 transakcj\u0119 (XRP -8.11%), wi\u0119c brakuje dowodu na przewag\u0119. Practice (+8.55%) pokazuje tylko 10 transakcji \u2014 za ma\u0142y pr\u00f3bek, by traktowa\u0107 to jako potwierdzenie. Wszystkie sygna\u0142y modela s\u0105 poni\u017cej progu 0.83, wi\u0119c nie ma \u017cadnego otwarcia. TRX ma 78 \u015bwiec bez zysku, XRP i ETH s\u0105 w mojej li\u015bcie unik\u00f3w. Zostaj\u0119 przy zero ryzyka.",
+  "reasoning": "Rynkowy regime to bear, bo BTC spada 30d o 26.3%, wolumen i wska\u017aniki nie daj\u0105 przewagi. Model ma nisk\u0105 pewno\u015b\u0107 (0.34) dla TRX, a XRP jest na 0.30. Risk_level 0.2 z powodu utraty 0.27% i niskiego edge w practice. Min_confidence_adj -0.02 dla bardziej ostrej kryteri\u00f3w. TRX trzeba zmniejszy\u0107, XRP unikn\u0105\u0107.",
   "new_lessons": [
-   "TRX: 78 \u015bwiec bez zysku \u2014 zero ryzyka, nie zwi\u0119kszaj ryzyka.",
-   "Practice +8.55% na 10 transakcjach \u2014 sample za ma\u0142e, edge nadal nie udowodniony.",
-   "Main -0.27% przy Fear 10 i BTC 30d -27% \u2014 zero ryzyka, nie zwi\u0119kszaj poziomu."
+   "TRX: 78 \u015bwiec bez zysku \u2014 zero ryzyka, nie zwi\u0119kszaj ryzyka",
+   "Praktyka +8.55% na 10 transakcjach \u2014 sample za ma\u0142y, edge nie udowodniony",
+   "Main -0.27% przy Fear 10 i BTC 30d -27% \u2014 zero ryzyka, nie zwi\u0119kszaj poziomu"
   ],
   "lessons": [
+   "TRX: 78 \u015bwiec bez zysku \u2014 zero ryzyka, nie zwi\u0119kszaj ryzyka",
+   "Praktyka +8.55% na 10 transakcjach \u2014 sample za ma\u0142y, edge nie udowodniony",
+   "Main -0.27% przy Fear 10 i BTC 30d -27% \u2014 zero ryzyka, nie zwi\u0119kszaj poziomu",
    "TRX: 78 \u015bwiec bez zysku \u2014 zero ryzyka, nie zwi\u0119kszaj ryzyka.",
    "Practice +8.55% na 10 transakcjach \u2014 sample za ma\u0142e, edge nadal nie udowodniony.",
    "Main -0.27% przy Fear 10 i BTC 30d -27% \u2014 zero ryzyka, nie zwi\u0119kszaj poziomu.",
@@ -13895,14 +13897,32 @@
    "Main -0.28% przy Fear 10 i BTC 30d -27% \u2014 zero ryzyka, nie zwi\u0119kszaj poziomu.",
    "TRX 70 \u015bwiec bez zysku \u2014 zero ryzyka, nie zwi\u0119kszaj ryzyka.",
    "Practice +8.45% na 10 transakcjach \u2014 sample za ma\u0142e, edge nadal nie udowodniony.",
-   "Main -0.29% przy Fear 10 i BTC 30d -27% \u2014 zero ryzyka, nie zwi\u0119kszaj poziomu.",
-   "TRX: 67 \u015bwiec bez zysku \u2014 zero ryzyka, nie zwi\u0119kszaj ryzyka.",
-   "TRX 56 \u015bwiec bez zysku \u2014 zero ryzyka, nie zwi\u0119kszaj ryzyka.",
-   "Practice +8.54% na 10 transakcjach \u2014 sample za ma\u0142e, edge nadal nie udowodniony."
+   "Main -0.29% przy Fear 10 i BTC 30d -27% \u2014 zero ryzyka, nie zwi\u0119kszaj poziomu."
   ],
-  "seconds": 12.5
+  "seconds": 171.5
  },
  "brain_journal": [
+  {
+   "created_at": 1795916629605,
+   "source": "cloud",
+   "model": "qwen3:4b",
+   "directives": {
+    "risk_level": 0.2,
+    "min_confidence_adj": -0.02,
+    "symbol_bias": {
+     "TRX": "reduce",
+     "XRP": "avoid"
+    },
+    "regime": "bear"
+   },
+   "reasoning": "Rynkowy regime to bear, bo BTC spada 30d o 26.3%, wolumen i wska\u017aniki nie daj\u0105 przewagi. Model ma nisk\u0105 pewno\u015b\u0107 (0.34) dla TRX, a XRP jest na 0.30. Risk_level 0.2 z powodu utraty 0.27% i niskiego edge w practice. Min_confidence_adj -0.02 dla bardziej ostrej kryteri\u00f3w. TRX trzeba zmniejszy\u0107, XRP unikn\u0105\u0107.",
+   "new_lessons": [
+    "TRX: 78 \u015bwiec bez zysku \u2014 zero ryzyka, nie zwi\u0119kszaj ryzyka",
+    "Praktyka +8.55% na 10 transakcjach \u2014 sample za ma\u0142y, edge nie udowodniony",
+    "Main -0.27% przy Fear 10 i BTC 30d -27% \u2014 zero ryzyka, nie zwi\u0119kszaj poziomu"
+   ],
+   "equity_at": 997.29
+  },
   {
    "created_at": 1795898849413,
    "source": "local",
@@ -14100,28 +14120,6 @@
     "Main -0.26% przy Fear 12 i BTC 30d -25.6% \u2014 zero ryzyka, nie zwi\u0119kszaj poziomu."
    ],
    "equity_at": 997.42
-  },
-  {
-   "created_at": 1795864381147,
-   "source": "local",
-   "model": "mimo2.6:9b",
-   "directives": {
-    "risk_level": 0.2,
-    "min_confidence_adj": 0.05,
-    "symbol_bias": {
-     "TRX": "avoid",
-     "ETH": "avoid",
-     "XRP": "avoid"
-    },
-    "regime": "bear"
-   },
-   "reasoning": "Rynek jest w fazie ekstremalnego strachu (Fear 12), BTC spad\u0142 25.6% w 30 dni, a wszystkie sygna\u0142y modela s\u0105 poni\u017cej progu 0.83 \u2014 brak udowodnionej przewagi w warunkach obecnych. Main straci\u0142 0.26% przy jednym zaledwie zamykanym trade'ie (XRP -8.11%), wi\u0119c utrzymuj\u0119 zero ryzyka i nie zwi\u0119kszam poziomu. Practice pokazuje +8.61% na 10 transakcjach, ale sample jest za ma\u0142e, \u017ceby uzna\u0107 edge za udowodniony, wi\u0119c nie zwi\u0119kszam min_confidence_adj poni\u017cej 0.05.",
-   "new_lessons": [
-    "TRX 40 \u015bwiec bez zysku \u2014 zero ryzyka, nie zwi\u0119kszaj ryzyka.",
-    "Practice +8.61% na 10 transakcjach \u2014 sample za ma\u0142e, edge nadal nie udowodniony.",
-    "Main -0.26% przy Fear 12 i BTC 30d -25.6% \u2014 zero ryzyka, nie zwi\u0119kszaj poziomu."
-   ],
-   "equity_at": 997.44
   }
  ],
  "clm": {
