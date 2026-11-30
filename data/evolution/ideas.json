@@ -1,24 +1,4 @@
 {
- "3ead44d95f": {
-  "name": "unikaj btc_r96 >= 0.006924",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.00692",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1795401459108,
-  "model_version": 104,
-  "adopted": false
- },
- "b1658dc0e1": {
-  "name": "unikaj btc_r96 >= 0.01463",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.01463",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1795401459108,
-  "model_version": 104,
-  "adopted": false
- },
  "1772662b7e": {
   "name": "Odrzu\u0107 sygna\u0142y w rosn\u0105cej zmienno\u015bci i spadkowym Bitcoinie",
   "source": "internet research: Bot's mistakes: losing trades average -0.0126 on r_96, -0.008 on btc_r96, and 0.0057 on atr vs 0.00655 on winning trades; vol_ratio below 0.95 means short-term volatility is rising ",
@@ -796,6 +776,26 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1795983172593,
+  "model_version": 116,
+  "adopted": false
+ },
+ "413db1e2b8": {
+  "name": "Ostro\u017cne wej\u015bcie przy niskim RSI i niskiej zmienno\u015bci",
+  "source": "internet research: Badanie 'Do Candlestick Charts Suffice?' pokazuje, \u017ce r\u0119czne wska\u017aniki techniczne nie dodaj\u0105 warto\u015bci ponad dane OHLC, a badanie 'Gated Payoff-Weighted NPM' pokazuje, \u017ce przewidywan",
+  "rule": "rsi < 0.42 and vol_ratio < 0.85 and vz < 0.62",
+  "why": "Regu\u0142a ogranicza ryzyko wej\u015bcia na bazie przesadzonego optymizmu technicznego (niski RSI) w warunkach rosn\u0105cej zmienno\u015bci (vol_ratio < 0.85) i niskiej aktywno\u015bci (vz < 0.62), co chroni przed fa\u0142szywymi odbiciami w warunkach Extreme Fear.",
+  "gain": 0.0,
+  "tested_at": 1796024515487,
+  "model_version": 116,
+  "adopted": false
+ },
+ "e0dccdede0": {
+  "name": "Odbicie BTC bez potwierdzenia obj\u0119to\u015bci",
+  "source": "internet research: Aktualna strategia wymaga btc_vol96 > 0.0024 i btc_r96 < -0.01231, ale badanie Decrypt pokazuje rekordowe outflowy ETF\u00f3w (-5,5 mld USD w November), co sugeruje presj\u0119 sprzeda\u017cy mimo",
+  "rule": "btc_r96 < -0.01231 and btc_vol96 < 0.0024 and r_96 < -0.005",
+  "why": "Regu\u0142a odrzuca sygna\u0142y odbicia BTC, gdy obj\u0119to\u015b\u0107 jest zbyt niska (btc_vol96 < 0.0024), co chroni przed fa\u0142szywymi odbiciami w warunkach rekordowych outflow\u00f3w ETF.",
+  "gain": 0.0,
+  "tested_at": 1796024515487,
   "model_version": 116,
   "adopted": false
  }
