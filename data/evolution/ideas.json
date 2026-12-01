@@ -1,34 +1,4 @@
 {
- "67f85392ba": {
-  "name": "unikaj btc_r96 >= 0.006762",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.00676",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1795446484518,
-  "model_version": 105,
-  "adopted": false
- },
- "ed98a1e6d1": {
-  "name": "unikaj r_96 >= 0.0127",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.0127",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1795446484518,
-  "model_version": 105,
-  "adopted": false
- },
- "5af675e16f": {
-  "name": "unikaj btc_r96 >= 0.01325",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.01325",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1795502310418,
-  "model_version": 106,
-  "adopted": false
- },
  "c5963bc0e1": {
   "name": "unikaj btc_r96 >= 0.006656",
   "source": "own mistakes (auto)",
@@ -798,5 +768,35 @@
   "tested_at": 1796072045926,
   "model_version": 118,
   "adopted": false
+ },
+ "60002706e0": {
+  "name": "Sygna\u0142 kupna w panice to pu\u0142apka",
+  "source": "internet research: B\u0142\u0119dy botu: btc_r96 i r_96 maj\u0105 \u015brednio u przegranych -0.00142 / -0.01042, a u wygranych -0.02138 / -0.03215; dzi\u015b Bitcoin odbi\u0142 z do\u0142ka po fa\u0142szywym alarmie kryptograficznym.",
+  "rule": "btc_r96 < -0.01231 and r_96 < -0.00081 and d_ema200 < -0.00137",
+  "why": "Bot kupuje w panice, ale panika dzi\u015b by\u0142a wywo\u0142ana teoretycznym zagro\u017ceniem, kt\u00f3re nie ma realnych skutk\u00f3w \u2014 to dok\u0142adnie przypadek, w kt\u00f3rym g\u0142\u0119boka bessa nie jest sygna\u0142em wej\u015bcia. Warunek odrzuca sygna\u0142y, gdy Bitcoin i rynek s\u0105 w g\u0142\u0119bokiej ujemnej bessie, bo to najgorszy moment dla kupna.",
+  "gain": 0.0,
+  "tested_at": 1796111018011,
+  "model_version": 118,
+  "adopted": false
+ },
+ "727792b513": {
+  "name": "Panika bez potwierdzenia trendu",
+  "source": "internet research: B\u0142\u0119dy botu: ema_trend i d_ema200 maj\u0105 \u015brednio u przegranych -0.01139 / -0.01533, a u wygranych -0.01891 / -0.02736; indeksy i z\u0142oto spadaj\u0105, a indeksy i z\u0142oto spadaj\u0105, a indeksy i z",
+  "rule": "rsi > 0.3516 and vol_ratio < 0.8963 and d_ema50 < -0.00015",
+  "why": "RSI poni\u017cej 0.3516 oznacza g\u0142\u0119bok\u0105 przecen\u0119, ale je\u015bli kr\u00f3tkoterminowa zmienno\u015b\u0107 spada i \u015brednia 50-candle jest poni\u017cej ceny, to panika jest tylko spadkiem bez potwierdzenia odwr\u00f3cenia trendu \u2014 bot kupuje w spadaj\u0105cym rynku.",
+  "gain": 0.0,
+  "tested_at": 1796111018011,
+  "model_version": 118,
+  "adopted": false
+ },
+ "927f11c81a": {
+  "name": "Panika bez potwierdzenia trendu",
+  "source": "internet research: B\u0142\u0119dy botu: btc_r96 i r_96 maj\u0105 \u015brednio u przegranych -0.00142 / -0.01042, a u wygranych -0.02138 / -0.03215; indeksy i z\u0142oto spadaj\u0105, a indeksy i z\u0142oto spadaj\u0105, a indeksy i z\u0142oto s",
+  "rule": "btc_r16 < 0.00602 and btc_r96 < -0.01231 and rel_r672 < -0.01085",
+  "why": "Bot kupuje w panice, ale panika dzi\u015b by\u0142a wywo\u0142ana teoretycznym zagro\u017ceniem, kt\u00f3re nie ma realnych skutk\u00f3w \u2014 to dok\u0142adnie przypadek, w kt\u00f3rym g\u0142\u0119boka bessa nie jest sygna\u0142em wej\u015bcia. Warunek odrzuca sygna\u0142y, gdy Bitcoin i rynek s\u0105 w g\u0142\u0119bokiej ujemnej bessie, bo to najgorszy moment dla kupna.",
+  "gain": 0.0,
+  "tested_at": 1796111018011,
+  "model_version": 118,
+  "adopted": true
  }
 }
