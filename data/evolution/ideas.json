@@ -1,34 +1,4 @@
 {
- "fc9a2c7553": {
-  "name": "unikaj btc_r96 >= 0.007268",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.00727",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1795590763801,
-  "model_version": 108,
-  "adopted": false
- },
- "4d1d42ad02": {
-  "name": "Niskie ryzyko p\u0142ynno\u015bci",
-  "source": "internet research: CoinDesk: Stablecoin Drain, ETF Outflows Leave Bitcoin 'Running on Empty'",
-  "rule": "vol_96 < 0.0035",
-  "why": "Wczoraj Bitcoin spad\u0142 o 2.5% w ci\u0105gu 24h i wolumen spad\u0142 o 96%, co sugeruje, \u017ce cena jest w stanie spadku i ryzyko p\u0142ynno\u015bci jest wysokie. Niskie ryzyko p\u0142ynno\u015bci mo\u017ce pom\u00f3c w unikni\u0119ciu b\u0142\u0119dnych sygna\u0142\u00f3w z botem, kt\u00f3re cz\u0119sto wyst\u0119puj\u0105 w sytuacjach spadku wolumenu.",
-  "gain": 0.0,
-  "tested_at": 1795635357720,
-  "model_version": 109,
-  "adopted": false
- },
- "be42ac8a0f": {
-  "name": "Stabilno\u015b\u0107 cenowa w kr\u00f3tkim terminie",
-  "source": "internet research: CoinDesk: Bitcoin Short-Term Holders Send $3.6 Billion in BTC to Exchanges at a Loss",
-  "rule": "btc_r96 > -0.01231",
-  "why": "Wczoraj Bitcoin spad\u0142 o 2.5% w ci\u0105gu 24h i wolumen spad\u0142 o 96%, co sugeruje, \u017ce cena jest w stanie spadku i ryzyko p\u0142ynno\u015bci jest wysokie. Stabilno\u015b\u0107 cenowa w kr\u00f3tkim terminie mo\u017ce pom\u00f3c w unikni\u0119ciu b\u0142\u0119dnych sygna\u0142\u00f3w z botem, kt\u00f3re cz\u0119sto wyst\u0119puj\u0105 w sytuacjach spadku wolumenu.",
-  "gain": 0.0,
-  "tested_at": 1795635357720,
-  "model_version": 109,
-  "adopted": false
- },
  "3fd2111a48": {
   "name": "unikaj r_96 >= 0.005383",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1796204360588,
+  "model_version": 120,
+  "adopted": false
+ },
+ "9516af3a11": {
+  "name": "Odrzu\u0107 sygna\u0142y kupna w rosn\u0105cej zmienno\u015bci",
+  "source": "internet research: Badanie arXiv pokazuje, \u017ce kr\u00f3tkoterminowe sygna\u0142y momentum nie przewidywaj\u0105 weekendowego ruchu; dane b\u0142\u0119d\u00f3w bota pokazuj\u0105, \u017ce sygna\u0142y z negatywnym r_96 i r_16 systematycznie trac\u0105.",
+  "rule": "r_96 < -0.005 and vol_ratio > 1 and r_16 < 0.005",
+  "why": "Kombinacja spadkowego momentum 24h, rosn\u0105cej zmienno\u015bci i s\u0142abego momentum 4h oznacza, \u017ce model kupuje w d\u00f3\u0142 w warunkach rosn\u0105cej niepewno\u015bci \u2014 dok\u0142adnie profil, w kt\u00f3rym bot traci najwi\u0119cej.",
+  "gain": 0.0,
+  "tested_at": 1796239118560,
+  "model_version": 120,
+  "adopted": false
+ },
+ "559b1c05ee": {
+  "name": "Wymu\u015b potwierdzenie trendu przed zakupem",
+  "source": "internet research: Dane b\u0142\u0119d\u00f3w bota pokazuj\u0105, \u017ce sygna\u0142y z negatywnym d_ema200, d_ema50 i ema_trend trac\u0105; badanie arXiv pokazuje, \u017ce popularne skrypty techniczne nie s\u0105 przewidywalne.",
+  "rule": "d_ema200 < -0.001 and d_ema50 < -0.00015 and ema_trend < -0.001",
+  "why": "Bot kupuje w trendzie spadkowym, co jest przeciwne logice trend-followingu. Wym\u00f3g potwierdzenia trendu (EMA 50 i 200) eliminuje sygna\u0142y kupna w d\u00f3\u0142.",
+  "gain": 0.0,
+  "tested_at": 1796239118560,
+  "model_version": 120,
+  "adopted": false
+ },
+ "c741e2904f": {
+  "name": "Odrzu\u0107 sygna\u0142y kupna w panice i niskiej p\u0142ynno\u015bci",
+  "source": "internet research: Dane b\u0142\u0119d\u00f3w bota pokazuj\u0105, \u017ce sygna\u0142y z negatywnym r_96 trac\u0105; dane rynkowe pokazuj\u0105, \u017ce BTC jest w Extreme Fear, a badania pokazuj\u0105, \u017ce flow nie przewidywa ruchu.",
+  "rule": "bb < -0.5 and r_96 < -0.005 and vz < 0.7",
+  "why": "Kupno w panice (BB poni\u017cej dolnej po\u0142owy pasma, negatywne momentum) przy niskiej wolumenie sugeruje, \u017ce model kupuje w dnie bez potwierdzenia p\u0142ynno\u015bci \u2014 klasyczny b\u0142\u0105d w warunkach ekstremalnego strachu.",
+  "gain": 0.0,
+  "tested_at": 1796239118560,
   "model_version": 120,
   "adopted": false
  }
