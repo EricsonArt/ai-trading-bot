@@ -1,24 +1,4 @@
 {
- "71afb5b4ac": {
-  "name": "Wysoka volatylno\u015b\u0107 Bitcoin",
-  "source": "internet research: CoinDesk, Cointelegraph",
-  "rule": "btc_vol96 > 0.003",
-  "why": "W ostatnich 24 godzinach Bitcoin spad\u0142 poni\u017cej $70,000, a liquidacje przekroczy\u0142y $1,6 miliarda. Bot straci\u0142 wi\u0119cej przy zyskach ni\u017c przy stratach, co sugeruje, \u017ce wysoka volatylno\u015b\u0107 (btc_vol96 > 0.003) jest kluczowa dla unikni\u0119cia b\u0142\u0119dnych sygna\u0142\u00f3w.",
-  "gain": 0.0,
-  "tested_at": 1795723765326,
-  "model_version": 111,
-  "adopted": false
- },
- "78f0c38e41": {
-  "name": "Niski rynkowy trend",
-  "source": "internet research: CoinDesk, bot's mistakes",
-  "rule": "d_ema200 < -0.001",
-  "why": "Analiza b\u0142\u0119d\u00f3w botu pokazuje, \u017ce straty wyst\u0119puj\u0105 w sytuacjach, gdy Bitcoin spada poni\u017cej 200-dniowego \u015bredniego (d_ema200 < -0.001). To zgodne z ostatnimi danymi z CoinDesk, kt\u00f3re wskazuj\u0105 na spadek w cenie BTC.",
-  "gain": 0.0,
-  "tested_at": 1795723765326,
-  "model_version": 111,
-  "adopted": false
- },
  "14074cf017": {
   "name": "unikaj btc_r96 >= 0.01447",
   "source": "own mistakes (auto)",
@@ -796,6 +776,26 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1796283718055,
+  "model_version": 121,
+  "adopted": false
+ },
+ "d4db9994bc": {
+  "name": "Odrzu\u0107 sygna\u0142y w oknie paniki",
+  "source": "internet research: Bot traci na sygna\u0142ach, gdy BTC spada 24h i rynek jest ju\u017c w panice, wi\u0119c nowe filtry powinny odrzuca\u0107 sygna\u0142y w oknie paniki, a nie je wzmocnia\u0107.",
+  "rule": "r_96 < -0.005 and r_16 < 0.002 and btc_r16 < 0.002",
+  "why": "W ostatnich dniach BTC spad\u0142 o ponad 11-15%, a indeks strachu wskazuje na ekstremalny l\u0119k. Sygna\u0142y kupna generowane w tym oknie paniki s\u0105 najniebezpieczniejsze, poniewa\u017c rynek ju\u017c w pe\u0142ni wyprzeda\u0142 si\u0119 i ka\u017cdy nowy sygna\u0142 kupna jest \u0142apczywy. Filtr odrzuca sygna\u0142y, gdy BTC spad\u0142 24h i kr\u00f3tkoterminow",
+  "gain": 0.0,
+  "tested_at": 1796312922071,
+  "model_version": 121,
+  "adopted": false
+ },
+ "78e3a79446": {
+  "name": "Odrzu\u0107 sygna\u0142y w oknie paniki",
+  "source": "internet research: Bot traci na sygna\u0142ach, gdy BTC spada 24h i rynek jest ju\u017c w panice, wi\u0119c nowe filtry powinny odrzuca\u0107 sygna\u0142y w oknie paniki, a nie je wzmocnia\u0107.",
+  "rule": "r_96 < -0.005 and rel_r96 < -0.005 and btc_r16 < 0.002",
+  "why": "W ostatnich dniach BTC spad\u0142 o ponad 11-15%, a indeks strachu wskazuje na ekstremalny l\u0119k. Sygna\u0142y kupna generowane w tym oknie paniki s\u0105 najniebezpieczniejsze, poniewa\u017c rynek ju\u017c w pe\u0142ni wyprzeda\u0142 si\u0119 i ka\u017cdy nowy sygna\u0142 kupna jest \u0142apczywy. Filtr odrzuca sygna\u0142y, gdy BTC spad\u0142 24h i kr\u00f3tkoterminow",
+  "gain": 0.0,
+  "tested_at": 1796312922071,
   "model_version": 121,
   "adopted": false
  }
