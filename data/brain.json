@@ -1,11 +1,11 @@
 {
- "created_at": 1796308690899,
+ "created_at": 1796312342982,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 5.9,
+ "seconds": 3.7,
  "directives": {
   "risk_level": 0.2,
-  "min_confidence_adj": 0.1,
+  "min_confidence_adj": 0.04,
   "symbol_bias": {
    "TRX": "reduce",
    "BTC": "avoid",
@@ -14,13 +14,16 @@
   },
   "regime": "bear"
  },
- "reasoning": "Rynek jest w panice (Fear & Greed 12), BTC spad\u0142 31.4% w 30 dni, a main straci\u0142 2/2 transakcje. Practice +6.91% na 10 transakcjach to sample za ma\u0142y, edge nadal nie udowodniony. Model kupuje w d\u00f3\u0142 w warunkach spadkowego momentum \u2014 filtry powinny to wyklucza\u0107.",
+ "reasoning": "Rynek jest w panice: BTC -11.5% w 24h, Fear & Greed 13 (Extreme Fear), wszystkie aktywa spadaj\u0105. Main straci\u0142 2/2 transakcje (BTC, TRX) przy wysokim confidence 0.83/0.84 \u2014 zero edge. Champion ma edge False na 28 transakcjach, wi\u0119c nie zwi\u0119kszaj ryzyka. Model kupuje w d\u00f3\u0142 w warunkach spadkowego momentum, wi\u0119c nowe filtry powinny odrzuca\u0107 sygna\u0142y w oknie paniki. TRX ma 2 strata z 2 na main i practice \u2014 zero edge, unikaj do odzyskania strat. BTC, ETH i SOL maj\u0105 najgorsze dane (24h -11.5%, -8.8%, -10.6%) i najwy\u017csz\u0105 zmienno\u015b\u0107, wi\u0119c je unikaj.",
  "new_lessons": [
-  "Main 2/2 strata, -0.45% przy Fear & Greed 12 \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
-  "Practice +6.91% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodiony.",
-  "Model kupuje w d\u00f3\u0142 w warunkach spadkowego momentum \u2014 filtry powinny to wyklucza\u0107."
+  "Main 2/2 strata na BTC i TRX \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
+  "Momentum spadkowe + Fear & Greed 13: model kupuje w d\u00f3\u0142, filtry musz\u0105 to wyklucza\u0107.",
+  "Champion edge False (28 trades, avg +4.20%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka."
  ],
  "lessons": [
+  "Main 2/2 strata na BTC i TRX \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
+  "Momentum spadkowe + Fear & Greed 13: model kupuje w d\u00f3\u0142, filtry musz\u0105 to wyklucza\u0107.",
+  "Champion edge False (28 trades, avg +4.20%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
   "Main 2/2 strata, -0.45% przy Fear & Greed 12 \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
   "Practice +6.91% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodiony.",
   "Model kupuje w d\u00f3\u0142 w warunkach spadkowego momentum \u2014 filtry powinny to wyklucza\u0107.",
@@ -29,10 +32,7 @@
   "XRP -8.11% na main przy 0.83 \u2014 zero edge, unikaj do odzyskania strat.",
   "Practice +5.43% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony.",
   "TRX: 2 strata z 2 na main i practice \u2014 zero edge, unikaj do odzyskania strat.",
-  "Momentum spadkowe + Fear & Greed 12: model kupuje w d\u00f3\u0142, filtry musz\u0105 to wyklucza\u0107.",
-  "TRX straci\u0142 na main i practice \u2014 zero edge, unikaj do odzyskania strat.",
-  "Main 2/2 strata, -0.45% \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
-  "Practice +8.78% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony."
+  "Momentum spadkowe + Fear & Greed 12: model kupuje w d\u00f3\u0142, filtry musz\u0105 to wyklucza\u0107."
  ],
  "equity_at": 995.52
 }
