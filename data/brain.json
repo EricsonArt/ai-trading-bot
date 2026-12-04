@@ -1,40 +1,37 @@
 {
- "created_at": 1796378875684,
+ "created_at": 1796386137522,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 5.3,
+ "seconds": 3.0,
  "directives": {
   "risk_level": 0.2,
-  "min_confidence_adj": 0.05,
+  "min_confidence_adj": 0.1,
   "symbol_bias": {
-   "DOGE": "reduce",
-   "SOL": "reduce",
-   "BNB": "reduce",
    "BTC": "avoid",
    "ETH": "avoid",
-   "LTC": "avoid"
+   "SOL": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Rynek jest w panice: BTC spad\u0142 9.7% w 24h, a Fear & Greed wynosi 13. Main straci\u0142 2/2 transakcje (-0.45%), wi\u0119c model nie ma udowodnionego edge. Practice +6.93% na 10 transakcjach to za ma\u0142y pr\u00f3bk\u0119, \u017ceby zwi\u0119ksza\u0107 ryzyko. Dlatego obni\u017cam ryzyko i blokuj\u0119 spadkowe symbole.",
+ "reasoning": "Rynek jest w g\u0142\u0119bokiej panice: Fear & Greed 6, BTC spad\u0142 34.8% w 30 dni, a wszystkie symbole maj\u0105 ujemne momentum. Main straci\u0142 2/2 transakcje (-0.45%), co oznacza zero edge. Practice +6.93% na 10 transakcjach to za ma\u0142y pr\u00f3bk\u0119, \u017ceby uzna\u0107 edge za udowodniony. Wszystkie sygna\u0142y modela s\u0105 poni\u017cej progu 0.83, wi\u0119c nie ma sensu zwi\u0119ksza\u0107 ryzyka.",
  "new_lessons": [
-  "Rynek w panice (Fear & Greed 13, BTC -9.7% 24h) \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
-  "Main 2/2 strata (-0.45%) przy Fear & Greed 13 \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
+  "Main 2/2 strata przy Fear & Greed 6 \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
+  "Model kupuje w d\u00f3\u0142 w warunkach spadkowego momentum \u2014 filtry powinny to wyklucza\u0107.",
   "Practice +6.93% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodiony."
  ],
  "lessons": [
+  "Main 2/2 strata przy Fear & Greed 6 \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
+  "Model kupuje w d\u00f3\u0142 w warunkach spadkowego momentum \u2014 filtry powinny to wyklucza\u0107.",
+  "Practice +6.93% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodiony.",
   "Rynek w panice (Fear & Greed 13, BTC -9.7% 24h) \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
   "Main 2/2 strata (-0.45%) przy Fear & Greed 13 \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
-  "Practice +6.93% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodiony.",
   "Main 2/2 strata, -0.45% przy Fear & Greed 13 \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
   "Rynek w panice (Fear & Greed 13) \u2014 filtry musz\u0105 odrzuca\u0107 sygna\u0142y w spadkowych warunkach.",
   "Model nie ma edge dla maina, nie zwi\u0119kszaj ryzyka po 2 stratach.",
   "Przyk\u0142ad: BTC spad\u0142 11.5% w 24h, model nie dzia\u0142a w takich warunkach.",
   "Main 2/2 strata na BTC i TRX \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
   "Momentum spadkowe + Fear & Greed 13: model kupuje w d\u00f3\u0142, filtry musz\u0105 to wyklucza\u0107.",
-  "Practice +6.93% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony.",
-  "Model kupuje w d\u00f3\u0142 w warunkach spadkowego momentum \u2014 filtry powinny to wyklucza\u0107.",
-  "Champion edge False (28 trades, avg +4.20%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka."
+  "Practice +6.93% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony."
  ],
  "equity_at": 995.52
 }
