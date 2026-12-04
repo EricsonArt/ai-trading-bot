@@ -1,34 +1,4 @@
 {
- "d6a15b5ae8": {
-  "name": "unikaj btc_r96 >= 0.01751",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.01751",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1795832405527,
-  "model_version": 113,
-  "adopted": false
- },
- "3f505230cb": {
-  "name": "unikaj r_96 >= 0.003515",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.00352",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1795832405527,
-  "model_version": 113,
-  "adopted": false
- },
- "c51fcb6c37": {
-  "name": "unikaj btc_r96 >= 0.006318",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.00632",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1795877063910,
-  "model_version": 114,
-  "adopted": false
- },
  "8656053cda": {
   "name": "unikaj btc_r96 >= 0.01444",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1796372361626,
+  "model_version": 123,
+  "adopted": false
+ },
+ "ea8bf7af4b": {
+  "name": "Oczekuj na odzysk, nie kupuj w panice",
+  "source": "internet research: Bot traci\u0142, gdy sygna\u0142 pojawia\u0142 si\u0119 przy g\u0142\u0119bokim spadku 24h (btc_r96, r_96, btc_r16) \u2014 dzi\u015b BTC spad\u0142 4,3% i testuje 50K.",
+  "rule": "r_96 > -0.004 and r_16 > -0.002 and btc_r16 > -0.002",
+  "why": "Warunek odrzuca sygna\u0142y generowane w fazie paniki, gdy kr\u00f3tkoterminowy odzysk jest jeszcze nieistotny. W dzisiejszej scenariuszu (OpenAI poni\u017cej celu, dolar powy\u017cej 105) kupno na dnie bez potwierdzenia odzysku to dok\u0142adnie b\u0142\u0105d, kt\u00f3ry bot pope\u0142nia\u0142.",
+  "gain": 0.0,
+  "tested_at": 1796387197729,
+  "model_version": 123,
+  "adopted": false
+ },
+ "bb31787968": {
+  "name": "Wymagaj potwierdzenia trendu i spadku zmienno\u015bci",
+  "source": "internet research: Losing trades: d_ema200, ema_trend, vol_ratio \u2014 bot kupowa\u0142 w trendzie spadkowym przy rosn\u0105cej zmienno\u015bci.",
+  "rule": "d_ema200 > -0.002 and ema_trend > -0.001 and vol_ratio < 1",
+  "why": "Warunek odrzuca sygna\u0142y w fazie spadkowej trendu (d_ema200 ujemne, ema_trend ujemne) i przy rosn\u0105cej zmienno\u015bci (vol_ratio > 1), co by\u0142o cz\u0119stym b\u0142\u0119dem botu. Dzi\u015b BTC jest pod presj\u0105 AI i dolaru, wi\u0119c kupno bez odwr\u00f3cenia trendu by\u0142oby ryzykowne.",
+  "gain": 0.0,
+  "tested_at": 1796387197729,
+  "model_version": 123,
+  "adopted": false
+ },
+ "ab74de2c13": {
+  "name": "Wymagaj potwierdzenia wolumenem i odzyskiem",
+  "source": "internet research: Losing trades: vz, r_4, r_8 \u2014 bot kupowa\u0142 na niskim wolumenie przy negatywnym kr\u00f3tkoterminowym odzysku.",
+  "rule": "vz > 0.8 and r_4 > 0.001 and r_8 > 0.001",
+  "why": "Warunek odrzuca sygna\u0142y przy s\u0142abym wolumenie (vz < 0.8) i bez kr\u00f3tkoterminowego odzysku (r_4, r_8 ujemne), co by\u0142o cz\u0119stym b\u0142\u0119dem botu. Dzi\u015b panika na rynku AI i kryptografii postkwantowej mo\u017ce wywo\u0142a\u0107 fa\u0142szywy odzysk bez realnego wsparcia.",
+  "gain": 0.0,
+  "tested_at": 1796387197729,
   "model_version": 123,
   "adopted": false
  }
