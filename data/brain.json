@@ -1,11 +1,11 @@
 {
- "created_at": 1796481372588,
+ "created_at": 1796484950111,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 53.2,
+ "seconds": 9.4,
  "directives": {
   "risk_level": 0.2,
-  "min_confidence_adj": -0.02,
+  "min_confidence_adj": 0.02,
   "symbol_bias": {
    "BTC": "avoid",
    "ETH": "avoid",
@@ -13,15 +13,17 @@
   },
   "regime": "bear"
  },
- "reasoning": "Rynek jest w ekstremalnym strachu (Fear & Greed 9), wszystkie aktywa spadaj\u0105 16-23% w 24h. Main straci\u0142 2/2 transakcje, practice +4.10% na 10 transakcjach \u2014 sample za ma\u0142e, edge nie udowodniony. Model ma proven edge: False, wi\u0119c zero risk.",
+ "reasoning": "Rynek jest w ekstremalnym strachu (Fear & Greed 9), BTC spad\u0142 o 47.4% w 30 dni, a wszystkie 12 symboli maj\u0105 negatywne trendy. Main straci\u0142 2/2 transakcje, praktyczny rachunek ma tylko +2.81% na 10 transakcjach \u2014 sample za ma\u0142y na udowodnienie edge. Model ma proven edge: False, a jego sygna\u0142y blokowane s\u0105 przez learned rule rel_r672 < -0.01085. Redukuj\u0119 ryzyko do 0.2 i podnosz\u0119 pr\u00f3g wej\u015bcia o 0.02.",
  "new_lessons": [
-  "Main 2/2 strata, practice +4.10% na 10 \u2014 edge nie udowodniony, zero risk",
+  "Main 2/2 strata przy Fear & Greed 9 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Model kupuje w spadkowym momentum \u2014 filtry powinny to wyklucza\u0107",
-  "Rynek w ekstremalnym strachu (Fear & Greed 9) \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
+  "Practice +2.81% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodiony"
  ],
  "lessons": [
-  "Main 2/2 strata, practice +4.10% na 10 \u2014 edge nie udowodniony, zero risk",
+  "Main 2/2 strata przy Fear & Greed 9 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Model kupuje w spadkowym momentum \u2014 filtry powinny to wyklucza\u0107",
+  "Practice +2.81% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodiony",
+  "Main 2/2 strata, practice +4.10% na 10 \u2014 edge nie udowodniony, zero risk",
   "Rynek w ekstremalnym strachu (Fear & Greed 9) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Main 2/2 strata (-0.45%) przy Fear & Greed 9 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Practice +3.35% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodiony",
@@ -29,9 +31,7 @@
   "Spadek BTC poni\u017cej $42 tys. \u2014 filtry powinny blokowa\u0107 sygna\u0142y",
   "Rynek w panice (Fear & Greed 6) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Model nie ma edge dla maina, nie zwi\u0119kszaj ryzyka po 2 stratach",
-  "Wolumen i zmienno\u015b\u0107 kluczowe \u2014 sygna\u0142y w spadkowym momentum powinny by\u0107 odrzucone",
-  "Main 2/2 strata przy Fear & Greed 6 \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
-  "Model kupuje w spadkowym momentum \u2014 filtry powinny to wyklucza\u0107."
+  "Wolumen i zmienno\u015b\u0107 kluczowe \u2014 sygna\u0142y w spadkowym momentum powinny by\u0107 odrzucone"
  ],
  "equity_at": 995.52
 }
