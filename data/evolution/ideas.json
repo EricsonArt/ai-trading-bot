@@ -1,34 +1,4 @@
 {
- "3b989e4ff2": {
-  "name": "unikaj btc_r96 >= 0.007221",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.00722",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1795983172593,
-  "model_version": 116,
-  "adopted": false
- },
- "16f6809288": {
-  "name": "unikaj btc_r96 >= 0.007392",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.00739",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1796027770622,
-  "model_version": 117,
-  "adopted": false
- },
- "7a64515e17": {
-  "name": "unikaj btc_r96 >= 0.01567",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.01567",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1796027770622,
-  "model_version": 117,
-  "adopted": false
- },
  "65ed35d235": {
   "name": "unikaj r_96 >= 0.003937",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1796525538544,
+  "model_version": 126,
+  "adopted": false
+ },
+ "cee53b4734": {
+  "name": "RSI + kr\u00f3tki trend",
+  "source": "internet research: Babypips: dlaczego wykres zawsze wygl\u0105da oczywisty po fakcie; badania LLM: modele extrapoluj\u0105 trend, ale kr\u00f3tkie zwroty nie s\u0105 przewidywalne",
+  "rule": "rsi < 0.35 and r_96 < -0.01231 and vz < 0.7",
+  "why": "RSI poni\u017cej 0.35 oznacza silne przecenienie, ale w warunkach ekstremalnego strachu (Fear & Greed = 8) mo\u017ce to by\u0107 dno, a nie sygna\u0142 do kupna. Do tego potrzebne s\u0105 potwierdzenia: kr\u00f3tki trend (r_96 < -0.01231) i niski wolumen (vz < 0.7), co sugeruje brak potwierdzenia przez rynek.",
+  "gain": 0.0,
+  "tested_at": 1796539412993,
+  "model_version": 126,
+  "adopted": false
+ },
+ "a35739df6e": {
+  "name": "Konflikt kr\u00f3tki vs. 24h",
+  "source": "internet research: Badanie LLM: modele prognozuj\u0105 trend, ale kr\u00f3tkie zwroty nie s\u0105 przewidywalne; b\u0142\u0119dy botu: r_96 < -0.005 i rel_r96 < -0.005",
+  "rule": "r_96 < -0.01231 and rel_r96 < -0.005 and btc_r16 < 0.002",
+  "why": "Konflikt mi\u0119dzy kr\u00f3tkim horyzontem (r_96 < -0.01231) a d\u0142ugim (rel_r96 < -0.005) sugeruje, \u017ce kr\u00f3tkie spadki s\u0105 nieprzewidywalne i mog\u0105 by\u0107 wynikiem szumu. Do tego potrzebne jest potwierdzenie, \u017ce Bitcoin te\u017c spada (btc_r16 < 0.002), co ogranicza ryzyko fa\u0142szywego sygna\u0142u.",
+  "gain": 0.0,
+  "tested_at": 1796539412993,
+  "model_version": 126,
+  "adopted": false
+ },
+ "d177cb28a3": {
+  "name": "Kr\u00f3tki trend + d\u0142ugi trend",
+  "source": "internet research: Badanie LLM: modele prognozuj\u0105 trend, ale kr\u00f3tkie zwroty nie s\u0105 przewidywalne; b\u0142\u0119dy botu: d_ema200 > -0.002 i vol_ratio < 1",
+  "rule": "r_96 < -0.01231 and d_ema200 < -0.002 and vol_ratio < 1",
+  "why": "Kr\u00f3tki trend (r_96 < -0.01231) w po\u0142\u0105czeniu z d\u0142ugim trendem (d_ema200 < -0.002) sugeruje, \u017ce spadki s\u0105 potwierdzone przez rynek. Do tego potrzebne jest potwierdzenie, \u017ce vol_ratio < 1, co ogranicza ryzyko fa\u0142szywego sygna\u0142u.",
+  "gain": 0.0,
+  "tested_at": 1796539412993,
   "model_version": 126,
   "adopted": false
  }
