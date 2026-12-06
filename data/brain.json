@@ -1,39 +1,38 @@
 {
- "created_at": 1796555987873,
+ "created_at": 1796559621937,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 12.0,
+ "seconds": 7.8,
  "directives": {
   "risk_level": 0.2,
   "min_confidence_adj": -0.02,
   "symbol_bias": {
    "LTC": "reduce",
-   "TRX": "reduce",
    "BTC": "avoid",
    "ETH": "avoid",
    "XRP": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Rynek jest w ekstremalnym strachu (F&G 8), BTC spad\u0142 o 41.2% w 30 dni, a main straci\u0142 0.45% na dw\u00f3ch transakcjach \u2014 zero edge. Practice pokazuje +4.97%, ale na tylko 10 transakcjach, wi\u0119c sample jest za ma\u0142e, by uzna\u0107 edge. Wszystkie sygna\u0142y modela s\u0105 poni\u017cej progu 0.84, wi\u0119c nie ma podstaw do zwi\u0119kszania ryzyka.",
+ "reasoning": "Rynek jest w ekstremalnym strachu (Fear & Greed 8), a main straci\u0142 2/2 transakcje (-0.45%). Model ma udowodniony edge tylko na danych treningowych (38 trades, avg +4.17%/trade), ale na danych unseen (769 trades) win rate to 48% i avg +0.10%/trade vs always-buy -0.48%/trade \u2014 to nie jest udowodniony edge. Practice account (+5.04%) ma tylko 10 transakcji, wi\u0119c sample za ma\u0142y. Wszystkie symbole maj\u0105 nisk\u0105 pewno\u015b\u0107 (BTC 0.74, ETH 0.22, XRP 0.39), wi\u0119c minimalna pewno\u015b\u0107 zostaje na poziomie 0.76. BTC, ETH i XRP s\u0105 do unikni\u0119cia ze wzgl\u0119du na nisk\u0105 pewno\u015b\u0107 i s\u0142abe dane.",
  "new_lessons": [
-  "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-  "Practice +4.97% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
-  "Rynek w ekstremalnym strachu (F&G 8) \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
+  "Main 2/2 strata (-0.45%) przy F&G 8 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
+  "Practice +5.04% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
+  "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
  ],
  "lessons": [
+  "Main 2/2 strata (-0.45%) przy F&G 8 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
+  "Practice +5.04% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
+  "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Practice +4.97% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
   "Rynek w ekstremalnym strachu (F&G 8) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-  "Main 2/2 strata (-0.45%) przy F&G 8 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Practice +4.81% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
-  "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Practice +4.42% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodiony",
   "Practice +4.57% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodiony",
   "Main 2/2 strata (-0.45%) przy Fear & Greed 8 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Practice +4.40% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodiony",
-  "Model nie ma edge dla maina, 2 straty po 0.45% \u2014 redukcja ryzyka",
-  "Practice +4.17% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony"
+  "Model nie ma edge dla maina, 2 straty po 0.45% \u2014 redukcja ryzyka"
  ],
  "equity_at": 995.52
 }
