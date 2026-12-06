@@ -1,9 +1,9 @@
 {
- "generated_at": 1796539413616,
- "last_candle": 1796537700000,
+ "generated_at": 1796540866971,
+ "last_candle": 1796539500000,
  "start_ts": 1790508600000,
  "start_cash": 1000.0,
- "benchmark_return": -0.48229,
+ "benchmark_return": -0.48619,
  "series": [
   [
    1790508600000,
@@ -10056,10 +10056,16 @@
    1044.04
   ],
   [
-   1796537700000,
+   1796538600000,
    995.52,
-   517.71,
-   1043.28
+   515.31,
+   1043.41
+  ],
+  [
+   1796539500000,
+   995.52,
+   513.81,
+   1043.97
   ]
  ],
  "main": {
@@ -10176,7 +10182,7 @@
    {
     "name": "Lepiej ni\u017c samo trzymanie BTC",
     "ok": true,
-    "value": "+47.8 pkt"
+    "value": "+48.2 pkt"
    },
    {
     "name": "Najwi\u0119kszy spadek mniejszy ni\u017c 20%",
@@ -10223,8 +10229,8 @@
     "origin": "mutation: threshold"
    },
    "joined": 1795728600000,
-   "equity": 961.67,
-   "return": -0.038327333628359384,
+   "equity": 962.14,
+   "return": -0.03785581880859623,
    "trades": 2,
    "avg": -0.031310000000000004,
    "win_rate": 0.0,
@@ -10324,8 +10330,8 @@
     "origin": "mutation: sl"
    },
    "joined": 1791184500000,
-   "equity": 1043.23,
-   "return": 0.04322753367870069,
+   "equity": 1044.44,
+   "return": 0.044442074582747404,
    "trades": 32,
    "avg": 0.012235937499999999,
    "win_rate": 0.5,
@@ -10468,6 +10474,53 @@
    ]
   },
   {
+   "id": "f89b5b513e",
+   "role": "challenger",
+   "recipe": {
+    "style": "position",
+    "threshold": 0.78,
+    "tp": 2.4,
+    "sl": 2.2,
+    "hold": 1.5,
+    "size": 0.25,
+    "rules": [
+     {
+      "feature": "btc_vol96",
+      "op": ">",
+      "value": 0.0024
+     },
+     {
+      "feature": "btc_r96",
+      "op": "<",
+      "value": -0.01231
+     },
+     {
+      "feature": "rel_r672",
+      "op": "<",
+      "value": 0.01309
+     },
+     {
+      "feature": "rsi",
+      "op": "<",
+      "value": 0.50028
+     }
+    ],
+    "id": "f89b5b513e",
+    "parent": "72d6955566",
+    "origin": "mutation: sl"
+   },
+   "joined": 1796537700000,
+   "equity": 1000.42,
+   "return": 0.0004175647887412204,
+   "trades": 0,
+   "avg": 0.0,
+   "win_rate": 0.0,
+   "open": [
+    "LTC"
+   ],
+   "recent": []
+  },
+  {
    "id": "8bc554392e",
    "role": "challenger",
    "recipe": {
@@ -10601,80 +10654,35 @@
    "win_rate": 0.0,
    "open": [],
    "recent": []
-  },
-  {
-   "id": "f89b5b513e",
-   "role": "challenger",
-   "recipe": {
-    "style": "position",
-    "threshold": 0.78,
-    "tp": 2.4,
-    "sl": 2.2,
-    "hold": 1.5,
-    "size": 0.25,
-    "rules": [
-     {
-      "feature": "btc_vol96",
-      "op": ">",
-      "value": 0.0024
-     },
-     {
-      "feature": "btc_r96",
-      "op": "<",
-      "value": -0.01231
-     },
-     {
-      "feature": "rel_r672",
-      "op": "<",
-      "value": 0.01309
-     },
-     {
-      "feature": "rsi",
-      "op": "<",
-      "value": 0.50028
-     }
-    ],
-    "id": "f89b5b513e",
-    "parent": "72d6955566",
-    "origin": "mutation: sl"
-   },
-   "joined": 1796537700000,
-   "equity": 1000.0,
-   "return": 0.0,
-   "trades": 0,
-   "avg": 0.0,
-   "win_rate": 0.0,
-   "open": [],
-   "recent": []
   }
  ],
  "practice": {
-  "equity": 1043.28,
-  "return": 0.043279999999999985,
+  "equity": 1043.97,
+  "return": 0.043970000000000065,
   "cash": 477.88,
   "positions": [
    {
     "symbol": "XRP",
     "entry_ts": 1796406300000,
     "entry_px": 0.782391,
-    "price": 0.7421,
-    "value": 242.77,
-    "pnl_pct": -0.05149726926817921,
+    "price": 0.7406,
+    "value": 242.28,
+    "pnl_pct": -0.05341446923597015,
     "tp_px": 1.0108161959640474,
     "sl_px": 0.5920366700299604,
-    "held": 147,
+    "held": 149,
     "horizon": 288
    },
    {
     "symbol": "LTC",
     "entry_ts": 1796427900000,
     "entry_px": 33.946965,
-    "price": 32.71,
-    "value": 322.62,
-    "pnl_pct": -0.036438161703115424,
+    "price": 32.83,
+    "value": 323.81,
+    "pnl_pct": -0.032903235974114375,
     "tp_px": 48.0824043901004,
     "sl_px": 22.167432174916332,
-    "held": 123,
+    "held": 125,
     "horizon": 288
    }
   ],
@@ -11526,91 +11534,91 @@
  },
  "signals": {
   "BTC": {
-   "p": 0.6985,
-   "threshold": 0.78,
-   "action": "wait",
-   "ts": 1796537700000
-  },
-  "ETH": {
-   "p": 0.1963,
-   "threshold": 0.78,
-   "action": "wait",
-   "ts": 1796537700000
-  },
-  "SOL": {
-   "p": 0.2195,
-   "threshold": 0.78,
-   "action": "wait",
-   "ts": 1796537700000
-  },
-  "XRP": {
-   "p": 0.3512,
-   "threshold": 0.78,
-   "action": "wait",
-   "ts": 1796537700000
-  },
-  "DOGE": {
-   "p": 0.1992,
-   "threshold": 0.78,
-   "action": "wait",
-   "ts": 1796537700000
-  },
-  "ADA": {
-   "p": 0.2694,
-   "threshold": 0.78,
-   "action": "wait",
-   "ts": 1796537700000
-  },
-  "BNB": {
-   "p": 0.4587,
-   "threshold": 0.78,
-   "action": "wait",
-   "ts": 1796537700000
-  },
-  "LINK": {
-   "p": 0.3847,
-   "threshold": 0.78,
-   "action": "wait",
-   "ts": 1796537700000
-  },
-  "AVAX": {
-   "p": 0.2985,
-   "threshold": 0.78,
-   "action": "wait",
-   "ts": 1796537700000
-  },
-  "LTC": {
-   "p": 0.8108,
+   "p": 0.8274,
    "threshold": 0.78,
    "action": "blocked: learned rule 'rel_r672 < -0.01085'",
-   "ts": 1796537700000
+   "ts": 1796539500000
+  },
+  "ETH": {
+   "p": 0.3223,
+   "threshold": 0.78,
+   "action": "wait",
+   "ts": 1796539500000
+  },
+  "SOL": {
+   "p": 0.3543,
+   "threshold": 0.78,
+   "action": "wait",
+   "ts": 1796539500000
+  },
+  "XRP": {
+   "p": 0.517,
+   "threshold": 0.78,
+   "action": "wait",
+   "ts": 1796539500000
+  },
+  "DOGE": {
+   "p": 0.3927,
+   "threshold": 0.78,
+   "action": "wait",
+   "ts": 1796539500000
+  },
+  "ADA": {
+   "p": 0.3762,
+   "threshold": 0.78,
+   "action": "wait",
+   "ts": 1796539500000
+  },
+  "BNB": {
+   "p": 0.5673,
+   "threshold": 0.78,
+   "action": "wait",
+   "ts": 1796539500000
+  },
+  "LINK": {
+   "p": 0.6193,
+   "threshold": 0.78,
+   "action": "wait",
+   "ts": 1796539500000
+  },
+  "AVAX": {
+   "p": 0.4552,
+   "threshold": 0.78,
+   "action": "wait",
+   "ts": 1796539500000
+  },
+  "LTC": {
+   "p": 0.7505,
+   "threshold": 0.78,
+   "action": "wait",
+   "ts": 1796539500000
   },
   "DOT": {
-   "p": 0.5403,
+   "p": 0.5192,
    "threshold": 0.78,
    "action": "wait",
-   "ts": 1796537700000
+   "ts": 1796539500000
   },
   "TRX": {
-   "p": 0.2627,
+   "p": 0.3239,
    "threshold": 0.78,
    "action": "wait",
-   "ts": 1796537700000
+   "ts": 1796539500000
   }
  },
  "prices": {
-  "BTC": 43960.28,
-  "ETH": 1392.85,
-  "SOL": 58.71,
-  "XRP": 0.7421,
-  "DOGE": 0.04569,
-  "ADA": 0.1223,
-  "BNB": 438.04,
-  "LINK": 7.386,
-  "AVAX": 5.435,
-  "LTC": 32.71,
-  "DOT": 0.507,
-  "TRX": 0.2582
+  "BTC": 43629.03,
+  "ETH": 1391.28,
+  "SOL": 58.5,
+  "XRP": 0.7406,
+  "DOGE": 0.04571,
+  "ADA": 0.1222,
+  "BNB": 435.8,
+  "LINK": 7.356,
+  "AVAX": 5.422,
+  "LTC": 32.83,
+  "DOT": 0.508,
+  "TRX": 0.2583
  },
  "model": {
   "version": 126,
