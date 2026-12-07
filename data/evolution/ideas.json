@@ -1,44 +1,4 @@
 {
- "f08d3ef7f9": {
-  "name": "unikaj btc_r96 >= 0.007019",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.00702",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1796072045926,
-  "model_version": 118,
-  "adopted": false
- },
- "67b4a5cd9f": {
-  "name": "unikaj r_96 >= 0.005629",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.00563",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1796115951297,
-  "model_version": 119,
-  "adopted": false
- },
- "48b6d9b45e": {
-  "name": "Wysokie zmiany wolumenu",
-  "source": "internet research: CoinDesk: Bitcoin stuck near $65,000 as popular 'basis trade' returns dry up; XRP whales moved $270 million during the selloff",
-  "rule": "vz > 0.8",
-  "why": "Wczoraj Bitcoin spad\u0142 o 12% i XRP przeprowadzi\u0142 du\u017c\u0105 przep\u0142yw, co sugeruje, \u017ce wolumen jest kluczowy w identyfikacji nieprzewidywalnych ruch\u00f3w. W botach, wysokie wolumeny (vz > 0.8) mog\u0105 wskazywa\u0107 na nieprzewidywalne zmiany, kt\u00f3re s\u0105 brane pod uwag\u0119 w analizie b\u0142\u0119d\u00f3w.",
-  "gain": 0.0,
-  "tested_at": 1796115951297,
-  "model_version": 119,
-  "adopted": false
- },
- "e36b502023": {
-  "name": "Niskie zmiany w 24h",
-  "source": "internet research: CoinDesk: Bitcoin's 12% slide through key support looks scary, but history says give it 3 months",
-  "rule": "r_96 < -0.01231",
-  "why": "W ostatnich 24 godzinach Bitcoin spad\u0142 o 2.5% (btc_r96 = -0.02576) i jego wolumen jest stabilny (btc_vol96 = 0.00104). W botach, niskie zmiany w 24h (r_96 < -0.01231) mog\u0105 by\u0107 sygna\u0142ami dla nieprzewidywalnych ruch\u00f3w, kt\u00f3re s\u0105 brane pod uwag\u0119 w analizie b\u0142\u0119d\u00f3w.",
-  "gain": 0.0,
-  "tested_at": 1796115951297,
-  "model_version": 119,
-  "adopted": false
- },
  "536bedc817": {
   "name": "unikaj btc_r96 >= 0.00829",
   "source": "own mistakes (auto)",
@@ -177,16 +137,6 @@
   "gain": 0.0,
   "tested_at": 1796328456199,
   "model_version": 122,
-  "adopted": false
- },
- "29daf2b65b": {
-  "name": "unikaj btc_r96 >= 0.007844",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.00784",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1796372361626,
-  "model_version": 123,
   "adopted": false
  },
  "703c1c28e0": {
@@ -796,6 +746,56 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: trading volume vs 24h average (0.69 = normal, higher = busier)",
   "gain": 0.0,
   "tested_at": 1796628721158,
+  "model_version": 128,
+  "adopted": false
+ },
+ "29daf2b65b": {
+  "name": "unikaj btc_r96 >= 0.00784",
+  "source": "own mistakes (auto)",
+  "rule": "btc_r96 < 0.00784",
+  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
+  "gain": 0.0,
+  "tested_at": 1796632896633,
+  "model_version": 128,
+  "adopted": false
+ },
+ "88bbb5e49f": {
+  "name": "Krach na rosn\u0105cej zmienno\u015bci: nie kupuj, gdy trend ucieka",
+  "source": "internet research: Bot's mistakes: d_ema200, vol_ratio; rejected r_96+d_ema200+vol_ratio<1, so the opposite (rising vol) is the untested side",
+  "rule": "r_96 < -0.01231 and d_ema200 < -0.002 and vol_ratio > 1",
+  "why": "W panice rosn\u0105ca zmienno\u015b\u0107 (vol_ratio>1) oznacza, \u017ce krach ma jeszcze paliwo i cena mo\u017ce i\u015b\u0107 dalej w d\u00f3\u0142, zamiast odbija\u0107. Bot ju\u017c odrzuci\u0142 t\u0119 kombinacj\u0119 w wersji vol_ratio<1, wi\u0119c ta wersja chroni przed kupnem w rosn\u0105cym trendzie spadkowym.",
+  "gain": 0.0,
+  "tested_at": 1796632896633,
+  "model_version": 128,
+  "adopted": false
+ },
+ "51e743a560": {
+  "name": "Krach BTC, ale coin ro\u015bnie: to nie sygna\u0142, to kr\u00f3tki",
+  "source": "internet research: Bot's mistakes: rank_r96, d_ema200, btc_r96; rejected btc_r96 alone, so the relative-strength twist is new",
+  "rule": "r_96 < -0.01231 and rank_r96 > 0.6 and d_ema200 > 0.002",
+  "why": "W panice, gdy BTC spada g\u0142\u0119boko, ale coin ma silny momentum 24h i stoi nad EMA200, bot kupuje w trendzie, kt\u00f3ry mo\u017ce by\u0107 ju\u017c wyprzedzony przez algorytmy (LLM-chasing trends). To dok\u0142adnie profil, w kt\u00f3rym krach BTC maskuje kr\u00f3tk\u0105 pozycj\u0119 w coinie.",
+  "gain": 0.0,
+  "tested_at": 1796632896633,
+  "model_version": 128,
+  "adopted": false
+ },
+ "0e5864ecb9": {
+  "name": "unikaj vz <= 0.4064",
+  "source": "own mistakes (auto)",
+  "rule": "vz > 0.40639",
+  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: trading volume vs 24h average (0.69 = normal, higher = busier)",
+  "gain": 0.0,
+  "tested_at": 1796632896633,
+  "model_version": 128,
+  "adopted": false
+ },
+ "d4bae9459b": {
+  "name": "unikaj r_96 >= 0.007409",
+  "source": "own mistakes (auto)",
+  "rule": "r_96 < 0.00741",
+  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
+  "gain": 0.0,
+  "tested_at": 1796632896633,
   "model_version": 128,
   "adopted": false
  }

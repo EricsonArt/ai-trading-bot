@@ -1,57 +1,57 @@
 {
- "created_at": 1796628635210,
+ "created_at": 1796632852129,
  "model_version": 128,
- "signals": 19795,
- "losers": 11746,
+ "signals": 32536,
+ "losers": 18667,
  "patterns": [
   {
    "feature": "btc_r96",
    "meaning": "Bitcoin return over the last 24 hours",
-   "strength": 0.482,
-   "losers_avg": 0.0009,
-   "winners_avg": -0.01826
+   "strength": 0.348,
+   "losers_avg": -0.00033,
+   "winners_avg": -0.01229
   },
   {
    "feature": "r_96",
    "meaning": "return over the last 24 hours",
-   "strength": 0.356,
-   "losers_avg": -0.00637,
-   "winners_avg": -0.02517
+   "strength": 0.251,
+   "losers_avg": -0.0061,
+   "winners_avg": -0.01811
   },
   {
    "feature": "d_ema200",
    "meaning": "price vs its 200-candle (50 h) average",
-   "strength": 0.221,
-   "losers_avg": -0.01243,
-   "winners_avg": -0.02037
-  },
-  {
-   "feature": "vz",
-   "meaning": "trading volume vs 24h average (0.69 = normal, higher = busier)",
-   "strength": 0.208,
-   "losers_avg": 0.61368,
-   "winners_avg": 0.69482
+   "strength": 0.174,
+   "losers_avg": -0.01065,
+   "winners_avg": -0.01645
   },
   {
    "feature": "ema_trend",
    "meaning": "50-candle average vs 200-candle average (positive = uptrend)",
-   "strength": 0.206,
-   "losers_avg": -0.00934,
-   "winners_avg": -0.01393
+   "strength": 0.16,
+   "losers_avg": -0.0084,
+   "winners_avg": -0.01181
+  },
+  {
+   "feature": "d_ema50",
+   "meaning": "price vs its 50-candle (12.5 h) average",
+   "strength": 0.145,
+   "losers_avg": -0.00238,
+   "winners_avg": -0.00499
   }
  ],
  "candidates": [
   {
-   "name": "unikaj btc_r96 >= 0.008534",
-   "gain_on_old_data": 0.00524
+   "name": "unikaj vz <= 0.4064",
+   "gain_on_old_data": 0.00361
   },
   {
-   "name": "unikaj r_96 >= 0.007238",
-   "gain_on_old_data": 0.00421
+   "name": "unikaj r_96 >= 0.007409",
+   "gain_on_old_data": 0.00347
   },
   {
-   "name": "unikaj vz <= 0.4128",
-   "gain_on_old_data": 0.00412
+   "name": "unikaj btc_r96 >= 0.00784",
+   "gain_on_old_data": 0.00309
   }
  ]
 }
