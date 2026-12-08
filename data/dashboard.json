@@ -1,5 +1,5 @@
 {
- "generated_at": 1796687160171,
+ "generated_at": 1796697679771,
  "last_candle": 1796686200000,
  "start_ts": 1790508600000,
  "start_cash": 1000.0,
@@ -10379,13 +10379,7 @@
     "worst": -0.0811
    },
    "week": {
-    "trades": 1,
-    "win_rate": 0.0,
-    "avg_net": -0.0325,
-    "pnl": -2.01,
-    "profit_factor": 0.0,
-    "best": -0.0325,
-    "worst": -0.0325
+    "trades": 0
    }
   },
   "trust": {
@@ -11666,13 +11660,13 @@
     "worst": -0.05745
    },
    "week": {
-    "trades": 4,
-    "win_rate": 0.5,
-    "avg_net": -0.004805000000000001,
-    "pnl": -3.42,
-    "profit_factor": 0.8,
+    "trades": 3,
+    "win_rate": 0.6666666666666666,
+    "avg_net": 0.0044266666666666656,
+    "pnl": 5.35,
+    "profit_factor": 1.63,
     "best": 0.03403,
-    "worst": -0.0325
+    "worst": -0.03012
    }
   },
   "trust": {
@@ -12243,42 +12237,68 @@
   "regime": "bear"
  },
  "brain": {
-  "created_at": 1796679131149,
-  "source": "local",
-  "model": "mimo2.6:9b",
+  "created_at": 1796697679761,
+  "source": "cloud",
+  "model": "qwen3:4b",
   "directives": {
    "risk_level": 0.2,
    "min_confidence_adj": 0.05,
    "symbol_bias": {
+    "LTC": "reduce",
+    "DOT": "reduce",
     "XRP": "avoid",
     "TRX": "avoid",
     "ETH": "avoid"
    },
    "regime": "bear"
   },
-  "reasoning": "Main account strata 2/2 (-0.45%) i zero wins w ostatnie 7 dni \u2014 model nie ma udowodnionego edge dla maina, wi\u0119c nie zwi\u0119kszam ryzyka. Practice account +8.05% na 10 transakcjach, ale sample za ma\u0142y, wi\u0119c edge nadal nie udowodniony i nie otwieram nowych pozycji. Rynek jest w Extreme Fear (F&G 6), a wszystkie symbole maj\u0105 niskie probability profitu poni\u017cej threshold 0.75, wi\u0119c unikam XRP, TRX i ETH oraz utrzymuj\u0119 risk_level 0.2.",
+  "reasoning": "Rynek w panice (Fear & Greed 6), model nie ma edge dla maina (2/2 strata -0.45%), practice account zbyt ma\u0142y sample. Zmniejsz ryzyko po utracie, unikaj XRP/TRX/ETH.",
   "new_lessons": [
    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-   "Practice +8.05% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
-   "Fear & Greed 6 \u2014 panika, unikaj XRP/TRX/ETH i nie zwi\u0119kszaj ryzyka"
+   "Practice 10 transakcji +8.31% \u2014 sample za ma\u0142y, edge nie udowodniony",
+   "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
   ],
   "lessons": [
    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
+   "Practice 10 transakcji +8.31% \u2014 sample za ma\u0142y, edge nie udowodniony",
+   "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
    "Practice +8.05% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
    "Fear & Greed 6 \u2014 panika, unikaj XRP/TRX/ETH i nie zwi\u0119kszaj ryzyka",
    "Practice +7.94% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
    "Main 2/2 strata (-0.45%) przy F&G 6 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
    "Practice +8.25% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
-   "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
    "Practice +7.71% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
    "Practice +8.44% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
    "Practice +7.41% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
-   "Practice +7.69% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
-   "Practice +8.65% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony"
+   "Practice +7.69% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony"
   ],
-  "seconds": 6.1
+  "seconds": 229.9
  },
  "brain_journal": [
+  {
+   "created_at": 1796697679761,
+   "source": "cloud",
+   "model": "qwen3:4b",
+   "directives": {
+    "risk_level": 0.2,
+    "min_confidence_adj": 0.05,
+    "symbol_bias": {
+     "LTC": "reduce",
+     "DOT": "reduce",
+     "XRP": "avoid",
+     "TRX": "avoid",
+     "ETH": "avoid"
+    },
+    "regime": "bear"
+   },
+   "reasoning": "Rynek w panice (Fear & Greed 6), model nie ma edge dla maina (2/2 strata -0.45%), practice account zbyt ma\u0142y sample. Zmniejsz ryzyko po utracie, unikaj XRP/TRX/ETH.",
+   "new_lessons": [
+    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
+    "Practice 10 transakcji +8.31% \u2014 sample za ma\u0142y, edge nie udowodniony",
+    "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
+   ],
+   "equity_at": 995.52
+  },
   {
    "created_at": 1796679131149,
    "source": "local",
@@ -12478,29 +12498,6 @@
    "new_lessons": [
     "Main 2/2 strata (-0.45%) przy F&G 6 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
     "Practice +8.42% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
-    "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
-   ],
-   "equity_at": 995.52
-  },
-  {
-   "created_at": 1796639159900,
-   "source": "local",
-   "model": "mimo2.6:9b",
-   "directives": {
-    "risk_level": 0.2,
-    "min_confidence_adj": 0.02,
-    "symbol_bias": {
-     "TRX": "reduce",
-     "BTC": "avoid",
-     "ETH": "avoid",
-     "SOL": "avoid"
-    },
-    "regime": "bear"
-   },
-   "reasoning": "Rynek jest w panice (F&G 6), wszystkie symbole maj\u0105 niskie prawdopodobie\u0144stwo zysku poni\u017cej progu 0.83, a main straci\u0142 2/2 transakcje. Model nie ma udowodnionego edge, wi\u0119c utrzymuj\u0119 niskie ryzyko i unikam najwi\u0119kszych kapita\u0142\u00f3w.",
-   "new_lessons": [
-    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-    "Practice +8.89% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
     "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
    ],
    "equity_at": 995.52
