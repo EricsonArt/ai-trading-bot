@@ -1,5 +1,5 @@
 {
- "generated_at": 1796766552302,
+ "generated_at": 1796782349400,
  "last_candle": 1796765400000,
  "start_ts": 1790508600000,
  "start_cash": 1000.0,
@@ -10533,7 +10533,7 @@
    {
     "name": "Konto g\u0142\u00f3wne handlowa\u0142o na papierze 90+ dni",
     "ok": false,
-    "value": "72 dni"
+    "value": "73 dni"
    },
    {
     "name": "Co najmniej 100 zamkni\u0119tych transakcji",
@@ -12370,12 +12370,12 @@
   "regime": "bear"
  },
  "brain": {
-  "created_at": 1796763595932,
-  "source": "local",
-  "model": "mimo2.6:9b",
+  "created_at": 1796782349390,
+  "source": "cloud",
+  "model": "qwen3:4b",
   "directives": {
    "risk_level": 0.2,
-   "min_confidence_adj": 0.0,
+   "min_confidence_adj": -0.02,
    "symbol_bias": {
     "BTC": "reduce",
     "XRP": "avoid",
@@ -12384,29 +12384,75 @@
    },
    "regime": "bear"
   },
-  "reasoning": "Rynek jest w panice (Fear & Greed 7, BTC -37.2% w 30 dni), wi\u0119c sygna\u0142y kupna na g\u0142\u0119bokim spadku s\u0105 ryzykowne. Main straci\u0142 2/2 transakcje (-0.45%), wi\u0119c zero edge i nie zwi\u0119kszaj ryzyka. Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nieudowodniony. Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
+  "reasoning": "Model nie ma udowodnionego edge dla maina (win rate 48% vs always-buy -0.48%). Strata w mainie (-0.45%) i niskie model confidence (0.83-0.84) w ostatnich transakcjach. W panice (Fear & Greed 7) ryzyko zwi\u0119ksza si\u0119, wi\u0119c zmniejszamy ryzyko do 0.15 i unikamy XRP/TRX/ETH.",
   "new_lessons": [
-   "Main 2/2 strata (-0.45%) przy F&G 7 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-   "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nieudowodniony",
+   "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
+   "Practice 10 transakcji +8.31% \u2014 sample za ma\u0142y, edge nie udowodniony",
    "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
   ],
   "lessons": [
+   "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
+   "Practice 10 transakcji +8.31% \u2014 sample za ma\u0142y, edge nie udowodniony",
+   "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
+   "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nie udowodniony",
+   "Fear & Greed 7 (Extreme Fear) \u2014 panika, unikaj XRP/TRX/ETH i nie zwi\u0119kszaj ryzyka",
    "Main 2/2 strata (-0.45%) przy F&G 7 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
    "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nieudowodniony",
-   "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-   "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-   "Fear & Greed 7 (Extreme Fear) \u2014 panika, unikaj XRP/TRX/ETH i nie zwi\u0119kszaj ryzyka",
    "Main 2/2 strata (-0.45%) przy F&G 6 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-   "Practice 10 transakcji +8.31% \u2014 sample za ma\u0142y, edge nie udowodniony",
    "Practice +8.05% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
    "Fear & Greed 6 \u2014 panika, unikaj XRP/TRX/ETH i nie zwi\u0119kszaj ryzyka",
    "Practice +7.94% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
-   "Practice +8.25% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony",
-   "Practice +7.71% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony"
+   "Practice +8.25% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony"
   ],
-  "seconds": 8.9
+  "seconds": 143.1
  },
  "brain_journal": [
+  {
+   "created_at": 1796782349390,
+   "source": "cloud",
+   "model": "qwen3:4b",
+   "directives": {
+    "risk_level": 0.2,
+    "min_confidence_adj": -0.02,
+    "symbol_bias": {
+     "BTC": "reduce",
+     "XRP": "avoid",
+     "TRX": "avoid",
+     "ETH": "avoid"
+    },
+    "regime": "bear"
+   },
+   "reasoning": "Model nie ma udowodnionego edge dla maina (win rate 48% vs always-buy -0.48%). Strata w mainie (-0.45%) i niskie model confidence (0.83-0.84) w ostatnich transakcjach. W panice (Fear & Greed 7) ryzyko zwi\u0119ksza si\u0119, wi\u0119c zmniejszamy ryzyko do 0.15 i unikamy XRP/TRX/ETH.",
+   "new_lessons": [
+    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
+    "Practice 10 transakcji +8.31% \u2014 sample za ma\u0142y, edge nie udowodniony",
+    "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
+   ],
+   "equity_at": 995.52
+  },
+  {
+   "created_at": 1796767227735,
+   "source": "local",
+   "model": "mimo2.6:9b",
+   "directives": {
+    "risk_level": 0.2,
+    "min_confidence_adj": 0.02,
+    "symbol_bias": {
+     "BTC": "reduce",
+     "XRP": "avoid",
+     "TRX": "avoid",
+     "ETH": "avoid"
+    },
+    "regime": "bear"
+   },
+   "reasoning": "Main account closed both trades at a loss (-8.11% XRP, -3.25% TRX), so zero edge remains unproven. Practice account shows +8.31% on only 10 trades, which is still too small a sample to trust. Market is in Extreme Fear with BTC down 37.2% over 30 days, so the model's low probabilities (all below 0.23) confirm the wait.",
+   "new_lessons": [
+    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
+    "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nie udowodniony",
+    "Fear & Greed 7 (Extreme Fear) \u2014 panika, unikaj XRP/TRX/ETH i nie zwi\u0119kszaj ryzyka"
+   ],
+   "equity_at": 995.52
+  },
   {
    "created_at": 1796763595932,
    "source": "local",
@@ -12589,52 +12635,6 @@
     "regime": "bear"
    },
    "reasoning": "Main konto straci\u0142o 2/2 transakcje (-0.45%), a model ma zero edge \u2014 zero edge, nie zwi\u0119kszaj ryzyka. Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nieudowodniony. Wszystkie 12 symboli maj\u0105 proba poni\u017cej threshold 0.73, wi\u0119c zero edge, nie zwi\u0119kszaj ryzyka.",
-   "new_lessons": [
-    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-    "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nieudowodniony",
-    "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
-   ],
-   "equity_at": 995.52
-  },
-  {
-   "created_at": 1796727255903,
-   "source": "local",
-   "model": "mimo2.6:9b",
-   "directives": {
-    "risk_level": 0.2,
-    "min_confidence_adj": 0.0,
-    "symbol_bias": {
-     "LTC": "reduce",
-     "XRP": "avoid",
-     "TRX": "avoid",
-     "ETH": "avoid"
-    },
-    "regime": "bear"
-   },
-   "reasoning": "Rynek jest w panice (Fear & Greed 7, BTC -37.4% w 30 dni), wi\u0119c wszystkie sygna\u0142y kupna maj\u0105 niskie prawdopodobie\u0144stwo zysku. Main straci\u0142 2/2 transakcje (-0.45%), wi\u0119c edge nie jest udowodniony. Practice +8.31% na 10 transakcjach to za ma\u0142y pr\u00f3bk\u0119, \u017ceby zwi\u0119ksza\u0107 ryzyko. Nie zwi\u0119kszam ryzyka i utrzymuj\u0119 ostro\u017cne ustawienia.",
-   "new_lessons": [
-    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-    "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nieudowodniony",
-    "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
-   ],
-   "equity_at": 995.52
-  },
-  {
-   "created_at": 1796723621899,
-   "source": "local",
-   "model": "mimo2.6:9b",
-   "directives": {
-    "risk_level": 0.2,
-    "min_confidence_adj": 0.05,
-    "symbol_bias": {
-     "LTC": "reduce",
-     "XRP": "avoid",
-     "TRX": "avoid",
-     "ETH": "avoid"
-    },
-    "regime": "bear"
-   },
-   "reasoning": "Rynek jest w panice (Fear & Greed 7, BTC -37.4% w 30 dni), wi\u0119c sygna\u0142y kupna na g\u0142\u0119bokim spadku s\u0105 ryzykowne. Main straci\u0142 2/2 transakcje (-0.45%), wi\u0119c zero edge i nie zwi\u0119kszaj ryzyka. Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nieudowodniony.",
    "new_lessons": [
     "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
     "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nieudowodniony",
