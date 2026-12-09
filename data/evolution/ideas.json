@@ -1,34 +1,4 @@
 {
- "703c1c28e0": {
-  "name": "unikaj btc_r96 >= 0.01598",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.01598",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1796372361626,
-  "model_version": 123,
-  "adopted": false
- },
- "53478cc2d8": {
-  "name": "unikaj r_96 >= 0.005734",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.00573",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1796372361626,
-  "model_version": 123,
-  "adopted": false
- },
- "4ea4a7ecc5": {
-  "name": "unikaj btc_r96 >= 0.01641",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.01641",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1796417406386,
-  "model_version": 124,
-  "adopted": false
- },
  "b1bcf79ad5": {
   "name": "unikaj btc_r96 >= 0.007997",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1796804305845,
+  "model_version": 132,
+  "adopted": false
+ },
+ "410e7fb42c": {
+  "name": "Odbicie z kr\u00f3tkiego dna tylko przy rosn\u0105cej zmienno\u015bci",
+  "source": "internet research: B\u0142\u0119dne sygna\u0142y: r_96, r_1, r_2, r_4, d_ema200, vol_ratio, bb, atr",
+  "rule": "r_96 > -0.005 and vol_ratio > 1 and bb > -0.2",
+  "why": "Bot kupowa\u0142 na sygna\u0142ach kr\u00f3tkoterminowych, gdy kr\u00f3tkoterminowe momentum by\u0142o ujemne, a \u015brednie straty by\u0142y wi\u0119ksze ni\u017c zyski. Dodanie warunku rosn\u0105cej zmienno\u015bci (vol_ratio > 1) i odbicia z dolnej Bollinger Bands (bb > -0.2) odrzuci\u0142by sygna\u0142y kupna w kr\u00f3tkich trendach spadkowych, gdzie bot systema",
+  "gain": 0.0,
+  "tested_at": 1796807015401,
+  "model_version": 132,
+  "adopted": false
+ },
+ "581edea4b4": {
+  "name": "Unikaj sygna\u0142\u00f3w kupna przy spadaj\u0105cym kr\u00f3tkim momentum i wysokiej zmienno\u015bci",
+  "source": "internet research: B\u0142\u0119dne sygna\u0142y: r_1, r_2, r_4, r_96, atr, vol_ratio",
+  "rule": "r_16 < -0.001 and r_4 < -0.0005 and atr > 0.00415",
+  "why": "Bot kupowa\u0142 na sygna\u0142ach kr\u00f3tkoterminowych, gdy kr\u00f3tkoterminowe momentum by\u0142o ujemne, a \u015brednie straty by\u0142y wi\u0119ksze ni\u017c zyski. Warunek spadaj\u0105cego momentum (r_16 < -0.001, r_4 < -0.0005) i wysokiej zmienno\u015bci (atr > mediany) odrzuci\u0142by sygna\u0142y kupna w kr\u00f3tkich trendach spadkowych, gdzie bot systemat",
+  "gain": 0.0,
+  "tested_at": 1796807015401,
+  "model_version": 132,
+  "adopted": false
+ },
+ "462e1bc2ef": {
+  "name": "Odrzu\u0107 sygna\u0142y kupna przy kr\u00f3tkim momentum ujemnym i trendzie spadkowym",
+  "source": "internet research: B\u0142\u0119dne sygna\u0142y: r_96, d_ema200, ema_trend, vol_ratio, atr",
+  "rule": "r_96 < -0.005 and d_ema200 < -0.005 and ema_trend < -0.001",
+  "why": "Bot kupowa\u0142 na sygna\u0142ach kr\u00f3tkoterminowych, gdy kr\u00f3tkoterminowe momentum by\u0142o ujemne, a \u015brednie straty by\u0142y wi\u0119ksze ni\u017c zyski. Warunek kr\u00f3tkiego ujemnego momentum (r_96 < -0.005) i spadaj\u0105cego trendu (d_ema200 < -0.005, ema_trend < -0.001) odrzuci\u0142by sygna\u0142y kupna w kr\u00f3tkich trendach spadkowych, gdz",
+  "gain": 0.0,
+  "tested_at": 1796807015401,
   "model_version": 132,
   "adopted": false
  }

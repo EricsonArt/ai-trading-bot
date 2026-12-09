@@ -63,12 +63,12 @@
  },
  "description": "position style, buy when the model is at least 73% sure, target 2.4x / stop 2x the expected move, hold up to 72 h, 25% of equity per trade, only if btc_vol96 > 0.0024 and btc_r96 < -0.01231 and rel_r672 < -0.01085 and btc_r16 < 0.00602",
  "model_version": 132,
- "generation": 204,
+ "generation": 205,
  "reason": "",
  "challengers": [
   {
    "style": "position",
-   "threshold": 0.72,
+   "threshold": 0.74,
    "tp": 2.4,
    "sl": 1.4,
    "hold": 1.5,
@@ -87,23 +87,18 @@
     {
      "feature": "rel_r672",
      "op": "<",
-     "value": -0.01473
-    },
-    {
-     "feature": "r_672",
-     "op": "<",
-     "value": -0.00173
+     "value": -0.01443
     }
    ],
-   "id": "d59251d92c",
-   "parent": "0c408f5d9a",
+   "id": "1af02c93d3",
+   "parent": "c1855ef543",
    "origin": "mutation: tweak_rule"
   },
   {
    "style": "position",
-   "threshold": 0.72,
+   "threshold": 0.73,
    "tp": 2.4,
-   "sl": 1.4,
+   "sl": 1.6,
    "hold": 1.5,
    "size": 0.25,
    "rules": [
@@ -118,25 +113,25 @@
      "value": -0.01235
     },
     {
-     "feature": "body",
-     "op": "<",
-     "value": 0.23593
-    },
-    {
      "feature": "rel_r672",
      "op": "<",
-     "value": -0.01473
+     "value": 0.00346
+    },
+    {
+     "feature": "vz",
+     "op": ">",
+     "value": 0.7
     }
    ],
-   "id": "7e44f0bb18",
-   "parent": "b71ae9e1c5+69548f9e33",
-   "origin": "crossover"
+   "id": "1805c6d9f0",
+   "parent": "f77cfb33b1",
+   "origin": "mutation: sl"
   },
   {
    "style": "position",
-   "threshold": 0.72,
-   "tp": 2.4,
-   "sl": 1.4,
+   "threshold": 0.73,
+   "tp": 3.2,
+   "sl": 1.2,
    "hold": 1.5,
    "size": 0.25,
    "rules": [
@@ -146,30 +141,30 @@
      "value": 0.00281
     },
     {
-     "feature": "rel_r672",
-     "op": "<",
-     "value": -0.01473
-    },
-    {
      "feature": "btc_r96",
      "op": "<",
      "value": -0.01235
     },
     {
-     "feature": "body",
+     "feature": "rel_r672",
      "op": "<",
-     "value": 0.23846
+     "value": 0.00346
+    },
+    {
+     "feature": "vz",
+     "op": ">",
+     "value": 0.7
     }
    ],
-   "id": "f1f77f18e1",
-   "parent": "38b4425b93+d52e0943ae",
-   "origin": "crossover"
+   "id": "c752358737",
+   "parent": "7b79053ad6",
+   "origin": "mutation: sl"
   },
   {
    "style": "position",
-   "threshold": 0.72,
+   "threshold": 0.73,
    "tp": 2.4,
-   "sl": 1.4,
+   "sl": 1.2,
    "hold": 1.5,
    "size": 0.25,
    "rules": [
@@ -186,17 +181,17 @@
     {
      "feature": "rel_r672",
      "op": "<",
-     "value": -0.01473
+     "value": 0.00346
     },
     {
-     "feature": "atr",
+     "feature": "range_pos",
      "op": ">",
-     "value": 0.00415
+     "value": 0.18617
     }
    ],
-   "id": "eb88223db5",
-   "parent": "107aec22b7+63aa27258b",
-   "origin": "crossover"
+   "id": "e303de78c8",
+   "parent": "a05d7b7481",
+   "origin": "mutation: add_rule"
   }
  ],
  "since": 1796628721158
