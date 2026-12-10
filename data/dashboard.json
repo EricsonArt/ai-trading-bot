@@ -1,9 +1,9 @@
 {
- "generated_at": 1796845595987,
- "last_candle": 1796844600000,
+ "generated_at": 1796891472654,
+ "last_candle": 1796889600000,
  "start_ts": 1790508600000,
  "start_cash": 1000.0,
- "benchmark_return": -0.41315,
+ "benchmark_return": -0.43277999999999994,
  "series": [
   [
    1790508600000,
@@ -10570,6 +10570,84 @@
    995.52,
    586.85,
    1083.06
+  ],
+  [
+   1796848200000,
+   995.52,
+   588.97,
+   1083.06
+  ],
+  [
+   1796851800000,
+   995.52,
+   589.78,
+   1083.06
+  ],
+  [
+   1796855400000,
+   995.52,
+   592.09,
+   1083.06
+  ],
+  [
+   1796859000000,
+   995.52,
+   595.53,
+   1083.06
+  ],
+  [
+   1796862600000,
+   995.52,
+   588.23,
+   1083.06
+  ],
+  [
+   1796866200000,
+   995.52,
+   579.07,
+   1083.06
+  ],
+  [
+   1796869800000,
+   995.52,
+   576.52,
+   1083.06
+  ],
+  [
+   1796873400000,
+   995.52,
+   577.18,
+   1083.06
+  ],
+  [
+   1796877000000,
+   995.52,
+   576.49,
+   1083.06
+  ],
+  [
+   1796880600000,
+   995.52,
+   572.48,
+   1083.06
+  ],
+  [
+   1796884200000,
+   995.52,
+   574.16,
+   1083.06
+  ],
+  [
+   1796887800000,
+   995.52,
+   571.29,
+   1083.06
+  ],
+  [
+   1796889600000,
+   995.52,
+   567.22,
+   1083.06
   ]
  ],
  "main": {
@@ -10665,7 +10743,7 @@
    {
     "name": "Konto g\u0142\u00f3wne handlowa\u0142o na papierze 90+ dni",
     "ok": false,
-    "value": "73 dni"
+    "value": "74 dni"
    },
    {
     "name": "Co najmniej 100 zamkni\u0119tych transakcji",
@@ -10680,7 +10758,7 @@
    {
     "name": "Lepiej ni\u017c samo trzymanie BTC",
     "ok": true,
-    "value": "+40.9 pkt"
+    "value": "+42.8 pkt"
    },
    {
     "name": "Najwi\u0119kszy spadek mniejszy ni\u017c 20%",
@@ -10867,11 +10945,11 @@
    ]
   },
   {
-   "id": "1af02c93d3",
+   "id": "aeaf036478",
    "role": "challenger",
    "recipe": {
     "style": "position",
-    "threshold": 0.74,
+    "threshold": 0.77,
     "tp": 2.4,
     "sl": 1.4,
     "hold": 1.5,
@@ -10880,7 +10958,7 @@
      {
       "feature": "btc_vol96",
       "op": ">",
-      "value": 0.00281
+      "value": 0.00282
      },
      {
       "feature": "btc_r96",
@@ -10888,16 +10966,111 @@
       "value": -0.01235
      },
      {
+      "feature": "r_4",
+      "op": "<",
+      "value": 0.00386
+     },
+     {
       "feature": "rel_r672",
       "op": "<",
-      "value": -0.01443
+      "value": 0.01822
      }
     ],
-    "id": "1af02c93d3",
-    "parent": "c1855ef543",
+    "id": "aeaf036478",
+    "parent": "a8623d07c7+8c655eee7e",
+    "origin": "crossover"
+   },
+   "joined": 1796889600000,
+   "equity": 1000.0,
+   "return": 0.0,
+   "trades": 0,
+   "avg": 0.0,
+   "win_rate": 0.0,
+   "open": [],
+   "recent": []
+  },
+  {
+   "id": "a50d5d45ed",
+   "role": "challenger",
+   "recipe": {
+    "style": "position",
+    "threshold": 0.77,
+    "tp": 2.4,
+    "sl": 1.4,
+    "hold": 1.5,
+    "size": 0.25,
+    "rules": [
+     {
+      "feature": "btc_r96",
+      "op": "<",
+      "value": -0.01235
+     },
+     {
+      "feature": "btc_vol96",
+      "op": ">",
+      "value": 0.00282
+     },
+     {
+      "feature": "rel_r672",
+      "op": "<",
+      "value": 0.01822
+     },
+     {
+      "feature": "r_4",
+      "op": "<",
+      "value": 0.00375
+     }
+    ],
+    "id": "a50d5d45ed",
+    "parent": "aeaf036478+84af5c39d3",
+    "origin": "crossover"
+   },
+   "joined": 1796889600000,
+   "equity": 1000.0,
+   "return": 0.0,
+   "trades": 0,
+   "avg": 0.0,
+   "win_rate": 0.0,
+   "open": [],
+   "recent": []
+  },
+  {
+   "id": "3bf88515d2",
+   "role": "challenger",
+   "recipe": {
+    "style": "position",
+    "threshold": 0.77,
+    "tp": 2.4,
+    "sl": 1.4,
+    "hold": 1.5,
+    "size": 0.25,
+    "rules": [
+     {
+      "feature": "btc_vol96",
+      "op": ">",
+      "value": 0.00282
+     },
+     {
+      "feature": "btc_r96",
+      "op": "<",
+      "value": -0.01186
+     },
+     {
+      "feature": "r_4",
+      "op": "<",
+      "value": 0.00386
+     },
+     {
+      "feature": "rel_r672",
+      "op": "<",
+      "value": 0.01822
+     }
+    ],
+    "id": "3bf88515d2",
+    "parent": "aeaf036478",
     "origin": "mutation: tweak_rule"
    },
-   "joined": 1796805900000,
+   "joined": 1796889600000,
    "equity": 1000.0,
    "return": 0.0,
    "trades": 0,
@@ -10907,132 +11080,42 @@
    "recent": []
   },
   {
-   "id": "1805c6d9f0",
+   "id": "d530b1d7a2",
    "role": "challenger",
    "recipe": {
     "style": "position",
-    "threshold": 0.73,
+    "threshold": 0.77,
     "tp": 2.4,
-    "sl": 1.6,
+    "sl": 1.4,
     "hold": 1.5,
     "size": 0.25,
     "rules": [
      {
       "feature": "btc_vol96",
       "op": ">",
-      "value": 0.00281
-     },
-     {
-      "feature": "btc_r96",
-      "op": "<",
-      "value": -0.01235
+      "value": 0.00282
      },
      {
       "feature": "rel_r672",
       "op": "<",
-      "value": 0.00346
+      "value": 0.01822
      },
      {
-      "feature": "vz",
-      "op": ">",
-      "value": 0.7
-     }
-    ],
-    "id": "1805c6d9f0",
-    "parent": "f77cfb33b1",
-    "origin": "mutation: sl"
-   },
-   "joined": 1796805900000,
-   "equity": 1000.0,
-   "return": 0.0,
-   "trades": 0,
-   "avg": 0.0,
-   "win_rate": 0.0,
-   "open": [],
-   "recent": []
-  },
-  {
-   "id": "c752358737",
-   "role": "challenger",
-   "recipe": {
-    "style": "position",
-    "threshold": 0.73,
-    "tp": 3.2,
-    "sl": 1.2,
-    "hold": 1.5,
-    "size": 0.25,
-    "rules": [
-     {
-      "feature": "btc_vol96",
-      "op": ">",
-      "value": 0.00281
+      "feature": "r_4",
+      "op": "<",
+      "value": 0.00349
      },
      {
       "feature": "btc_r96",
       "op": "<",
-      "value": -0.01235
-     },
-     {
-      "feature": "rel_r672",
-      "op": "<",
-      "value": 0.00346
-     },
-     {
-      "feature": "vz",
-      "op": ">",
-      "value": 0.7
+      "value": -0.01228
      }
     ],
-    "id": "c752358737",
-    "parent": "7b79053ad6",
-    "origin": "mutation: sl"
+    "id": "d530b1d7a2",
+    "parent": "24001a0ffb+292d1a65a7",
+    "origin": "crossover"
    },
-   "joined": 1796805900000,
-   "equity": 1000.0,
-   "return": 0.0,
-   "trades": 0,
-   "avg": 0.0,
-   "win_rate": 0.0,
-   "open": [],
-   "recent": []
-  },
-  {
-   "id": "e303de78c8",
-   "role": "challenger",
-   "recipe": {
-    "style": "position",
-    "threshold": 0.73,
-    "tp": 2.4,
-    "sl": 1.2,
-    "hold": 1.5,
-    "size": 0.25,
-    "rules": [
-     {
-      "feature": "btc_vol96",
-      "op": ">",
-      "value": 0.00281
-     },
-     {
-      "feature": "btc_r96",
-      "op": "<",
-      "value": -0.01235
-     },
-     {
-      "feature": "rel_r672",
-      "op": "<",
-      "value": 0.00346
-     },
-     {
-      "feature": "range_pos",
-      "op": ">",
-      "value": 0.18617
-     }
-    ],
-    "id": "e303de78c8",
-    "parent": "a05d7b7481",
-    "origin": "mutation: add_rule"
-   },
-   "joined": 1796805900000,
+   "joined": 1796889600000,
    "equity": 1000.0,
    "return": 0.0,
    "trades": 0,
@@ -11947,153 +12030,143 @@
  },
  "signals": {
   "BTC": {
-   "p": 0.0359,
-   "threshold": 0.78,
+   "p": 0.0407,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1796844600000
+   "ts": 1796889600000
   },
   "ETH": {
-   "p": 0.0571,
-   "threshold": 0.78,
+   "p": 0.0625,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1796844600000
+   "ts": 1796889600000
   },
   "SOL": {
-   "p": 0.0463,
-   "threshold": 0.78,
+   "p": 0.0326,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1796844600000
+   "ts": 1796889600000
   },
   "XRP": {
-   "p": 0.0607,
-   "threshold": 0.78,
+   "p": 0.0803,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1796844600000
+   "ts": 1796889600000
   },
   "DOGE": {
-   "p": 0.0985,
-   "threshold": 0.78,
+   "p": 0.0514,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1796844600000
+   "ts": 1796889600000
   },
   "ADA": {
-   "p": 0.0558,
-   "threshold": 0.78,
+   "p": 0.0968,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1796844600000
+   "ts": 1796889600000
   },
   "BNB": {
-   "p": 0.0908,
-   "threshold": 0.78,
+   "p": 0.0648,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1796844600000
+   "ts": 1796889600000
   },
   "LINK": {
-   "p": 0.1714,
-   "threshold": 0.78,
+   "p": 0.0986,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1796844600000
+   "ts": 1796889600000
   },
   "AVAX": {
-   "p": 0.0354,
-   "threshold": 0.78,
+   "p": 0.0909,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1796844600000
+   "ts": 1796889600000
   },
   "LTC": {
-   "p": 0.1429,
-   "threshold": 0.78,
+   "p": 0.147,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1796844600000
+   "ts": 1796889600000
   },
   "DOT": {
-   "p": 0.0921,
-   "threshold": 0.78,
+   "p": 0.0558,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1796844600000
+   "ts": 1796889600000
   },
   "TRX": {
-   "p": 0.0934,
-   "threshold": 0.78,
+   "p": 0.0695,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1796844600000
+   "ts": 1796889600000
   }
  },
  "prices": {
-  "BTC": 49831.03,
-  "ETH": 1486.3,
-  "SOL": 61.3,
-  "XRP": 0.8016,
-  "DOGE": 0.04852,
-  "ADA": 0.1291,
-  "BNB": 452.94,
-  "LINK": 7.334,
-  "AVAX": 5.729,
-  "LTC": 35.54,
-  "DOT": 0.529,
-  "TRX": 0.2709
+  "BTC": 48163.72,
+  "ETH": 1472.52,
+  "SOL": 60.2,
+  "XRP": 0.8053,
+  "DOGE": 0.04858,
+  "ADA": 0.1306,
+  "BNB": 447.46,
+  "LINK": 7.415,
+  "AVAX": 5.736,
+  "LTC": 35.92,
+  "DOT": 0.548,
+  "TRX": 0.2711
  },
  "model": {
-  "version": 132,
+  "version": 133,
   "variant": "position",
-  "threshold": 0.8,
+  "threshold": 0.78,
   "edge": false,
-  "trained_at": 1796804252259,
-  "data_until": 1796743800000,
-  "train_seconds": 327.8,
+  "trained_at": 1796891404165,
+  "data_until": 1796832000000,
+  "train_seconds": 377.5,
   "metrics": {
    "trend": {
-    "auc": 0.5068,
+    "auc": 0.5028,
     "threshold": 0.8,
-    "base_rate": 0.3862,
-    "trades": 524,
-    "win_rate": 0.40649,
-    "avg": -0.00501,
-    "total": -2.62293,
-    "profit_factor": 0.66831,
-    "score": -3.38429,
-    "baseline_avg": -0.00349,
-    "baseline_trades": 13392
+    "base_rate": 0.3871,
+    "trades": 468,
+    "win_rate": 0.39316,
+    "avg": -0.00625,
+    "total": -2.92729,
+    "profit_factor": 0.58798,
+    "score": -3.56544,
+    "baseline_avg": -0.00346,
+    "baseline_trades": 13384
    },
    "position": {
-    "auc": 0.5095,
-    "threshold": 0.8,
-    "base_rate": 0.4238,
-    "trades": 758,
-    "win_rate": 0.46174,
-    "avg": 0.00015,
-    "total": 0.11624,
-    "profit_factor": 1.00698,
-    "score": -1.70883,
-    "baseline_avg": -0.00479,
-    "baseline_trades": 3838
+    "auc": 0.5076,
+    "threshold": 0.78,
+    "base_rate": 0.4251,
+    "trades": 871,
+    "win_rate": 0.47417,
+    "avg": 0.00053,
+    "total": 0.46592,
+    "profit_factor": 1.02569,
+    "score": -1.37896,
+    "baseline_avg": -0.00478,
+    "baseline_trades": 3833
    },
    "long": {
-    "auc": 0.5032,
+    "auc": 0.5031,
     "threshold": 0.8,
-    "base_rate": 0.4172,
-    "trades": 629,
-    "win_rate": 0.46105,
-    "avg": -0.00494,
-    "total": -3.10644,
-    "profit_factor": 0.82141,
-    "score": -4.76832,
-    "baseline_avg": -0.00668,
+    "base_rate": 0.419,
+    "trades": 621,
+    "win_rate": 0.4686,
+    "avg": -0.0029,
+    "total": -1.80193,
+    "profit_factor": 0.88671,
+    "score": -3.40226,
+    "baseline_avg": -0.00653,
     "baseline_trades": 1814
    }
   }
  },
  "model_history": [
-  {
-   "version": 93,
-   "trained_at": 1794835855212,
-   "variant": "position",
-   "threshold": 0.8,
-   "edge": false,
-   "avg": 5e-05,
-   "auc": 0.5105,
-   "baseline_avg": -0.0045
-  },
   {
    "version": 94,
    "trained_at": 1794899755328,
@@ -12483,17 +12556,23 @@
    "avg": 0.00015,
    "auc": 0.5095,
    "baseline_avg": -0.00479
+  },
+  {
+   "version": 133,
+   "trained_at": 1796891404165,
+   "variant": "position",
+   "threshold": 0.78,
+   "edge": false,
+   "avg": 0.00053,
+   "auc": 0.5076,
+   "baseline_avg": -0.00478
   }
  ],
  "directives": {
-  "risk_level": 0.2,
-  "min_confidence_adj": 0.05,
-  "symbol_bias": {
-   "XRP": "avoid",
-   "TRX": "avoid",
-   "ETH": "avoid"
-  },
-  "regime": "bear"
+  "risk_level": 0.8,
+  "min_confidence_adj": 0.0,
+  "symbol_bias": {},
+  "regime": "unknown"
  },
  "brain": {
   "created_at": 1796842338448,
@@ -12835,135 +12914,39 @@
    "description": "position style, buy when the model is at least 73% sure, target 2.4x / stop 2x the expected move, hold up to 72 h, 25% of equity per trade, only if btc_vol96 > 0.0024 and btc_r96 < -0.01231 and rel_r672 < -0.01085 and btc_r16 < 0.00602",
    "stats": {
     "search": {
-     "trades": 181,
-     "avg": 0.02737,
-     "win_rate": 0.6188,
-     "growth": 1.12888,
-     "score": 0.66844
+     "trades": 194,
+     "avg": 0.02316,
+     "win_rate": 0.5928,
+     "growth": 1.00808,
+     "score": 0.53377
     },
     "select": {
-     "trades": 30,
-     "avg": -0.01118,
-     "win_rate": 0.5,
-     "growth": -0.08712,
-     "score": -0.16808
+     "trades": 31,
+     "avg": -0.00102,
+     "win_rate": 0.5484,
+     "growth": -0.01173,
+     "score": -0.10085
     },
     "holdout": {
      "trades": 51,
-     "avg": 0.01844,
-     "win_rate": 0.5098,
-     "growth": 0.22823,
-     "score": 0.11456
+     "avg": 0.02556,
+     "win_rate": 0.6275,
+     "growth": 0.3192,
+     "score": 0.21166
     }
    },
    "edge": false,
    "baseline": {
-    "search": -0.00367,
-    "select": -0.00324,
-    "holdout": -0.0099
+    "search": -0.00355,
+    "select": -0.00331,
+    "holdout": -0.00914
    },
-   "generation": 205,
+   "generation": 206,
    "since": 1796628721158,
-   "model_version": 132
+   "model_version": 133
   },
-  "total_evaluated": 269871,
+  "total_evaluated": 271455,
   "generations": [
-   {
-    "gen": 86,
-    "ts": 1793046056670,
-    "model_version": 56,
-    "evaluated": 1396,
-    "rounds": 40,
-    "sample": [
-     -0.01313,
-     -0.01289,
-     -0.01277,
-     -0.01164,
-     -0.01152,
-     -0.01138,
-     -0.0111,
-     -0.0104,
-     -0.01014,
-     -0.00975,
-     -0.00919,
-     -0.00904,
-     -0.00888,
-     -0.00822,
-     -0.00791,
-     -0.00785,
-     -0.00784,
-     -0.00773,
-     -0.00773,
-     -0.00732,
-     -0.00729,
-     -0.00729,
-     -0.00729,
-     -0.00719,
-     -0.00618,
-     -0.00608,
-     -0.00603,
-     -0.00602,
-     -0.00601,
-     -0.00544,
-     -0.00543,
-     -0.00518,
-     -0.00491,
-     -0.00435,
-     -0.00435,
-     -0.00427,
-     -0.00426,
-     -0.00386,
-     -0.0035,
-     -0.00349,
-     -0.00349,
-     -0.00349,
-     -0.00337,
-     -0.00325,
-     -0.00318,
-     -0.0031,
-     -0.0031,
-     -0.00217,
-     -0.00144,
-     -0.00141,
-     -0.00141,
-     -0.00141,
-     -0.00141,
-     -0.0013,
-     -0.00126,
-     -0.00126,
-     -0.00126,
-     -0.00118,
-     -0.00114,
-     -0.00104,
-     -0.00101,
-     -0.00092,
-     -0.00087,
-     -0.00076,
-     -0.00059,
-     -0.00031,
-     -0.00019,
-     4e-05,
-     0.00029,
-     0.00038,
-     0.00038,
-     0.00049,
-     0.00054,
-     0.00054,
-     0.00054,
-     0.00168,
-     0.0017,
-     0.00213,
-     0.00225,
-     0.00349
-    ],
-    "seconds": 94.0,
-    "best_search_avg": 0.022,
-    "challenger_select_avg": 0.00168,
-    "champion_holdout_avg": 0.0645,
-    "champion_id": "00dba0b899",
-    "deployed": false,
-    "edge": true
-   },
    {
     "gen": 87,
     "ts": 1793081531933,
@@ -24387,6 +24370,102 @@
     "champion_id": "00dba0b899",
     "deployed": false,
     "edge": false
+   },
+   {
+    "gen": 206,
+    "ts": 1796891472615,
+    "model_version": 133,
+    "evaluated": 1584,
+    "rounds": 40,
+    "sample": [
+     -0.04495,
+     -0.04191,
+     -0.04075,
+     -0.03893,
+     -0.03604,
+     -0.03604,
+     -0.0344,
+     -0.03345,
+     -0.03345,
+     -0.03345,
+     -0.03345,
+     -0.03342,
+     -0.03325,
+     -0.03161,
+     -0.03138,
+     -0.03138,
+     -0.03138,
+     -0.03106,
+     -0.03062,
+     -0.03055,
+     -0.02981,
+     -0.02933,
+     -0.02925,
+     -0.02901,
+     -0.02876,
+     -0.02873,
+     -0.02866,
+     -0.02813,
+     -0.02769,
+     -0.02743,
+     -0.02699,
+     -0.02692,
+     -0.02692,
+     -0.02668,
+     -0.0264,
+     -0.0264,
+     -0.02639,
+     -0.02578,
+     -0.02533,
+     -0.02532,
+     -0.02521,
+     -0.02479,
+     -0.02479,
+     -0.02451,
+     -0.02434,
+     -0.02421,
+     -0.02284,
+     -0.02262,
+     -0.0226,
+     -0.02205,
+     -0.02191,
+     -0.02181,
+     -0.02181,
+     -0.02159,
+     -0.0214,
+     -0.02095,
+     -0.02012,
+     -0.01988,
+     -0.01971,
+     -0.01864,
+     -0.01851,
+     -0.01792,
+     -0.01497,
+     -0.01369,
+     -0.01203,
+     -0.01155,
+     -0.01155,
+     -0.01145,
+     -0.01007,
+     -0.00776,
+     -0.00714,
+     -0.00651,
+     0.00026,
+     0.00077,
+     0.00089,
+     0.00228,
+     0.00265,
+     0.00401,
+     0.00456,
+     0.00913
+    ],
+    "seconds": 65.9,
+    "best_search_avg": 0.04659,
+    "challenger_select_avg": -0.03345,
+    "champion_holdout_avg": 0.02556,
+    "champion_id": "00dba0b899",
+    "deployed": false,
+    "edge": false
    }
   ],
   "deployments": [
@@ -24627,406 +24706,6 @@
    }
   ],
   "points": [
-   [
-    146,
-    -0.01492,
-    0
-   ],
-   [
-    146,
-    -0.01328,
-    0
-   ],
-   [
-    146,
-    -0.01106,
-    0
-   ],
-   [
-    146,
-    -0.01073,
-    0
-   ],
-   [
-    146,
-    -0.00973,
-    0
-   ],
-   [
-    146,
-    -0.00923,
-    0
-   ],
-   [
-    146,
-    -0.00889,
-    0
-   ],
-   [
-    146,
-    -0.00878,
-    0
-   ],
-   [
-    146,
-    -0.0087,
-    0
-   ],
-   [
-    146,
-    -0.00869,
-    0
-   ],
-   [
-    146,
-    -0.00837,
-    0
-   ],
-   [
-    146,
-    -0.00823,
-    0
-   ],
-   [
-    146,
-    -0.00819,
-    0
-   ],
-   [
-    146,
-    -0.00796,
-    0
-   ],
-   [
-    146,
-    -0.00791,
-    0
-   ],
-   [
-    146,
-    -0.00785,
-    0
-   ],
-   [
-    146,
-    -0.00782,
-    0
-   ],
-   [
-    146,
-    -0.00751,
-    0
-   ],
-   [
-    146,
-    -0.00674,
-    0
-   ],
-   [
-    146,
-    -0.00657,
-    0
-   ],
-   [
-    146,
-    -0.00639,
-    0
-   ],
-   [
-    146,
-    -0.00612,
-    0
-   ],
-   [
-    146,
-    -0.0061,
-    0
-   ],
-   [
-    146,
-    -0.00605,
-    0
-   ],
-   [
-    146,
-    -0.00597,
-    0
-   ],
-   [
-    146,
-    -0.00587,
-    0
-   ],
-   [
-    146,
-    -0.00585,
-    0
-   ],
-   [
-    146,
-    -0.00578,
-    0
-   ],
-   [
-    146,
-    -0.00575,
-    0
-   ],
-   [
-    146,
-    -0.00564,
-    0
-   ],
-   [
-    146,
-    -0.00563,
-    0
-   ],
-   [
-    146,
-    -0.00562,
-    0
-   ],
-   [
-    146,
-    -0.0056,
-    0
-   ],
-   [
-    146,
-    -0.00554,
-    0
-   ],
-   [
-    146,
-    -0.00551,
-    0
-   ],
-   [
-    146,
-    -0.00548,
-    0
-   ],
-   [
-    146,
-    -0.00548,
-    0
-   ],
-   [
-    146,
-    -0.00542,
-    0
-   ],
-   [
-    146,
-    -0.00536,
-    0
-   ],
-   [
-    146,
-    -0.00536,
-    0
-   ],
-   [
-    146,
-    -0.00525,
-    0
-   ],
-   [
-    146,
-    -0.00524,
-    0
-   ],
-   [
-    146,
-    -0.00521,
-    0
-   ],
-   [
-    146,
-    -0.0052,
-    0
-   ],
-   [
-    146,
-    -0.00504,
-    0
-   ],
-   [
-    146,
-    -0.00503,
-    0
-   ],
-   [
-    146,
-    -0.005,
-    0
-   ],
-   [
-    146,
-    -0.00485,
-    0
-   ],
-   [
-    146,
-    -0.00477,
-    0
-   ],
-   [
-    146,
-    -0.00476,
-    0
-   ],
-   [
-    146,
-    -0.00474,
-    0
-   ],
-   [
-    146,
-    -0.0047,
-    0
-   ],
-   [
-    146,
-    -0.00468,
-    0
-   ],
-   [
-    146,
-    -0.00467,
-    0
-   ],
-   [
-    146,
-    -0.00467,
-    0
-   ],
-   [
-    146,
-    -0.00457,
-    0
-   ],
-   [
-    146,
-    -0.0043,
-    0
-   ],
-   [
-    146,
-    -0.00428,
-    0
-   ],
-   [
-    146,
-    -0.00413,
-    0
-   ],
-   [
-    146,
-    -0.00411,
-    0
-   ],
-   [
-    146,
-    -0.00382,
-    0
-   ],
-   [
-    146,
-    -0.00375,
-    0
-   ],
-   [
-    146,
-    -0.00256,
-    0
-   ],
-   [
-    146,
-    -0.00251,
-    0
-   ],
-   [
-    146,
-    -0.00197,
-    0
-   ],
-   [
-    146,
-    -0.00143,
-    0
-   ],
-   [
-    146,
-    -0.00109,
-    0
-   ],
-   [
-    146,
-    -0.00082,
-    0
-   ],
-   [
-    146,
-    -0.00069,
-    0
-   ],
-   [
-    146,
-    -0.00059,
-    0
-   ],
-   [
-    146,
-    0.00058,
-    0
-   ],
-   [
-    146,
-    0.00826,
-    0
-   ],
-   [
-    146,
-    0.01002,
-    0
-   ],
-   [
-    146,
-    0.01111,
-    0
-   ],
-   [
-    146,
-    0.01247,
-    0
-   ],
-   [
-    146,
-    0.01404,
-    0
-   ],
-   [
-    146,
-    0.01508,
-    0
-   ],
-   [
-    146,
-    0.01633,
-    0
-   ],
-   [
-    146,
-    0.01699,
-    0
-   ],
-   [
-    146,
-    0.01938,
-    0
-   ],
    [
     147,
     -0.0206,
@@ -48628,6 +48307,406 @@
     0
    ],
    [
+    206,
+    -0.04495,
+    0
+   ],
+   [
+    206,
+    -0.04191,
+    0
+   ],
+   [
+    206,
+    -0.04075,
+    0
+   ],
+   [
+    206,
+    -0.03893,
+    0
+   ],
+   [
+    206,
+    -0.03604,
+    0
+   ],
+   [
+    206,
+    -0.03604,
+    0
+   ],
+   [
+    206,
+    -0.0344,
+    0
+   ],
+   [
+    206,
+    -0.03345,
+    0
+   ],
+   [
+    206,
+    -0.03345,
+    0
+   ],
+   [
+    206,
+    -0.03345,
+    0
+   ],
+   [
+    206,
+    -0.03345,
+    0
+   ],
+   [
+    206,
+    -0.03342,
+    0
+   ],
+   [
+    206,
+    -0.03325,
+    0
+   ],
+   [
+    206,
+    -0.03161,
+    0
+   ],
+   [
+    206,
+    -0.03138,
+    0
+   ],
+   [
+    206,
+    -0.03138,
+    0
+   ],
+   [
+    206,
+    -0.03138,
+    0
+   ],
+   [
+    206,
+    -0.03106,
+    0
+   ],
+   [
+    206,
+    -0.03062,
+    0
+   ],
+   [
+    206,
+    -0.03055,
+    0
+   ],
+   [
+    206,
+    -0.02981,
+    0
+   ],
+   [
+    206,
+    -0.02933,
+    0
+   ],
+   [
+    206,
+    -0.02925,
+    0
+   ],
+   [
+    206,
+    -0.02901,
+    0
+   ],
+   [
+    206,
+    -0.02876,
+    0
+   ],
+   [
+    206,
+    -0.02873,
+    0
+   ],
+   [
+    206,
+    -0.02866,
+    0
+   ],
+   [
+    206,
+    -0.02813,
+    0
+   ],
+   [
+    206,
+    -0.02769,
+    0
+   ],
+   [
+    206,
+    -0.02743,
+    0
+   ],
+   [
+    206,
+    -0.02699,
+    0
+   ],
+   [
+    206,
+    -0.02692,
+    0
+   ],
+   [
+    206,
+    -0.02692,
+    0
+   ],
+   [
+    206,
+    -0.02668,
+    0
+   ],
+   [
+    206,
+    -0.0264,
+    0
+   ],
+   [
+    206,
+    -0.0264,
+    0
+   ],
+   [
+    206,
+    -0.02639,
+    0
+   ],
+   [
+    206,
+    -0.02578,
+    0
+   ],
+   [
+    206,
+    -0.02533,
+    0
+   ],
+   [
+    206,
+    -0.02532,
+    0
+   ],
+   [
+    206,
+    -0.02521,
+    0
+   ],
+   [
+    206,
+    -0.02479,
+    0
+   ],
+   [
+    206,
+    -0.02479,
+    0
+   ],
+   [
+    206,
+    -0.02451,
+    0
+   ],
+   [
+    206,
+    -0.02434,
+    0
+   ],
+   [
+    206,
+    -0.02421,
+    0
+   ],
+   [
+    206,
+    -0.02284,
+    0
+   ],
+   [
+    206,
+    -0.02262,
+    0
+   ],
+   [
+    206,
+    -0.0226,
+    0
+   ],
+   [
+    206,
+    -0.02205,
+    0
+   ],
+   [
+    206,
+    -0.02191,
+    0
+   ],
+   [
+    206,
+    -0.02181,
+    0
+   ],
+   [
+    206,
+    -0.02181,
+    0
+   ],
+   [
+    206,
+    -0.02159,
+    0
+   ],
+   [
+    206,
+    -0.0214,
+    0
+   ],
+   [
+    206,
+    -0.02095,
+    0
+   ],
+   [
+    206,
+    -0.02012,
+    0
+   ],
+   [
+    206,
+    -0.01988,
+    0
+   ],
+   [
+    206,
+    -0.01971,
+    0
+   ],
+   [
+    206,
+    -0.01864,
+    0
+   ],
+   [
+    206,
+    -0.01851,
+    0
+   ],
+   [
+    206,
+    -0.01792,
+    0
+   ],
+   [
+    206,
+    -0.01497,
+    0
+   ],
+   [
+    206,
+    -0.01369,
+    0
+   ],
+   [
+    206,
+    -0.01203,
+    0
+   ],
+   [
+    206,
+    -0.01155,
+    0
+   ],
+   [
+    206,
+    -0.01155,
+    0
+   ],
+   [
+    206,
+    -0.01145,
+    0
+   ],
+   [
+    206,
+    -0.01007,
+    0
+   ],
+   [
+    206,
+    -0.00776,
+    0
+   ],
+   [
+    206,
+    -0.00714,
+    0
+   ],
+   [
+    206,
+    -0.00651,
+    0
+   ],
+   [
+    206,
+    0.00026,
+    0
+   ],
+   [
+    206,
+    0.00077,
+    0
+   ],
+   [
+    206,
+    0.00089,
+    0
+   ],
+   [
+    206,
+    0.00228,
+    0
+   ],
+   [
+    206,
+    0.00265,
+    0
+   ],
+   [
+    206,
+    0.00401,
+    0
+   ],
+   [
+    206,
+    0.00456,
+    0
+   ],
+   [
+    206,
+    0.00913,
+    0
+   ],
+   [
     1,
     0.00374,
     1
@@ -48660,73 +48739,13 @@
   ],
   "ideas": [
    {
-    "name": "Odbicie z kr\u00f3tkiego dna tylko przy rosn\u0105cej zmienno\u015bci",
-    "source": "internet research: B\u0142\u0119dne sygna\u0142y: r_96, r_1, r_2, r_4, d_ema200, vol_ratio, bb, atr",
-    "rule": "r_96 > -0.005 and vol_ratio > 1 and bb > -0.2",
-    "why": "Bot kupowa\u0142 na sygna\u0142ach kr\u00f3tkoterminowych, gdy kr\u00f3tkoterminowe momentum by\u0142o ujemne, a \u015brednie straty by\u0142y wi\u0119ksze ni\u017c zyski. Dodanie warunku rosn\u0105cej zmienno\u015bci (vol_ratio > 1) i odbicia z dolnej Bollinger Bands (bb > -0.2) odrzuci\u0142by sygna\u0142y kupna w kr\u00f3tkich trendach spadkowych, gdzie bot systema",
-    "gain": 0.0,
-    "tested_at": 1796807015401,
-    "model_version": 132,
-    "adopted": false
-   },
-   {
-    "name": "Unikaj sygna\u0142\u00f3w kupna przy spadaj\u0105cym kr\u00f3tkim momentum i wysokiej zmienno\u015bci",
-    "source": "internet research: B\u0142\u0119dne sygna\u0142y: r_1, r_2, r_4, r_96, atr, vol_ratio",
-    "rule": "r_16 < -0.001 and r_4 < -0.0005 and atr > 0.00415",
-    "why": "Bot kupowa\u0142 na sygna\u0142ach kr\u00f3tkoterminowych, gdy kr\u00f3tkoterminowe momentum by\u0142o ujemne, a \u015brednie straty by\u0142y wi\u0119ksze ni\u017c zyski. Warunek spadaj\u0105cego momentum (r_16 < -0.001, r_4 < -0.0005) i wysokiej zmienno\u015bci (atr > mediany) odrzuci\u0142by sygna\u0142y kupna w kr\u00f3tkich trendach spadkowych, gdzie bot systemat",
-    "gain": 0.0,
-    "tested_at": 1796807015401,
-    "model_version": 132,
-    "adopted": false
-   },
-   {
-    "name": "Odrzu\u0107 sygna\u0142y kupna przy kr\u00f3tkim momentum ujemnym i trendzie spadkowym",
-    "source": "internet research: B\u0142\u0119dne sygna\u0142y: r_96, d_ema200, ema_trend, vol_ratio, atr",
-    "rule": "r_96 < -0.005 and d_ema200 < -0.005 and ema_trend < -0.001",
-    "why": "Bot kupowa\u0142 na sygna\u0142ach kr\u00f3tkoterminowych, gdy kr\u00f3tkoterminowe momentum by\u0142o ujemne, a \u015brednie straty by\u0142y wi\u0119ksze ni\u017c zyski. Warunek kr\u00f3tkiego ujemnego momentum (r_96 < -0.005) i spadaj\u0105cego trendu (d_ema200 < -0.005, ema_trend < -0.001) odrzuci\u0142by sygna\u0142y kupna w kr\u00f3tkich trendach spadkowych, gdz",
-    "gain": 0.0,
-    "tested_at": 1796807015401,
-    "model_version": 132,
-    "adopted": false
-   },
-   {
-    "name": "unikaj btc_r96 >= 0.007662",
-    "source": "own mistakes (auto)",
-    "rule": "btc_r96 < 0.00766",
-    "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-    "gain": 0.0,
-    "tested_at": 1796804305845,
-    "model_version": 132,
-    "adopted": false
-   },
-   {
-    "name": "Wolumen Bitcoin vs 24h",
-    "source": "internet research: arXiv: Neckpinches in a Positively Curved Market + CoinDesk: Braiins warns of Bitcoin mining attacks",
-    "rule": "btc_vol96 > 0.0015 and btc_r96 < -0.025",
-    "why": "Wczoraj Bitcoin spad\u0142 o 2.6% (btc_r96 = -0.02605), a jego wolumen (btc_vol96) jest niski (0.00104). Zgodnie z arXiviem o 'Neckpinches' w rynku, spadek wolumenu w po\u0142\u0105czeniu z spadkiem ceny mo\u017ce wskazywa\u0107 na 'hashrate hijacking' (atak na minowanie), co jest krytyczne dla stabilno\u015bci. W poprzednich b\u0142",
-    "gain": 0.0,
-    "tested_at": 1796804305845,
-    "model_version": 132,
-    "adopted": false
-   },
-   {
-    "name": "Trend 50 vs 200-candle",
-    "source": "internet research: arXiv: Gated Payoff-Weighted Net Profit Maximization + bot's mistakes",
-    "rule": "d_ema200 < -0.023 and ema_trend < -0.001",
-    "why": "W poprzednich b\u0142\u0119dach botu, gdy trend 50-candle vs 200-candle (ema_trend) by\u0142 ujemny (avg -0.01922), straty by\u0142y wi\u0119ksze. Zgodnie z arXiviem 'Gated Payoff-Weighted Net Profit Maximization', spadek w trendzie mo\u017ce by\u0107 zbyt przewidywalny bez uwzgl\u0119dnienia koszt\u00f3w transakcyjnych. W dzisiejszych warunka",
-    "gain": 0.0,
-    "tested_at": 1796804305845,
-    "model_version": 132,
-    "adopted": false
-   },
-   {
     "name": "Panika to nie sygna\u0142: krach BTC + relatywny spadek + cichy handel",
     "source": "internet research: Bot's mistakes: btc_r96, r_96, rel_r96, vz; rejected vz<0.7 alone, but the combination with a deep BTC 24h drop is a distinct regime",
     "rule": "r_96 < -0.01231 and rel_r96 < -0.005 and vz < 0.7",
     "why": "W panice (Fear 6-13) krach BTC i relatywny spadek to ucieczka kapita\u0142u, a nie wej\u015bcie. Bot ju\u017c traci\u0142 na czystym vz<0.7, wi\u0119c filtruje to, by nie kupowa\u0107 w panice, gdy rynek jest cichy i BTC spada \u2014 to dok\u0142adnie profil, w kt\u00f3rym algorytmy newsowe i LLM synchronizuj\u0105 si\u0119 i wyprzedaj\u0105.",
     "gain": 0.0,
-    "tested_at": 1796804305845,
-    "model_version": 132,
+    "tested_at": 1796891472615,
+    "model_version": 133,
     "adopted": false
    },
    {
@@ -48735,8 +48754,8 @@
     "rule": "r_96 < -0.005 and r_2016 < -0.05 and vz < 0.7",
     "why": "Kr\u00f3tkie odbicie BTC (r_96 < -0.005) bez potwierdzenia d\u0142ugiego trendu (r_2016 < -0.05) i przy niskiej wolumenie (vz < 0.7) to typ sygna\u0142u, kt\u00f3ry bot ju\u017c odrzuci\u0142 \u2014 odbicie bez fundamentu trendu.",
     "gain": 0.0,
-    "tested_at": 1796804305845,
-    "model_version": 132,
+    "tested_at": 1796891472615,
+    "model_version": 133,
     "adopted": false
    },
    {
@@ -48745,8 +48764,8 @@
     "rule": "rsi < 0.45 and vz < 0.6 and vol_ratio < 0.8",
     "why": "Oversold (rsi < 0.45) przy niskiej wolumenie (vz < 0.6) i spadaj\u0105cej zmienno\u015bci (vol_ratio < 0.8) to sygna\u0142, kt\u00f3ry bot ju\u017c odrzuci\u0142 \u2014 brak wolumenu oznacza brak potwierdzenia odrodzenia.",
     "gain": 0.0,
-    "tested_at": 1796804305845,
-    "model_version": 132,
+    "tested_at": 1796891472615,
+    "model_version": 133,
     "adopted": false
    },
    {
@@ -48755,8 +48774,8 @@
     "rule": "rank_r96 < 0.4 and rel_r96 < -0.005 and r_96 < -0.005",
     "why": "Regu\u0142a odrzuca sygna\u0142y, gdy coin ma s\u0142aby ranking momentum (rank_r96 < 0.4) i negatywne relatywne odchylenie (rel_r96 < -0.005), co chroni przed fa\u0142szywymi odbiciami w warunkach rekordowych outflow\u00f3w ETF.",
     "gain": 0.0,
-    "tested_at": 1796804305845,
-    "model_version": 132,
+    "tested_at": 1796891472615,
+    "model_version": 133,
     "adopted": false
    },
    {
@@ -48765,8 +48784,8 @@
     "rule": "rsi < 0.45 and vz < 0.7 and vol_ratio < 0.8",
     "why": "To dok\u0142adnie kombinacja, kt\u00f3ra ju\u017c by\u0142a odrzucona, ale rozszerzenie progu vz z 0.6 do 0.7 i dodanie vol_ratio < 0.8 (zamiast 0.85) mo\u017ce jeszcze mocniej wykluczy\u0107 te sygna\u0142y. RSI < 0.45 oznacza silny spadkowy trend, a niski wolumen sugeruje brak potwierdzenia. Rosn\u0105ca zmienno\u015b\u0107 (vol_ratio < 0.8) ozna",
     "gain": 0.0,
-    "tested_at": 1796804305845,
-    "model_version": 132,
+    "tested_at": 1796891472615,
+    "model_version": 133,
     "adopted": false
    },
    {
@@ -48775,8 +48794,8 @@
     "rule": "btc_r96 > -0.01231 and r_96 > -0.005 and rank_r96 > 0.4",
     "why": "Bot kupowa\u0142 na negatywnym momentum BTC, ale dzi\u015b BTC odwr\u00f3ci\u0142 spadki \u2014 odbicie na poziomie -1.2% to sygna\u0142, \u017ce krzywa \u015bmierci jest tylko chwilowa, a nie trwa\u0142e wyczerpanie.",
     "gain": 0.0,
-    "tested_at": 1796804305845,
-    "model_version": 132,
+    "tested_at": 1796891472615,
+    "model_version": 133,
     "adopted": false
    },
    {
@@ -48785,8 +48804,8 @@
     "rule": "d_ema200 < -0.02389 and ema_trend < -0.001 and atr < 0.00414",
     "why": "Bot kupowa\u0142 na negatywnym momentum BTC, ale dzi\u015b BTC odwr\u00f3ci\u0142 spadki \u2014 odbicie na poziomie -1.2% to sygna\u0142, \u017ce krzywa \u015bmierci jest tylko chwilowa, a nie trwa\u0142e wyczerpanie.",
     "gain": 0.0,
-    "tested_at": 1796804305845,
-    "model_version": 132,
+    "tested_at": 1796891472615,
+    "model_version": 133,
     "adopted": false
    },
    {
@@ -48795,65 +48814,125 @@
     "rule": "range_pos < 0.3 and btc_r96 < -0.01231",
     "why": "Kupno na dnie dzisiejszego zakresu (range_pos < 0.3) oznacza, \u017ce cena spad\u0142a dzi\u015b, a Bitcoin jest s\u0142aby. To sugeruje, \u017ce model kupuje na dnie, co jest ryzykowne. Dodanie filtra btc_r96 < -0.01231 eliminuje sygna\u0142y, gdy Bitcoin jest w g\u0142\u0119bokim spadku.",
     "gain": 0.0,
-    "tested_at": 1796804305845,
-    "model_version": 132,
+    "tested_at": 1796891472615,
+    "model_version": 133,
     "adopted": false
+   },
+   {
+    "name": "Wolumen i zmienno\u015b\u0107 potwierdzaj\u0105 sygna\u0142",
+    "source": "internet research: B\u0142\u0105d botu: r_96 < -0.01231 and rel_r96 < -0.005 and vz < 0.7",
+    "rule": "vz > 0.7 and vol_ratio > 0.8 and r_96 > -0.005",
+    "why": "To przeciwie\u0144stwo poprzedniego filtra - sygna\u0142 zostaje tylko gdy wolumen i zmienno\u015b\u0107 s\u0105 wysokie (potwierdzenie), a kr\u00f3tkoterminowy zwrot jest dodatni. To eliminuje sygna\u0142y, kt\u00f3re by\u0142y generowane na niskim wolumenie i niskiej zmienno\u015bci, co by\u0142o g\u0142\u00f3wnym b\u0142\u0119dem botu.",
+    "gain": 0.0,
+    "tested_at": 1796891472615,
+    "model_version": 133,
+    "adopted": false
+   },
+   {
+    "name": "Ostro\u017cne wej\u015bcie przy niskim RSI i niskiej zmienno\u015bci",
+    "source": "internet research: Badanie 'Do Candlestick Charts Suffice?' pokazuje, \u017ce r\u0119czne wska\u017aniki techniczne nie dodaj\u0105 warto\u015bci ponad dane OHLC, a badanie 'Gated Payoff-Weighted NPM' pokazuje, \u017ce przewidywan",
+    "rule": "rsi < 0.42 and vol_ratio < 0.85 and vz < 0.62",
+    "why": "Regu\u0142a ogranicza ryzyko wej\u015bcia na bazie przesadzonego optymizmu technicznego (niski RSI) w warunkach rosn\u0105cej zmienno\u015bci (vol_ratio < 0.85) i niskiej aktywno\u015bci (vz < 0.62), co chroni przed fa\u0142szywymi odbiciami w warunkach Extreme Fear.",
+    "gain": 0.0,
+    "tested_at": 1796891472615,
+    "model_version": 133,
+    "adopted": false
+   },
+   {
+    "name": "Odbicie BTC bez potwierdzenia obj\u0119to\u015bci",
+    "source": "internet research: Aktualna strategia wymaga btc_vol96 > 0.0024 i btc_r96 < -0.01231, ale badanie Decrypt pokazuje rekordowe outflowy ETF\u00f3w (-5,5 mld USD w November), co sugeruje presj\u0119 sprzeda\u017cy mimo",
+    "rule": "btc_r96 < -0.01231 and btc_vol96 < 0.0024 and r_96 < -0.005",
+    "why": "Regu\u0142a odrzuca sygna\u0142y odbicia BTC, gdy obj\u0119to\u015b\u0107 jest zbyt niska (btc_vol96 < 0.0024), co chroni przed fa\u0142szywymi odbiciami w warunkach rekordowych outflow\u00f3w ETF.",
+    "gain": 0.0,
+    "tested_at": 1796891472615,
+    "model_version": 133,
+    "adopted": false
+   },
+   {
+    "name": "Sygna\u0142 kupna w panice to pu\u0142apka",
+    "source": "internet research: B\u0142\u0119dy botu: btc_r96 i r_96 maj\u0105 \u015brednio u przegranych -0.00142 / -0.01042, a u wygranych -0.02138 / -0.03215; dzi\u015b Bitcoin odbi\u0142 z do\u0142ka po fa\u0142szywym alarmie kryptograficznym.",
+    "rule": "btc_r96 < -0.01231 and r_96 < -0.00081 and d_ema200 < -0.00137",
+    "why": "Bot kupuje w panice, ale panika dzi\u015b by\u0142a wywo\u0142ana teoretycznym zagro\u017ceniem, kt\u00f3re nie ma realnych skutk\u00f3w \u2014 to dok\u0142adnie przypadek, w kt\u00f3rym g\u0142\u0119boka bessa nie jest sygna\u0142em wej\u015bcia. Warunek odrzuca sygna\u0142y, gdy Bitcoin i rynek s\u0105 w g\u0142\u0119bokiej ujemnej bessie, bo to najgorszy moment dla kupna.",
+    "gain": 0.0,
+    "tested_at": 1796891472615,
+    "model_version": 133,
+    "adopted": false
+   },
+   {
+    "name": "Panika bez potwierdzenia trendu",
+    "source": "internet research: B\u0142\u0119dy botu: ema_trend i d_ema200 maj\u0105 \u015brednio u przegranych -0.01139 / -0.01533, a u wygranych -0.01891 / -0.02736; indeksy i z\u0142oto spadaj\u0105, a indeksy i z\u0142oto spadaj\u0105, a indeksy i z",
+    "rule": "rsi > 0.3516 and vol_ratio < 0.8963 and d_ema50 < -0.00015",
+    "why": "RSI poni\u017cej 0.3516 oznacza g\u0142\u0119bok\u0105 przecen\u0119, ale je\u015bli kr\u00f3tkoterminowa zmienno\u015b\u0107 spada i \u015brednia 50-candle jest poni\u017cej ceny, to panika jest tylko spadkiem bez potwierdzenia odwr\u00f3cenia trendu \u2014 bot kupuje w spadaj\u0105cym rynku.",
+    "gain": 0.0,
+    "tested_at": 1796891472615,
+    "model_version": 133,
+    "adopted": false
+   },
+   {
+    "name": "Panika bez potwierdzenia trendu",
+    "source": "internet research: B\u0142\u0119dy botu: btc_r96 i r_96 maj\u0105 \u015brednio u przegranych -0.00142 / -0.01042, a u wygranych -0.02138 / -0.03215; indeksy i z\u0142oto spadaj\u0105, a indeksy i z\u0142oto spadaj\u0105, a indeksy i z\u0142oto s",
+    "rule": "btc_r16 < 0.00602 and btc_r96 < -0.01231 and rel_r672 < -0.01085",
+    "why": "Bot kupuje w panice, ale panika dzi\u015b by\u0142a wywo\u0142ana teoretycznym zagro\u017ceniem, kt\u00f3re nie ma realnych skutk\u00f3w \u2014 to dok\u0142adnie przypadek, w kt\u00f3rym g\u0142\u0119boka bessa nie jest sygna\u0142em wej\u015bcia. Warunek odrzuca sygna\u0142y, gdy Bitcoin i rynek s\u0105 w g\u0142\u0119bokiej ujemnej bessie, bo to najgorszy moment dla kupna.",
+    "gain": 0.0,
+    "tested_at": 1796891472615,
+    "model_version": 133,
+    "adopted": true
    }
   ],
   "mistakes": {
-   "created_at": 1796806971365,
-   "model_version": 132,
-   "signals": 30354,
-   "losers": 17533,
+   "created_at": 1796891407715,
+   "model_version": 133,
+   "signals": 29611,
+   "losers": 16971,
    "patterns": [
     {
      "feature": "btc_r96",
      "meaning": "Bitcoin return over the last 24 hours",
-     "strength": 0.394,
-     "losers_avg": -0.001,
-     "winners_avg": -0.01499
+     "strength": 0.395,
+     "losers_avg": -0.00093,
+     "winners_avg": -0.01497
     },
     {
      "feature": "r_96",
      "meaning": "return over the last 24 hours",
-     "strength": 0.306,
-     "losers_avg": -0.0071,
-     "winners_avg": -0.02281
+     "strength": 0.333,
+     "losers_avg": -0.00713,
+     "winners_avg": -0.02352
     },
     {
      "feature": "d_ema200",
      "meaning": "price vs its 200-candle (50 h) average",
-     "strength": 0.235,
-     "losers_avg": -0.01206,
-     "winners_avg": -0.02034
+     "strength": 0.259,
+     "losers_avg": -0.01223,
+     "winners_avg": -0.02113
     },
     {
      "feature": "ema_trend",
      "meaning": "50-candle average vs 200-candle average (positive = uptrend)",
-     "strength": 0.224,
-     "losers_avg": -0.00929,
-     "winners_avg": -0.0143
+     "strength": 0.253,
+     "losers_avg": -0.00932,
+     "winners_avg": -0.01489
     },
     {
-     "feature": "atr",
-     "meaning": "average true range as a fraction of price",
-     "strength": 0.199,
-     "losers_avg": 0.00571,
-     "winners_avg": 0.00688
+     "feature": "d_ema50",
+     "meaning": "price vs its 50-candle (12.5 h) average",
+     "strength": 0.187,
+     "losers_avg": -0.00304,
+     "winners_avg": -0.00661
     }
    ],
    "candidates": [
     {
-     "name": "unikaj btc_r96 >= 0.007662",
-     "gain_on_old_data": 0.00516
+     "name": "unikaj r_96 >= 0.006167",
+     "gain_on_old_data": 0.00548
     },
     {
-     "name": "unikaj r_96 >= 0.006796",
-     "gain_on_old_data": 0.00505
+     "name": "unikaj btc_r96 >= 0.007335",
+     "gain_on_old_data": 0.00538
     },
     {
-     "name": "unikaj btc_r96 >= 0.01441",
-     "gain_on_old_data": 0.00442
+     "name": "unikaj r_96 >= 0.01482",
+     "gain_on_old_data": 0.00438
     }
    ]
   },
