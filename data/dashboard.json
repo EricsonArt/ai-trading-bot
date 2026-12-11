@@ -1,5 +1,5 @@
 {
- "generated_at": 1796954179651,
+ "generated_at": 1796970145752,
  "last_candle": 1796952600000,
  "start_ts": 1790508600000,
  "start_cash": 1000.0,
@@ -12672,12 +12672,12 @@
   "regime": "bear"
  },
  "brain": {
-  "created_at": 1796939129566,
-  "source": "local",
-  "model": "mimo2.6:9b",
+  "created_at": 1796970145735,
+  "source": "cloud",
+  "model": "qwen3:4b",
   "directives": {
    "risk_level": 0.2,
-   "min_confidence_adj": 0.05,
+   "min_confidence_adj": -0.02,
    "symbol_bias": {
     "LTC": "reduce",
     "XRP": "avoid",
@@ -12686,17 +12686,17 @@
    },
    "regime": "bear"
   },
-  "reasoning": "Rynek jest w panice (Fear & Greed 5), BTC spad\u0142 o 35.6% w 30 dni, a model ma zero edge na danych testowych. Main straci\u0142 0.45% na dw\u00f3ch transakcjach, wi\u0119c nie zwi\u0119kszam ryzyka. Praktyka +8.31% na 10 transakcjach to zbyt ma\u0142y pr\u00f3bk\u0119, by wierzy\u0107 w edge.",
+  "reasoning": "Model nie ma udowodnionego edge dla maina (win rate 47%, avg -0.04%/trade). Main konta spad\u0142 o 0.45% w 2 transakcjach. Practice konta daje 8.31% na 10 transakcjach, ale sample jest za ma\u0142y. Wszystkie sygna\u0142y modelu maj\u0105 poni\u017cej 0.78, wi\u0119c nie trzeba ryzykowa\u0107. Wzgl\u0119dem F&G 5 (panika) unikaj XRP/TRX/ETH i zmniejsz ryzyko na LTC.",
   "new_lessons": [
    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-   "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
+   "Practice 10 transakcji +8.31% \u2014 sample za ma\u0142y, edge nieudowodniony",
    "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
   ],
   "lessons": [
    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-   "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-   "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
    "Practice 10 transakcji +8.31% \u2014 sample za ma\u0142y, edge nieudowodniony",
+   "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
+   "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
    "Main 2/2 strata (-0.45%) przy F&G 5 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
    "Practice 10 transakcji +8.31% \u2014 sample za ma\u0142y, edge nie udowodniony",
    "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nie udowodniony",
@@ -12706,9 +12706,32 @@
    "Main 2/2 strata (-0.45%) przy F&G 6 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
    "Practice +8.05% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony"
   ],
-  "seconds": 7.6
+  "seconds": 218.2
  },
  "brain_journal": [
+  {
+   "created_at": 1796970145735,
+   "source": "cloud",
+   "model": "qwen3:4b",
+   "directives": {
+    "risk_level": 0.2,
+    "min_confidence_adj": -0.02,
+    "symbol_bias": {
+     "LTC": "reduce",
+     "XRP": "avoid",
+     "TRX": "avoid",
+     "ETH": "avoid"
+    },
+    "regime": "bear"
+   },
+   "reasoning": "Model nie ma udowodnionego edge dla maina (win rate 47%, avg -0.04%/trade). Main konta spad\u0142 o 0.45% w 2 transakcjach. Practice konta daje 8.31% na 10 transakcjach, ale sample jest za ma\u0142y. Wszystkie sygna\u0142y modelu maj\u0105 poni\u017cej 0.78, wi\u0119c nie trzeba ryzykowa\u0107. Wzgl\u0119dem F&G 5 (panika) unikaj XRP/TRX/ETH i zmniejsz ryzyko na LTC.",
+   "new_lessons": [
+    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
+    "Practice 10 transakcji +8.31% \u2014 sample za ma\u0142y, edge nieudowodniony",
+    "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
+   ],
+   "equity_at": 995.52
+  },
   {
    "created_at": 1796939129566,
    "source": "local",
@@ -12910,29 +12933,6 @@
     "Main 2/2 strata (-0.45%) przy F&G 5 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
     "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
     "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
-   ],
-   "equity_at": 995.52
-  },
-  {
-   "created_at": 1796809644088,
-   "source": "local",
-   "model": "mimo2.6:9b",
-   "directives": {
-    "risk_level": 0.2,
-    "min_confidence_adj": 0.05,
-    "symbol_bias": {
-     "DOT": "reduce",
-     "XRP": "avoid",
-     "TRX": "avoid",
-     "ETH": "avoid"
-    },
-    "regime": "bear"
-   },
-   "reasoning": "Rynek jest w silnym strachu (Fear & Greed 5), BTC spad\u0142 o 34.7% w 30 dni, a model ma zero edge na mainie. Ostatnie dwie transakcje maina straci\u0142y -0.45%, wi\u0119c nie zwi\u0119kszam ryzyka. Practice +8.31% na 10 transakcjach to sample za ma\u0142y, edge nieudowodniony. Wszystkie sygna\u0142y kupna s\u0105 poni\u017cej threshold 0.71, wi\u0119c model nie ma \u017cadnego aktywnego sygna\u0142u.",
-   "new_lessons": [
-    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-    "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-    "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
    ],
    "equity_at": 995.52
   }
@@ -49035,17 +49035,17 @@
    ]
   },
   "research": {
-   "created_at": 1796893849137,
+   "created_at": 1796969925279,
    "source": "cloud",
    "model": "qwen3:4b",
-   "seconds": 459.7,
-   "digest": "Dzi\u015b w krypty w domenie krytycznych rynk\u00f3w i ryzyka kwantowych, gdzie Hong Kong wprowadzi\u0142 obni\u017cenie podatku na krypto, a Ethereum i Solana pracuj\u0105 nad zabezpieczeniem przed atakami kwantowymi. Na rynku Bitcoin, zyski w ostatnich 24 godzinach s\u0105 niskie, a ryzyko spadania wzrasta. Krytyczne jest te\u017c zr\u00f3wnowa\u017cenie mi\u0119dzy ryzykiem a p\u0142ynno\u015bci\u0105 w obliczu wzrostu koszt\u00f3w kwantowych.",
+   "seconds": 413.5,
+   "digest": "W dzisiejszych rynkach kryptowalutowych obecna strona zwi\u0119ksza si\u0119 wraz z wzrostem inflacji w USA i obecno\u015bci AI w finansach. Bitcoin spada poni\u017cej $48k, a kryptowaluty s\u0105 w stanie zwi\u0119kszenia si\u0119 wraz z ryzykiem. Warto zwr\u00f3ci\u0107 uwag\u0119 na quantum security i potencjalne efekty na rynki.",
    "mood": "fear",
    "fng": [
     {
      "value": 5,
      "label": "Extreme Fear",
-     "ts": 1796860800000
+     "ts": 1796947200000
     }
    ],
    "used": [
@@ -49059,6 +49059,16 @@
     "CoinDesk: HTTPError"
    ],
    "items": [
+    {
+     "kind": "arXiv research",
+     "title": "Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach",
+     "url": "http://arxiv.org/abs/2612.16128v1"
+    },
+    {
+     "kind": "arXiv research",
+     "title": "Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance",
+     "url": "http://arxiv.org/abs/2612.15702v1"
+    },
     {
      "kind": "arXiv research",
      "title": "Semantic Dispersion in Earnings Conference Calls and Stock Market Reactions",
@@ -49080,116 +49090,106 @@
      "url": "http://arxiv.org/abs/2612.10372v1"
     },
     {
-     "kind": "arXiv research",
-     "title": "One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly",
-     "url": "http://arxiv.org/abs/2612.09851v1"
-    },
-    {
-     "kind": "arXiv research",
-     "title": "Context Trading in the G20 Context",
-     "url": "http://arxiv.org/abs/2612.08823v1"
-    },
-    {
      "kind": "Cointelegraph",
      "title": "Here\u2019s what happened in crypto today",
      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "kind": "Cointelegraph",
-     "title": "Hong Kong passes crypto tax break, courting funds and family offices",
-     "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+     "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "kind": "Cointelegraph",
-     "title": "Anthropic\u2019s elliptic curve attack could cost \u2018hundreds of millions to billions\u2019",
-     "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "title": "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
+     "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "kind": "Cointelegraph",
-     "title": "Broadridge pilots stock tokenization for employee shareholders",
-     "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+     "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "kind": "Cointelegraph",
-     "title": "Fed\u2019s Warsh holds hawkish line as inflation outlook shows signs of relief",
-     "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
+     "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "kind": "Cointelegraph",
-     "title": "Cypherpunk moves to shore up share price with reverse stock split",
-     "url": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "title": "Hong Kong\u2019s quantum warning, 7 blockchains already PQAI: Asia Express",
+     "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "kind": "Decrypt",
-     "title": "AI Productivity Gains Won\u2019t Prevent More Rate Hikes, Fed Chair Says",
-     "url": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed"
+     "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+     "url": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike"
     },
     {
      "kind": "Decrypt",
-     "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-     "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade"
+     "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+     "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china"
     },
     {
      "kind": "Decrypt",
-     "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-     "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad"
+     "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+     "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
     },
     {
      "kind": "Decrypt",
-     "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-     "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps"
+     "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+     "url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training"
     },
     {
      "kind": "Decrypt",
-     "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-     "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price"
+     "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+     "url": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat"
     },
     {
      "kind": "Decrypt",
-     "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-     "url": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter"
+     "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+     "url": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
     },
     {
      "kind": "Babypips",
-     "title": "USD/CHF Analysis for Dec. 10, 2026: Key Levels After the Fed and SNB Decisions",
-     "url": "https://www.babypips.com/analysis/premium-strategy-2026-12-10-usdchf"
+     "title": "GBP/CAD Analysis for Dec. 11, 2026: Long-Term Trend Line Test Before BOE Decision",
+     "url": "https://www.babypips.com/trading/premium-strategy-2026-12-11-gbpcad"
     },
     {
      "kind": "Babypips",
-     "title": "Hawkish Hike, Weaker Dollar? Inside the Fed Day Reversal",
-     "url": "https://www.babypips.com/news/headline-hawkish-hike-weaker-dollar-inside-fed-day-reversal-2026-12-10"
+     "title": "Chart Art: EUR/CAD Approaching Correction Levels as ECB Looms",
+     "url": "https://www.babypips.com/trading/chart-art-forex-eurcad-approaching-trend-correction-levels-2026-12-11"
     },
     {
      "kind": "Babypips",
-     "title": "Chart Art: EUR/GBP Range Faces Test As BOE & ECB Decisions Loom",
-     "url": "https://www.babypips.com/trading/chart-art-forex-eurgbp-range-test-boe-ecb-decisions-loom-2026-10-12"
+     "title": "Chart Art: GBP/CAD Tests Key Resistance Ahead of U.K. GDP and Canada CPI",
+     "url": "https://www.babypips.com/trading/chart-art-forex-gbpcad-tests-key-resistance-ahead-of-uk-gbp-and-canada-cpi-2026-12-11"
     },
     {
      "kind": "Babypips",
-     "title": "Financial & Forex Market Recap: Dec. 9, 2026",
-     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"
+     "title": "Event Guide: Canada\u2019s CPI Report (December 2026)",
+     "url": "https://www.babypips.com/analysis/event-guide-forex-canada-cpi-december-2026-12-11"
     },
     {
      "kind": "Babypips",
-     "title": "RBNZ Raises OCR to 3% as Expected, Flags Further Increases",
-     "url": "https://www.babypips.com/news/headline-rbnz-rate-decision-december-2026-hike-3-percent-more-increases"
+     "title": "Financial & Forex Market Recap: Dec. 10, 2026",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10"
     }
    ],
    "ideas": [
     {
-     "name": "Wzrost ryzyka kwantowego",
-     "rule": "d_ema200 > -0.005",
-     "why": "Z ostatnich bada\u0144 widzimy, \u017ce Ethereum i Solana tworz\u0105 60-membru zesp\u00f3\u0142 na zabezpieczenie przed atakami kwantowymi, co sugeruje, \u017ce krytyczne jest zr\u00f3wnowa\u017cenie mi\u0119dzy ryzykiem a p\u0142ynno\u015bci\u0105 w obliczu wzrostu koszt\u00f3w kwantowych. W b\u0142\u0119dach botu widzimy, \u017ce trzymanie si\u0119 na d\u0142ugim czasie (d_ema200) jes"
+     "name": "Rynek Bitcoin w stanie spadku",
+     "rule": "btc_r96 < -0.02671",
+     "why": "Bitcoin spad\u0142 poni\u017cej $48k z powodu wzrostu inflacji w USA, co zgodnie z danymi Cointelegraph wp\u0142ywa na obecne strategie. W ostatnich 24 godzinach Bitcoin mia\u0142 strat\u0119 (-0.02671) co jest zgodne z zaniedbaniem sygna\u0142\u00f3w przez bota."
     },
     {
-     "name": "Niskie zyski w ostatnich 24 godzinach",
-     "rule": "r_96 < -0.01231",
-     "why": "W b\u0142\u0119dach botu widzimy, \u017ce trzymanie si\u0119 na d\u0142ugim czasie (d_ema200) jest niskie w trakcie spadk\u00f3w, co sugeruje, \u017ce bot nie uwzgl\u0119dnia ryzyka kwantowego w sytuacjach spadk\u00f3w. Z bada\u0144 Cointelegraph, Bitcoin zyski w ostatnich 24 godzinach s\u0105 niskie, co sugeruje, \u017ce bot powinien unikn\u0105\u0107 sytuacji z nisk"
+     "name": "Wysoka zmienno\u015b\u0107 wolumenu",
+     "rule": "btc_vol96 > 0.00105",
+     "why": "W ostatnich 24 godzinach Bitcoin mia\u0142 wysok\u0105 zmienno\u015b\u0107 (btc_vol96 = 0.00105) co zgodnie z danymi z Cointelegraph mo\u017ce prowadzi\u0107 do nieprzewidywalnych ruch\u00f3w. W poprzednich b\u0142\u0119dach botu zaniedbano sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 wolumenu."
     },
     {
-     "name": "Wzrost p\u0142ynno\u015bci w krypty",
-     "rule": "vz > 0.8",
-     "why": "Z ostatnich bada\u0144 widzimy, \u017ce Hong Kong wprowadzi\u0142 obni\u017cenie podatku na krypto, co zwi\u0119ksza p\u0142ynno\u015b\u0107 w krypty. W b\u0142\u0119dach botu widzimy, \u017ce trzymanie si\u0119 na d\u0142ugim czasie (d_ema200) jest niskie w trakcie spadk\u00f3w, co sugeruje, \u017ce bot powinien uwzgl\u0119dni\u0107 p\u0142ynno\u015b\u0107 w sytuacjach spadk\u00f3w."
+     "name": "Zmniejszona tendencja w d\u0142u\u017cszej perspektywie",
+     "rule": "rel_r672 < -0.06198",
+     "why": "W ostatnich 7 dniach Bitcoin mia\u0142 tendencj\u0119 spadku (rel_r672 = -0.06198) co zgodnie z danymi z Cointelegraph mo\u017ce prowadzi\u0107 do nieprzewidywalnych ruch\u00f3w. W poprzednich b\u0142\u0119dach botu zaniedbano sygna\u0142y z d\u0142ugoterminow\u0105 tendencj\u0105 spadku."
     }
    ]
   }
