@@ -1,34 +1,4 @@
 {
- "d8a804f33d": {
-  "name": "Panika bez trendu",
-  "source": "internet research: B\u0142\u0119dy bota: r_2016 < -0.15 + r_96 < -0.01 + vz < 0.7; dzi\u015b Bitcoin spad\u0142 poni\u017cej $60 tys. i Fed przesta\u0142 by\u0107 oczekiwany.",
-  "rule": "r_96 < -0.01231 and r_2016 < -0.05 and ema_trend < 0",
-  "why": "Bot kupuje w panice, ale je\u015bli d\u0142ugoterminowy trend (ema_trend) jest ujemny, to panika mo\u017ce by\u0107 tylko kontynuacj\u0105 spadku, a nie do\u0142em.",
-  "gain": 0.0,
-  "tested_at": 1796570498509,
-  "model_version": 127,
-  "adopted": false
- },
- "5cb488415a": {
-  "name": "Panika bez wzrostu zmienno\u015bci",
-  "source": "internet research: B\u0142\u0119dy bota: d_ema200 > 0.02389 + ema_trend > 0.01603 + vz > 1.1; dzi\u015b BTC spad\u0142 poni\u017cej $60 tys. i Fed przesta\u0142 by\u0107 oczekiwany.",
-  "rule": "btc_r96 < -0.01231 and d_ema200 < -0.02389 and vol_ratio < 1",
-  "why": "Bot kupuje w panice, ale je\u015bli d_ema200 jest ujemne i vol_ratio < 1, to panika mo\u017ce by\u0107 tylko kontynuacj\u0105 spadku, a nie do\u0142em.",
-  "gain": 0.0,
-  "tested_at": 1796570498509,
-  "model_version": 127,
-  "adopted": false
- },
- "8a2aefb591": {
-  "name": "unikaj btc_r96 >= 0.007942",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.00794",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1796570498509,
-  "model_version": 127,
-  "adopted": false
- },
  "b0c6d302b7": {
   "name": "unikaj btc_r96 >= 0.01492",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1797058786441,
+  "model_version": 136,
+  "adopted": false
+ },
+ "da314902c1": {
+  "name": "Odrzu\u0107 sygna\u0142 w g\u00f3rnej cz\u0119\u015bci dzisiejszego zakresu z d\u0142ug\u0105 \u015bwiec\u0105",
+  "source": "internet research: Analiza \u015bwiec z listy funkcji oraz kontekst paniki na rynku (Bitcoin pod $46K, Extreme Fear).",
+  "rule": "vol_ratio < 0.75 and range_pos > 0.75 and upper_wick > 0.35",
+  "why": "W warunkach paniki sygna\u0142 kupna wygenerowany w g\u00f3rnej cz\u0119\u015bci dzisiejszego zakresu z d\u0142ug\u0105 \u015bwiec\u0105 zapowiada raczej dalszy spadek ni\u017c odbicie. Taki filtr odrzuca najdro\u017csze momenty wej\u015bcia i chroni kapita\u0142 w oknie, gdy panika jest najwy\u017csza.",
+  "gain": 0.0,
+  "tested_at": 1797065203397,
+  "model_version": 136,
+  "adopted": false
+ },
+ "c0d913b082": {
+  "name": "Odrzu\u0107 sygna\u0142, gdy kr\u00f3tkoterminowa zmienno\u015b\u0107 ro\u015bnie i RSI jest wysokie",
+  "source": "internet research: Badania o asymetrycznej informacji (PIN) oraz o kosztach i ryzyku w portfelach (arXiv) oraz o rozproszeniu semantycznym w komunikacji zarz\u0105dc\u00f3w.",
+  "rule": "vol_ratio > 1.1 and rsi > 0.65",
+  "why": "Wzrost kr\u00f3tkoterminowej zmienno\u015bci wzgl\u0119dem d\u0142ugoterminowej (vol_ratio > 1) oznacza, \u017ce rynek reaguje na nowe informacje, a wysokie RSI (>0.65) sugeruje, \u017ce kr\u00f3tkoterminowa moc ju\u017c si\u0119 wyczerpuje. W po\u0142\u0105czeniu z panik\u0105 na rynku (Extreme Fear) taki filtr chroni przed wej\u015bciem w moment, gdy informacja",
+  "gain": 0.0,
+  "tested_at": 1797065203397,
+  "model_version": 136,
+  "adopted": false
+ },
+ "ddb1173748": {
+  "name": "Odrzu\u0107 sygna\u0142, gdy Bitcoin i rynek spadaj\u0105 synchronicznie",
+  "source": "internet research: Analiza b\u0142\u0119d\u00f3w modelu (16099 przegranych sygna\u0142\u00f3w) oraz kontekst paniki na rynku (Bitcoin pod $46K, dolary i Fed).",
+  "rule": "btc_r96 < -0.02 and rel_r96 < -0.015 and r_96 < -0.01",
+  "why": "Model kupuje w oknie, gdy Bitcoin spada pod -1.23% i rynek jest w panice, ale jego b\u0142\u0119dy koncentruj\u0105 si\u0119 w oknie, gdy Bitcoin spada synchronicznie z rynkiem. Taki filtr odrzuca sygna\u0142y, gdy spadki s\u0105 szerokie i synchroniczne, co sugeruje, \u017ce panika na rynku jest silniejsza ni\u017c indywidualne sygna\u0142y m",
+  "gain": 0.0,
+  "tested_at": 1797065203397,
   "model_version": 136,
   "adopted": false
  }
