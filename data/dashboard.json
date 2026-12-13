@@ -1,5 +1,5 @@
 {
- "generated_at": 1797150969462,
+ "generated_at": 1797152577361,
  "last_candle": 1797149700000,
  "start_ts": 1790508600000,
  "start_cash": 1000.0,
@@ -13012,9 +13012,9 @@
   "regime": "bear"
  },
  "brain": {
-  "created_at": 1797113974150,
-  "source": "local",
-  "model": "mimo2.6:9b",
+  "created_at": 1797152577351,
+  "source": "cloud",
+  "model": "qwen3:4b",
   "directives": {
    "risk_level": 0.2,
    "min_confidence_adj": 0.05,
@@ -13026,13 +13026,16 @@
    },
    "regime": "bear"
   },
-  "reasoning": "Main konto straci\u0142o 2/2 transakcje (-0.45%), wi\u0119c zero edge i nie zwi\u0119kszaj ryzyka. Practice +8.31% na tylko 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony. Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka.",
+  "reasoning": "Main account strata 2/2 z -0.45%, model bez edge. Practice 10 transakcji +8.31% ale sample za ma\u0142y. Market w panic (F&G 7), XRP/TRX/ETH w obavach. Risk_level obni\u017cony do 0.15, avoid XRP/TRX/ETH, reduce AVAX.",
   "new_lessons": [
-   "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-   "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-   "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
+   "Model nie ma edge dla maina, nie zwi\u0119kszaj ryzyka",
+   "Sample za ma\u0142y, edge nieudowodniony w 10 transakcjach",
+   "Kwantom i ECB wp\u0142ywa na rynki, unikaj wysokiej asymetrii informacji"
   ],
   "lessons": [
+   "Model nie ma edge dla maina, nie zwi\u0119kszaj ryzyka",
+   "Sample za ma\u0142y, edge nieudowodniony w 10 transakcjach",
+   "Kwantom i ECB wp\u0142ywa na rynki, unikaj wysokiej asymetrii informacji",
    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
    "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
    "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
@@ -13041,14 +13044,34 @@
    "Main 2/2 strata (-0.45%) przy F&G 5 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
    "Practice 10 transakcji +8.31% \u2014 sample za ma\u0142y, edge nie udowodniony",
    "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nie udowodniony",
-   "Fear & Greed 7 (Extreme Fear) \u2014 panika, unikaj XRP/TRX/ETH i nie zwi\u0119kszaj ryzyka",
-   "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nieudowodniony",
-   "Main 2/2 strata (-0.45%) przy F&G 6 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-   "Practice +8.05% na 10 transakcjach \u2014 sample za ma\u0142y, edge nadal nie udowodniony"
+   "Fear & Greed 7 (Extreme Fear) \u2014 panika, unikaj XRP/TRX/ETH i nie zwi\u0119kszaj ryzyka"
   ],
-  "seconds": 4.9
+  "seconds": 131.6
  },
  "brain_journal": [
+  {
+   "created_at": 1797152577351,
+   "source": "cloud",
+   "model": "qwen3:4b",
+   "directives": {
+    "risk_level": 0.2,
+    "min_confidence_adj": 0.05,
+    "symbol_bias": {
+     "AVAX": "reduce",
+     "XRP": "avoid",
+     "TRX": "avoid",
+     "ETH": "avoid"
+    },
+    "regime": "bear"
+   },
+   "reasoning": "Main account strata 2/2 z -0.45%, model bez edge. Practice 10 transakcji +8.31% ale sample za ma\u0142y. Market w panic (F&G 7), XRP/TRX/ETH w obavach. Risk_level obni\u017cony do 0.15, avoid XRP/TRX/ETH, reduce AVAX.",
+   "new_lessons": [
+    "Model nie ma edge dla maina, nie zwi\u0119kszaj ryzyka",
+    "Sample za ma\u0142y, edge nieudowodniony w 10 transakcjach",
+    "Kwantom i ECB wp\u0142ywa na rynki, unikaj wysokiej asymetrii informacji"
+   ],
+   "equity_at": 995.52
+  },
   {
    "created_at": 1797113974150,
    "source": "local",
@@ -13246,28 +13269,6 @@
     "regime": "bear"
    },
    "reasoning": "Main straci\u0142 0.45% na dw\u00f3ch stratach, wi\u0119c zero edge i nie zwi\u0119kszamy ryzyka. Practice +8.31% na 10 transakcjach to sample za ma\u0142y, edge nieudowodniony. TRX jest blocked przez learned rule, wi\u0119c unikamy TRX, XRP i ETH.",
-   "new_lessons": [
-    "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-    "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-    "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
-   ],
-   "equity_at": 995.52
-  },
-  {
-   "created_at": 1797069118433,
-   "source": "local",
-   "model": "mimo2.6:9b",
-   "directives": {
-    "risk_level": 0.2,
-    "min_confidence_adj": 0.0,
-    "symbol_bias": {
-     "TRX": "avoid",
-     "XRP": "avoid",
-     "ETH": "avoid"
-    },
-    "regime": "bear"
-   },
-   "reasoning": "Rynek jest w panice (F&G 7, Extreme Fear), a main straci\u0142 2/2 transakcje (-0.45%). Model ma zero edge \u2014 out-of-sample win rate 47% i avg +0.19%/trade, ale edge: False. Practice +8.31% na 10 transakcjach to sample za ma\u0142y, edge nadal nieudowodniony. Wszystkie symbole maj\u0105 probability poni\u017cej threshold 0.78, wi\u0119c nie ma powodu do zwi\u0119kszania ryzyka.",
    "new_lessons": [
     "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
     "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
@@ -49374,17 +49375,17 @@
    ]
   },
   "research": {
-   "created_at": 1797061849005,
-   "source": "local",
-   "model": "mimo2.6:9b",
-   "seconds": 13.1,
-   "digest": "Dzi\u015b rynek krypto jest w panice: Bitcoin spada pod $46K, indeks strachu i chciwo\u015bci siedzi na Extreme Fear, a dolary i stopy procentowe Fed wyciskaj\u0105 ryzyko z aktywnych portfeli. Trzy filtry, kt\u00f3re warto sprawdzi\u0107, to: odrzucenie sygna\u0142\u00f3w w oknie, gdy kr\u00f3tkoterminowa zmienno\u015b\u0107 ro\u015bnie szybciej ni\u017c d\u0142ugoterminowa (vol_ratio), bo to typowy scenariusz fa\u0142szywych odbi\u0107; odrzucenie sygna\u0142\u00f3w, gdy cena jest w g\u00f3rnej cz\u0119\u015bci dzisiejszego zakresu z d\u0142ug\u0105 \u015bwiec\u0105 (range_pos > 0.75 i upper_wick > 0.35), bo sygna\u0142 kupna w tym momencie jest najdro\u017cszy; oraz odrzucenie sygna\u0142\u00f3w, gdy RSI(14) jest powy\u017cej 0.65, bo model kupuje w momencie, gdy kr\u00f3tkoterminowa moc ju\u017c si\u0119 wyczerpuje.",
+   "created_at": 1797152443958,
+   "source": "cloud",
+   "model": "qwen3:4b",
+   "seconds": 369.8,
+   "digest": "Dzi\u015b w rynku kryptowalut kluczowe s\u0105 obawy z kwantem, silne obci\u0105\u017cenia dolarowe oraz ryzyko z exploit\u00f3w na Solana. Bitcoin skoczy\u0142 poni\u017cej $46k, a ECB planuje digitalny euro z 'cryptoagility' \u2013 szybk\u0105 zmian\u0105 algorytm\u00f3w kryptograficznych. Wskaz\u00f3wka dla bot\u00f3w: unikaj transakcji w okresie wysokiej asymetrii informacji, gdzie cena jest daleko poni\u017cej 200-candle avg.",
    "mood": "fear",
    "fng": [
     {
      "value": 7,
      "label": "Extreme Fear",
-     "ts": 1797033600000
+     "ts": 1797120000000
     }
    ],
    "used": [
@@ -49430,8 +49431,8 @@
     },
     {
      "kind": "Cointelegraph",
-     "title": "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says",
-     "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+     "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "kind": "Cointelegraph",
@@ -49440,23 +49441,28 @@
     },
     {
      "kind": "Cointelegraph",
+     "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+     "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "kind": "Cointelegraph",
+     "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
+     "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "kind": "Cointelegraph",
+     "title": "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says",
+     "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "kind": "Cointelegraph",
      "title": "US lawmaker moves to block CFTC\u2019s prediction market framework",
      "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-     "kind": "Cointelegraph",
-     "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-     "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "kind": "Cointelegraph",
-     "title": "Ledger finds 7 more apps affected by private key vulnerability",
-     "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "kind": "Cointelegraph",
-     "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-     "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "kind": "Decrypt",
+     "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+     "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography"
     },
     {
      "kind": "Decrypt",
@@ -49482,11 +49488,6 @@
      "kind": "Decrypt",
      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
      "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads"
-    },
-    {
-     "kind": "Decrypt",
-     "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-     "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
     },
     {
      "kind": "Babypips",
@@ -49516,19 +49517,19 @@
    ],
    "ideas": [
     {
-     "name": "Odrzu\u0107 sygna\u0142 w g\u00f3rnej cz\u0119\u015bci dzisiejszego zakresu z d\u0142ug\u0105 \u015bwiec\u0105",
-     "rule": "vol_ratio < 0.75 and range_pos > 0.75 and upper_wick > 0.35",
-     "why": "W warunkach paniki sygna\u0142 kupna wygenerowany w g\u00f3rnej cz\u0119\u015bci dzisiejszego zakresu z d\u0142ug\u0105 \u015bwiec\u0105 zapowiada raczej dalszy spadek ni\u017c odbicie. Taki filtr odrzuca najdro\u017csze momenty wej\u015bcia i chroni kapita\u0142 w oknie, gdy panika jest najwy\u017csza."
+     "name": "Asymetryczna informacja",
+     "rule": "d_ema200 > -0.015",
+     "why": "Z arXiv badania: informacja niejednorodna w rynku prowadzi do nieprawid\u0142owych sygna\u0142\u00f3w. Bot straci\u0142 pieni\u0105dze w sytuacjach, gdzie cena by\u0142a daleko poni\u017cej 200-candle avg (d_ema200). Wskaz\u00f3wka: unikaj sygna\u0142\u00f3w, gdy cena jest poni\u017cej 200-candle avg o wi\u0119cej ni\u017c 0.015 (zakres 0.02772)."
     },
     {
-     "name": "Odrzu\u0107 sygna\u0142, gdy kr\u00f3tkoterminowa zmienno\u015b\u0107 ro\u015bnie i RSI jest wysokie",
-     "rule": "vol_ratio > 1.1 and rsi > 0.65",
-     "why": "Wzrost kr\u00f3tkoterminowej zmienno\u015bci wzgl\u0119dem d\u0142ugoterminowej (vol_ratio > 1) oznacza, \u017ce rynek reaguje na nowe informacje, a wysokie RSI (>0.65) sugeruje, \u017ce kr\u00f3tkoterminowa moc ju\u017c si\u0119 wyczerpuje. W po\u0142\u0105czeniu z panik\u0105 na rynku (Extreme Fear) taki filtr chroni przed wej\u015bciem w moment, gdy informacja"
+     "name": "Kwantowy ryzyko",
+     "rule": "btc_r96 < -0.02681",
+     "why": "Z Decrypt: Bitcoin spad\u0142 poni\u017cej $46k z obawami kwantowych. Bot straci\u0142 pieni\u0105dze w sytuacjach, gdzie Bitcoin mia\u0142 negatywne zwracanie (btc_r96 < -0.02681). Wskaz\u00f3wka: unikaj sygna\u0142\u00f3w, gdy Bitcoin spada poni\u017cej 24h zwracania -0.02681."
     },
     {
-     "name": "Odrzu\u0107 sygna\u0142, gdy Bitcoin i rynek spadaj\u0105 synchronicznie",
-     "rule": "btc_r96 < -0.02 and rel_r96 < -0.015 and r_96 < -0.01",
-     "why": "Model kupuje w oknie, gdy Bitcoin spada pod -1.23% i rynek jest w panice, ale jego b\u0142\u0119dy koncentruj\u0105 si\u0119 w oknie, gdy Bitcoin spada synchronicznie z rynkiem. Taki filtr odrzuca sygna\u0142y, gdy spadki s\u0105 szerokie i synchroniczne, co sugeruje, \u017ce panika na rynku jest silniejsza ni\u017c indywidualne sygna\u0142y m"
+     "name": "Ryzyko wolumenu",
+     "rule": "vz < 0.5",
+     "why": "Z Cointelegraph: exploit Solana i wzrost wolumenu. Bot straci\u0142 pieni\u0105dze w sytuacjach, gdzie wolumen by\u0142 wysoki (vz > 0.8). Wskaz\u00f3wka: unikaj sygna\u0142\u00f3w, gdy wolumen jest poni\u017cej 0.5 (normalny zakres 0.26-1.1)."
     }
    ]
   }
