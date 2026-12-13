@@ -1,29 +1,29 @@
 {
- "created_at": 1797160332148,
+ "created_at": 1797167564790,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 30.3,
+ "seconds": 9.6,
  "directives": {
   "risk_level": 0.2,
-  "min_confidence_adj": 0.05,
+  "min_confidence_adj": 0.0,
   "symbol_bias": {
-   "SOL": "reduce",
    "XRP": "avoid",
    "TRX": "avoid",
-   "ETH": "avoid"
+   "SOL": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Rynek jest w Fear & Greed 7 (Extreme Fear), a wszystkie 12 symboli maj\u0105 probabily poni\u017cej progu 0.78, wi\u0119c model nie ma \u017cadnego potwierdzonego sygna\u0142u do wej\u015bcia. Main straci\u0142 2 z 2 transakcji (-0.45%), a practice +8.31% na tylko 10 transakcjach to za ma\u0142y pr\u00f3bk\u0119, by uzna\u0107 edge za udowodniony. Dlatego obni\u017cam ryzyko do 0.2, unika\u0142em XRP, TRX i ETH oraz podnosz\u0119 pr\u00f3g wej\u015bcia o 0.05.",
+ "reasoning": "Rynek jest w silnym strachu (Fear & Greed 7, BTC -31.2% w 30 dni), a model ma zero edge na danych out-of-sample (win rate 49%, avg +0.22%/trade vs always-buy -0.46%/trade). Main straci\u0142 0.45% na 2 transakcjach, wi\u0119c zero risk i zero ryzyka. Practice +8.31% na 10 transakcjach to sample za ma\u0142y, edge nieudowodniony. Wykluczam XRP, TRX i SOL ze wzgl\u0119du na niskie prawdopodobie\u0144stwo zysku (0.53, 0.50, 0.64) poni\u017cej threshold 0.78.",
  "new_lessons": [
-  "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
+  "Main 2/2 strata (-0.45%) \u2014 zero edge, zero risk",
   "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Model bez edge dla maina \u2014 zero risk, nie zwi\u0119kszaj ryzyka"
  ],
  "lessons": [
-  "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
+  "Main 2/2 strata (-0.45%) \u2014 zero edge, zero risk",
   "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Model bez edge dla maina \u2014 zero risk, nie zwi\u0119kszaj ryzyka",
+  "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Main 2/2 strata, edge nieudowodniony - zero risk, nie zwi\u0119kszaj ryzyka",
   "Practice +8.31% na 10 transakcjach - sample za ma\u0142y, edge nieudowodniony",
@@ -31,8 +31,7 @@
   "Model nie ma edge dla maina, nie zwi\u0119kszaj ryzyka",
   "Sample za ma\u0142y, edge nieudowodniony w 10 transakcjach",
   "Kwantom i ECB wp\u0142ywa na rynki, unikaj wysokiej asymetrii informacji",
-  "Main 2/2 strata (-0.45%) przy F&G 7 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-  "Practice 10 transakcji +8.31% \u2014 sample za ma\u0142y, edge nieudowodniony"
+  "Main 2/2 strata (-0.45%) przy F&G 7 \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
  ],
  "equity_at": 995.52
 }
