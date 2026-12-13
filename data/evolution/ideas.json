@@ -1,34 +1,4 @@
 {
- "d4bae9459b": {
-  "name": "unikaj r_96 >= 0.007409",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.00741",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1796632896633,
-  "model_version": 128,
-  "adopted": false
- },
- "d8db4bc205": {
-  "name": "Niskie rynkowe zyski",
-  "source": "internet research: arXiv research: Gated Payoff-Weighted Net Profit Maximization For Online Portfolio Selection With Transaction Costs",
-  "rule": "rel_r672 < -0.01085",
-  "why": "Zgodnie z analiz\u0105 arXiv o ryzyku w kr\u00f3tkim terminie, zyski w ci\u0105gu 7 dni (rel_r672) powinny by\u0107 mniejsze ni\u017c -0.01085, aby unikn\u0105\u0107 strat. W ostatnich b\u0142\u0119dach botu zauwa\u017cono, \u017ce rel_r672 < -0.01085 prowadzi\u0142o do strat.",
-  "gain": 0.0,
-  "tested_at": 1796672881729,
-  "model_version": 129,
-  "adopted": true
- },
- "8746444e80": {
-  "name": "Wysoka zmienno\u015b\u0107 Bitcoin",
-  "source": "internet research: arXiv research: Gated Payoff-Weighted Net Profit Maximization For Online Portfolio Selection With Transaction Costs",
-  "rule": "btc_vol96 > 0.0024",
-  "why": "Zmniejszenie ryzyka w kr\u00f3tkim terminie poprzez ograniczenie transakcji z du\u017c\u0105 zmienno\u015bci\u0105 (btc_vol96 > 0.0024) zgodnie z analiz\u0105 arXiv o transakcjach i kosztach. W ostatnich b\u0142\u0119dach botu zauwa\u017cono, \u017ce Bitcoin zyski w ci\u0105gu 24h (btc_r96) by\u0142y zbyt niskie, co prowadzi\u0142o do strat.",
-  "gain": 0.0,
-  "tested_at": 1796672881729,
-  "model_version": 129,
-  "adopted": true
- },
  "5af675e16f": {
   "name": "unikaj btc_r96 >= 0.01317",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: trading volume vs 24h average (0.69 = normal, higher = busier)",
   "gain": 0.0,
   "tested_at": 1797149858642,
+  "model_version": 138,
+  "adopted": false
+ },
+ "7c578711a1": {
+  "name": "Asymetryczna informacja",
+  "source": "internet research: arXiv: Asymmetric Information-Based Stock Trading",
+  "rule": "d_ema200 > -0.015",
+  "why": "Z arXiv badania: informacja niejednorodna w rynku prowadzi do nieprawid\u0142owych sygna\u0142\u00f3w. Bot straci\u0142 pieni\u0105dze w sytuacjach, gdzie cena by\u0142a daleko poni\u017cej 200-candle avg (d_ema200). Wskaz\u00f3wka: unikaj sygna\u0142\u00f3w, gdy cena jest poni\u017cej 200-candle avg o wi\u0119cej ni\u017c 0.015 (zakres 0.02772).",
+  "gain": 0.0,
+  "tested_at": 1797154037484,
+  "model_version": 138,
+  "adopted": false
+ },
+ "0a2a82907a": {
+  "name": "Kwantowy ryzyko",
+  "source": "internet research: Decrypt: Bitcoin Slides Under $46K",
+  "rule": "btc_r96 < -0.02681",
+  "why": "Z Decrypt: Bitcoin spad\u0142 poni\u017cej $46k z obawami kwantowych. Bot straci\u0142 pieni\u0105dze w sytuacjach, gdzie Bitcoin mia\u0142 negatywne zwracanie (btc_r96 < -0.02681). Wskaz\u00f3wka: unikaj sygna\u0142\u00f3w, gdy Bitcoin spada poni\u017cej 24h zwracania -0.02681.",
+  "gain": 0.0,
+  "tested_at": 1797154037484,
+  "model_version": 138,
+  "adopted": false
+ },
+ "3626e0bf99": {
+  "name": "Ryzyko wolumenu",
+  "source": "internet research: Cointelegraph: Hylo offers 10% bounty",
+  "rule": "vz < 0.5",
+  "why": "Z Cointelegraph: exploit Solana i wzrost wolumenu. Bot straci\u0142 pieni\u0105dze w sytuacjach, gdzie wolumen by\u0142 wysoki (vz > 0.8). Wskaz\u00f3wka: unikaj sygna\u0142\u00f3w, gdy wolumen jest poni\u017cej 0.5 (normalny zakres 0.26-1.1).",
+  "gain": 0.0,
+  "tested_at": 1797154037484,
   "model_version": 138,
   "adopted": false
  }
