@@ -1,57 +1,57 @@
 {
- "created_at": 1797102259379,
- "model_version": 137,
- "signals": 26839,
- "losers": 15544,
+ "created_at": 1797149756140,
+ "model_version": 138,
+ "signals": 27663,
+ "losers": 16208,
  "patterns": [
   {
    "feature": "btc_r96",
    "meaning": "Bitcoin return over the last 24 hours",
-   "strength": 0.343,
-   "losers_avg": 0.00035,
-   "winners_avg": -0.01193
+   "strength": 0.332,
+   "losers_avg": -0.00063,
+   "winners_avg": -0.01265
   },
   {
    "feature": "r_96",
    "meaning": "return over the last 24 hours",
-   "strength": 0.269,
-   "losers_avg": -0.00576,
-   "winners_avg": -0.01866
-  },
-  {
-   "feature": "r_2016",
-   "meaning": "return over the last 21 days",
-   "strength": 0.18,
-   "losers_avg": -0.16925,
-   "winners_avg": -0.13656
-  },
-  {
-   "feature": "ema_trend",
-   "meaning": "50-candle average vs 200-candle average (positive = uptrend)",
-   "strength": 0.176,
-   "losers_avg": -0.00893,
-   "winners_avg": -0.01281
+   "strength": 0.288,
+   "losers_avg": -0.00608,
+   "winners_avg": -0.02055
   },
   {
    "feature": "d_ema200",
    "meaning": "price vs its 200-candle (50 h) average",
-   "strength": 0.173,
-   "losers_avg": -0.01148,
-   "winners_avg": -0.01734
+   "strength": 0.201,
+   "losers_avg": -0.01171,
+   "winners_avg": -0.01881
+  },
+  {
+   "feature": "d_ema50",
+   "meaning": "price vs its 50-candle (12.5 h) average",
+   "strength": 0.196,
+   "losers_avg": -0.00251,
+   "winners_avg": -0.00643
+  },
+  {
+   "feature": "r_2016",
+   "meaning": "return over the last 21 days",
+   "strength": 0.185,
+   "losers_avg": -0.17353,
+   "winners_avg": -0.14012
   }
  ],
  "candidates": [
   {
-   "name": "unikaj btc_r96 >= 0.008729",
-   "gain_on_old_data": 0.0053
+   "name": "unikaj r_96 >= 0.007934",
+   "gain_on_old_data": 0.00461
   },
   {
-   "name": "unikaj r_96 >= 0.00795",
-   "gain_on_old_data": 0.00487
+   "name": "unikaj btc_r96 >= 0.008472",
+   "gain_on_old_data": 0.0042
   },
   {
-   "name": "unikaj btc_r96 >= 0.01598",
-   "gain_on_old_data": 0.00404
+   "name": "unikaj vz <= 0.4045",
+   "gain_on_old_data": 0.00395
   }
  ]
 }
