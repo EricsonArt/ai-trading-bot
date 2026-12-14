@@ -1,9 +1,9 @@
 {
- "generated_at": 1797281406990,
- "last_candle": 1797280200000,
+ "generated_at": 1797290296834,
+ "last_candle": 1797289200000,
  "start_ts": 1790508600000,
  "start_cash": 1000.0,
- "benchmark_return": -0.45131,
+ "benchmark_return": -0.46629999999999994,
  "series": [
   [
    1790508600000,
@@ -9036,10 +9036,22 @@
    1080.86
   ],
   [
-   1797280200000,
+   1797281100000,
    995.52,
-   548.69,
-   1072.37
+   547.88,
+   1070.37
+  ],
+  [
+   1797285600000,
+   995.52,
+   545.28,
+   1066.59
+  ],
+  [
+   1797289200000,
+   995.52,
+   533.7,
+   1046.3
   ]
  ],
  "main": {
@@ -9150,7 +9162,7 @@
    {
     "name": "Lepiej ni\u017c samo trzymanie BTC",
     "ok": true,
-    "value": "+44.7 pkt"
+    "value": "+46.2 pkt"
    },
    {
     "name": "Najwi\u0119kszy spadek mniejszy ni\u017c 20%",
@@ -9197,8 +9209,8 @@
     "origin": "mutation: sl"
    },
    "joined": 1791184500000,
-   "equity": 1087.32,
-   "return": 0.0873207309683921,
+   "equity": 1060.89,
+   "return": 0.060891096345282225,
    "trades": 35,
    "avg": 0.01369542857142857,
    "win_rate": 0.5428571428571428,
@@ -9343,6 +9355,56 @@
    ]
   },
   {
+   "id": "2cf1ff260c",
+   "role": "challenger",
+   "recipe": {
+    "style": "position",
+    "threshold": 0.62,
+    "tp": 3.6,
+    "sl": 1.2,
+    "hold": 1.5,
+    "size": 0.25,
+    "rules": [
+     {
+      "feature": "btc_r16",
+      "op": "<",
+      "value": -0.00056
+     },
+     {
+      "feature": "btc_r96",
+      "op": "<",
+      "value": -0.0137
+     },
+     {
+      "feature": "btc_vol96",
+      "op": ">",
+      "value": 0.0023
+     },
+     {
+      "feature": "rel_r672",
+      "op": "<",
+      "value": -0.01085
+     }
+    ],
+    "id": "2cf1ff260c",
+    "parent": "4b659cedbf",
+    "origin": "mutation: add_rule"
+   },
+   "joined": 1797261300000,
+   "equity": 967.31,
+   "return": -0.03269139954589029,
+   "trades": 0,
+   "avg": 0.0,
+   "win_rate": 0.0,
+   "open": [
+    "ADA",
+    "DOGE",
+    "SOL",
+    "XRP"
+   ],
+   "recent": []
+  },
+  {
    "id": "3f99ffd6a2",
    "role": "challenger",
    "recipe": {
@@ -9379,18 +9441,124 @@
     "origin": "mutation: threshold"
    },
    "joined": 1797261300000,
-   "equity": 990.34,
-   "return": -0.009663004788392215,
-   "trades": 0,
-   "avg": 0.0,
+   "equity": 959.82,
+   "return": -0.04018244304835805,
+   "trades": 4,
+   "avg": -0.037117500000000005,
    "win_rate": 0.0,
    "open": [
     "ADA",
     "DOGE",
+    "LINK",
     "SOL",
     "XRP"
    ],
-   "recent": []
+   "recent": [
+    {
+     "symbol": "SOL",
+     "entry_ts": 1797268500000,
+     "exit_ts": 1797288300000,
+     "entry_px": 56.978475,
+     "exit_px": 54.75996565,
+     "cost": 300.0,
+     "proceeds": 287.74,
+     "pnl": -12.26,
+     "net": -0.04086,
+     "reason": "stop-loss",
+     "held": 23,
+     "prob": 0.7731,
+     "variant": "position",
+     "threshold": 0.61,
+     "mode": "practice",
+     "ctx": {
+      "rsi": 0.361,
+      "d_ema200": -0.0125,
+      "vol_ratio": 1.1852,
+      "range_pos": 0.1916,
+      "r_96": -0.0093,
+      "btc_r16": -0.0018
+     },
+     "recipe": "3f99ffd6a2"
+    },
+    {
+     "symbol": "ADA",
+     "entry_ts": 1797268500000,
+     "exit_ts": 1797287400000,
+     "entry_px": 0.1214607,
+     "exit_px": 0.11698183,
+     "cost": 149.7,
+     "proceeds": 143.89,
+     "pnl": -5.81,
+     "net": -0.0388,
+     "reason": "stop-loss",
+     "held": 22,
+     "prob": 0.6626,
+     "variant": "position",
+     "threshold": 0.61,
+     "mode": "practice",
+     "ctx": {
+      "rsi": 0.2426,
+      "d_ema200": -0.0249,
+      "vol_ratio": 1.0579,
+      "range_pos": 0.0185,
+      "r_96": -0.0188,
+      "btc_r16": -0.0018
+     },
+     "recipe": "3f99ffd6a2"
+    },
+    {
+     "symbol": "DOGE",
+     "entry_ts": 1797268500000,
+     "exit_ts": 1797287400000,
+     "entry_px": 0.04703351,
+     "exit_px": 0.04543175,
+     "cost": 278.22,
+     "proceeds": 268.21,
+     "pnl": -10.01,
+     "net": -0.03599,
+     "reason": "stop-loss",
+     "held": 22,
+     "prob": 0.7078,
+     "variant": "position",
+     "threshold": 0.61,
+     "mode": "practice",
+     "ctx": {
+      "rsi": 0.2907,
+      "d_ema200": -0.0172,
+      "vol_ratio": 1.0311,
+      "range_pos": 0.1667,
+      "r_96": -0.0175,
+      "btc_r16": -0.0018
+     },
+     "recipe": "3f99ffd6a2"
+    },
+    {
+     "symbol": "XRP",
+     "entry_ts": 1797268500000,
+     "exit_ts": 1797287400000,
+     "entry_px": 0.76628295,
+     "exit_px": 0.74261397,
+     "cost": 272.08,
+     "proceeds": 263.15,
+     "pnl": -8.93,
+     "net": -0.03282,
+     "reason": "stop-loss",
+     "held": 22,
+     "prob": 0.7001,
+     "variant": "position",
+     "threshold": 0.61,
+     "mode": "practice",
+     "ctx": {
+      "rsi": 0.255,
+      "d_ema200": -0.0206,
+      "vol_ratio": 0.8779,
+      "range_pos": 0.134,
+      "r_96": -0.0227,
+      "btc_r16": -0.0018
+     },
+     "recipe": "3f99ffd6a2"
+    }
+   ]
   },
   {
    "id": "c87ed51758",
@@ -9429,68 +9597,124 @@
     "origin": "mutation: threshold"
    },
    "joined": 1797261300000,
-   "equity": 990.34,
-   "return": -0.009663004788392215,
-   "trades": 0,
-   "avg": 0.0,
+   "equity": 959.82,
+   "return": -0.04018244304835805,
+   "trades": 4,
+   "avg": -0.037117500000000005,
    "win_rate": 0.0,
    "open": [
     "ADA",
     "DOGE",
+    "LINK",
     "SOL",
     "XRP"
    ],
-   "recent": []
-  },
-  {
-   "id": "2cf1ff260c",
-   "role": "challenger",
-   "recipe": {
-    "style": "position",
-    "threshold": 0.62,
-    "tp": 3.6,
-    "sl": 1.2,
-    "hold": 1.5,
-    "size": 0.25,
-    "rules": [
-     {
-      "feature": "btc_r16",
-      "op": "<",
-      "value": -0.00056
+   "recent": [
+    {
+     "symbol": "SOL",
+     "entry_ts": 1797268500000,
+     "exit_ts": 1797288300000,
+     "entry_px": 56.978475,
+     "exit_px": 54.75996565,
+     "cost": 300.0,
+     "proceeds": 287.74,
+     "pnl": -12.26,
+     "net": -0.04086,
+     "reason": "stop-loss",
+     "held": 23,
+     "prob": 0.7731,
+     "variant": "position",
+     "threshold": 0.61,
+     "mode": "practice",
+     "ctx": {
+      "rsi": 0.361,
+      "d_ema200": -0.0125,
+      "vol_ratio": 1.1852,
+      "range_pos": 0.1916,
+      "r_96": -0.0093,
+      "btc_r16": -0.0018
      },
-     {
-      "feature": "btc_r96",
-      "op": "<",
-      "value": -0.0137
+     "recipe": "c87ed51758"
+    },
+    {
+     "symbol": "ADA",
+     "entry_ts": 1797268500000,
+     "exit_ts": 1797287400000,
+     "entry_px": 0.1214607,
+     "exit_px": 0.11698183,
+     "cost": 149.7,
+     "proceeds": 143.89,
+     "pnl": -5.81,
+     "net": -0.0388,
+     "reason": "stop-loss",
+     "held": 22,
+     "prob": 0.6626,
+     "variant": "position",
+     "threshold": 0.61,
+     "mode": "practice",
+     "ctx": {
+      "rsi": 0.2426,
+      "d_ema200": -0.0249,
+      "vol_ratio": 1.0579,
+      "range_pos": 0.0185,
+      "r_96": -0.0188,
+      "btc_r16": -0.0018
      },
-     {
-      "feature": "btc_vol96",
-      "op": ">",
-      "value": 0.0023
+     "recipe": "c87ed51758"
+    },
+    {
+     "symbol": "DOGE",
+     "entry_ts": 1797268500000,
+     "exit_ts": 1797287400000,
+     "entry_px": 0.04703351,
+     "exit_px": 0.04543175,
+     "cost": 278.22,
+     "proceeds": 268.21,
+     "pnl": -10.01,
+     "net": -0.03599,
+     "reason": "stop-loss",
+     "held": 22,
+     "prob": 0.7078,
+     "variant": "position",
+     "threshold": 0.61,
+     "mode": "practice",
+     "ctx": {
+      "rsi": 0.2907,
+      "d_ema200": -0.0172,
+      "vol_ratio": 1.0311,
+      "range_pos": 0.1667,
+      "r_96": -0.0175,
+      "btc_r16": -0.0018
      },
-     {
-      "feature": "rel_r672",
-      "op": "<",
-      "value": -0.01085
-     }
-    ],
-    "id": "2cf1ff260c",
-    "parent": "4b659cedbf",
-    "origin": "mutation: add_rule"
-   },
-   "joined": 1797261300000,
-   "equity": 990.25,
-   "return": -0.009753691675769893,
-   "trades": 0,
-   "avg": 0.0,
-   "win_rate": 0.0,
-   "open": [
-    "ADA",
-    "DOGE",
-    "SOL",
-    "XRP"
-   ],
-   "recent": []
+     "recipe": "c87ed51758"
+    },
+    {
+     "symbol": "XRP",
+     "entry_ts": 1797268500000,
+     "exit_ts": 1797287400000,
+     "entry_px": 0.76628295,
+     "exit_px": 0.74261397,
+     "cost": 272.08,
+     "proceeds": 263.15,
+     "pnl": -8.93,
+     "net": -0.03282,
+     "reason": "stop-loss",
+     "held": 22,
+     "prob": 0.7001,
+     "variant": "position",
+     "threshold": 0.61,
+     "mode": "practice",
+     "ctx": {
+      "rsi": 0.255,
+      "d_ema200": -0.0206,
+      "vol_ratio": 0.8779,
+      "range_pos": 0.134,
+      "r_96": -0.0227,
+      "btc_r16": -0.0018
+     },
+     "recipe": "c87ed51758"
+    }
+   ]
   },
   {
    "id": "d1498f993b",
@@ -9529,83 +9753,189 @@
     "origin": "mutation: threshold"
    },
    "joined": 1797261300000,
-   "equity": 990.16,
-   "return": -0.009844378563147793,
-   "trades": 0,
-   "avg": 0.0,
+   "equity": 959.51,
+   "return": -0.0404853430886396,
+   "trades": 4,
+   "avg": -0.037117500000000005,
    "win_rate": 0.0,
    "open": [
     "ADA",
     "DOGE",
+    "LINK",
     "SOL",
     "XRP"
    ],
-   "recent": []
+   "recent": [
+    {
+     "symbol": "SOL",
+     "entry_ts": 1797268500000,
+     "exit_ts": 1797288300000,
+     "entry_px": 56.978475,
+     "exit_px": 54.75996565,
+     "cost": 300.0,
+     "proceeds": 287.74,
+     "pnl": -12.26,
+     "net": -0.04086,
+     "reason": "stop-loss",
+     "held": 23,
+     "prob": 0.7731,
+     "variant": "position",
+     "threshold": 0.63,
+     "mode": "practice",
+     "ctx": {
+      "rsi": 0.361,
+      "d_ema200": -0.0125,
+      "vol_ratio": 1.1852,
+      "range_pos": 0.1916,
+      "r_96": -0.0093,
+      "btc_r16": -0.0018
+     },
+     "recipe": "d1498f993b"
+    },
+    {
+     "symbol": "ADA",
+     "entry_ts": 1797268500000,
+     "exit_ts": 1797287400000,
+     "entry_px": 0.1214607,
+     "exit_px": 0.11698183,
+     "cost": 181.7,
+     "proceeds": 174.65,
+     "pnl": -7.05,
+     "net": -0.0388,
+     "reason": "stop-loss",
+     "held": 22,
+     "prob": 0.6626,
+     "variant": "position",
+     "threshold": 0.63,
+     "mode": "practice",
+     "ctx": {
+      "rsi": 0.2426,
+      "d_ema200": -0.0249,
+      "vol_ratio": 1.0579,
+      "range_pos": 0.0185,
+      "r_96": -0.0188,
+      "btc_r16": -0.0018
+     },
+     "recipe": "d1498f993b"
+    },
+    {
+     "symbol": "DOGE",
+     "entry_ts": 1797268500000,
+     "exit_ts": 1797287400000,
+     "entry_px": 0.04703351,
+     "exit_px": 0.04543175,
+     "cost": 262.22,
+     "proceeds": 252.78,
+     "pnl": -9.44,
+     "net": -0.03599,
+     "reason": "stop-loss",
+     "held": 22,
+     "prob": 0.7078,
+     "variant": "position",
+     "threshold": 0.63,
+     "mode": "practice",
+     "ctx": {
+      "rsi": 0.2907,
+      "d_ema200": -0.0172,
+      "vol_ratio": 1.0311,
+      "range_pos": 0.1667,
+      "r_96": -0.0175,
+      "btc_r16": -0.0018
+     },
+     "recipe": "d1498f993b"
+    },
+    {
+     "symbol": "XRP",
+     "entry_ts": 1797268500000,
+     "exit_ts": 1797287400000,
+     "entry_px": 0.76628295,
+     "exit_px": 0.74261397,
+     "cost": 256.08,
+     "proceeds": 247.67,
+     "pnl": -8.41,
+     "net": -0.03282,
+     "reason": "stop-loss",
+     "held": 22,
+     "prob": 0.7001,
+     "variant": "position",
+     "threshold": 0.63,
+     "mode": "practice",
+     "ctx": {
+      "rsi": 0.255,
+      "d_ema200": -0.0206,
+      "vol_ratio": 0.8779,
+      "range_pos": 0.134,
+      "r_96": -0.0227,
+      "btc_r16": -0.0018
+     },
+     "recipe": "d1498f993b"
+    }
+   ]
   }
  ],
  "practice": {
-  "equity": 1072.37,
-  "return": 0.07236999999999982,
+  "equity": 1046.3,
+  "return": 0.04630000000000001,
   "cash": 0.0,
   "positions": [
    {
     "symbol": "SOL",
     "entry_ts": 1797266700000,
     "entry_px": 57.208589999999994,
-    "price": 56.45,
-    "value": 209.62,
-    "pnl_pct": -0.013260071608127255,
+    "price": 55.24,
+    "value": 205.13,
+    "pnl_pct": -0.0344107414638255,
     "tp_px": 63.75161108681891,
     "sl_px": 51.7560724276509,
-    "held": 16,
+    "held": 26,
     "horizon": 288
    },
    {
     "symbol": "LINK",
     "entry_ts": 1797267600000,
     "entry_px": 7.129563,
-    "price": 7.047,
-    "value": 272.21,
-    "pnl_pct": -0.011580373158915913,
+    "price": 6.855,
+    "value": 264.79,
+    "pnl_pct": -0.038510494963015174,
     "tp_px": 7.938236634631388,
     "sl_px": 6.455668304473844,
-    "held": 15,
+    "held": 25,
     "horizon": 288
    },
    {
     "symbol": "DOGE",
     "entry_ts": 1797269400000,
     "entry_px": 0.046933455,
-    "price": 0.04656,
-    "value": 232.63,
-    "pnl_pct": -0.007957117156621063,
+    "price": 0.04546,
+    "value": 227.13,
+    "pnl_pct": -0.03139455639905475,
     "tp_px": 0.05162996318661282,
     "sl_px": 0.04301969817782264,
-    "held": 13,
+    "held": 23,
     "horizon": 288
    },
    {
     "symbol": "XRP",
     "entry_ts": 1797270300000,
     "entry_px": 0.7656826499999999,
-    "price": 0.763,
-    "value": 227.11,
-    "pnl_pct": -0.003503605573405455,
+    "price": 0.7427,
+    "value": 221.07,
+    "pnl_pct": -0.030015894966406664,
     "tp_px": 0.8350045697031049,
     "sl_px": 0.7079143835807458,
-    "held": 12,
+    "held": 22,
     "horizon": 288
    },
    {
     "symbol": "ADA",
     "entry_ts": 1797271200000,
     "entry_px": 0.12076034999999999,
-    "price": 0.1199,
-    "value": 130.8,
-    "pnl_pct": -0.007124441093454781,
+    "price": 0.1175,
+    "value": 128.18,
+    "pnl_pct": -0.0269985139990071,
     "tp_px": 0.13404406598076596,
     "sl_px": 0.109690586682695,
-    "held": 11,
+    "held": 21,
     "horizon": 288
    }
   ],
@@ -10509,91 +10839,91 @@
  },
  "signals": {
   "BTC": {
-   "p": 0.8023,
+   "p": 0.8441,
    "threshold": 0.78,
    "action": "blocked: learned rule 'rel_r672 < -0.01085'",
-   "ts": 1797280200000
+   "ts": 1797289200000
   },
   "ETH": {
-   "p": 0.5008,
+   "p": 0.5996,
    "threshold": 0.78,
    "action": "wait",
-   "ts": 1797280200000
+   "ts": 1797289200000
   },
   "SOL": {
-   "p": 0.5511,
+   "p": 0.674,
    "threshold": 0.78,
    "action": "wait",
-   "ts": 1797280200000
+   "ts": 1797289200000
   },
   "XRP": {
-   "p": 0.7961,
+   "p": 0.6464,
    "threshold": 0.78,
-   "action": "wait: no proven edge yet (practice account takes it)",
-   "ts": 1797280200000
+   "action": "wait",
+   "ts": 1797289200000
   },
   "DOGE": {
-   "p": 0.6394,
+   "p": 0.6068,
    "threshold": 0.78,
    "action": "wait",
-   "ts": 1797280200000
+   "ts": 1797289200000
   },
   "ADA": {
-   "p": 0.6518,
+   "p": 0.6286,
    "threshold": 0.78,
    "action": "wait",
-   "ts": 1797280200000
+   "ts": 1797289200000
   },
   "BNB": {
-   "p": 0.8327,
+   "p": 0.7667,
    "threshold": 0.78,
-   "action": "blocked: learned rule 'rel_r672 < -0.01085'",
-   "ts": 1797280200000
+   "action": "wait",
+   "ts": 1797289200000
   },
   "LINK": {
-   "p": 0.7009,
+   "p": 0.7573,
    "threshold": 0.78,
    "action": "wait",
-   "ts": 1797280200000
+   "ts": 1797289200000
   },
   "AVAX": {
-   "p": 0.5125,
+   "p": 0.6073,
    "threshold": 0.78,
    "action": "wait",
-   "ts": 1797280200000
+   "ts": 1797289200000
   },
   "LTC": {
-   "p": 0.3365,
+   "p": 0.2223,
    "threshold": 0.78,
    "action": "wait",
-   "ts": 1797280200000
+   "ts": 1797289200000
   },
   "DOT": {
-   "p": 0.3185,
+   "p": 0.3253,
    "threshold": 0.78,
    "action": "wait",
-   "ts": 1797280200000
+   "ts": 1797289200000
   },
   "TRX": {
-   "p": 0.1729,
+   "p": 0.1564,
    "threshold": 0.78,
    "action": "wait",
-   "ts": 1797280200000
+   "ts": 1797289200000
   }
  },
  "prices": {
-  "BTC": 46590.71,
-  "ETH": 1435.07,
-  "SOL": 56.45,
-  "XRP": 0.763,
-  "DOGE": 0.04656,
-  "ADA": 0.1199,
-  "BNB": 441.08,
-  "LINK": 7.047,
-  "AVAX": 5.628,
-  "LTC": 40.07,
-  "DOT": 0.539,
-  "TRX": 0.2782
+  "BTC": 45318.0,
+  "ETH": 1376.48,
+  "SOL": 55.24,
+  "XRP": 0.7427,
+  "DOGE": 0.04546,
+  "ADA": 0.1175,
+  "BNB": 432.98,
+  "LINK": 6.855,
+  "AVAX": 5.522,
+  "LTC": 39.77,
+  "DOT": 0.536,
+  "TRX": 0.2779
  },
  "model": {
   "version": 140,
