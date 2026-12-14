@@ -1,34 +1,31 @@
 {
- "created_at": 1797220957610,
- "source": "cloud",
- "model": "qwen3:4b",
- "seconds": 141.7,
+ "created_at": 1797262055332,
+ "source": "local",
+ "model": "mimo2.6:9b",
+ "seconds": 2.9,
  "directives": {
   "risk_level": 0.2,
-  "min_confidence_adj": -0.02,
+  "min_confidence_adj": 0.0,
   "symbol_bias": {
-   "ETH": "reduce",
-   "LTC": "reduce",
    "XRP": "avoid",
-   "TRX": "avoid",
-   "SOL": "avoid"
+   "TRX": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Model nie ma edge dla maina (win rate 46% < 50%), ostatnie 2 transakcje straty, cena BTC poni\u017cej $46k z obavami kwantowymi. Zmniejsz ryzyko po stratach, unikaj symboli z niskim confidence.",
+ "reasoning": "Main account straci\u0142 0.45% na dw\u00f3ch transakcjach przy wysokim model confidence (0.83, 0.84), co oznacza zero edge. Practice account +8.31% na 10 transakcjach, ale sample za ma\u0142y do potwierdzenia edge. Market regime: BTC -2.1% 24h, 30d -29.4%, Fear & Greed 6 (Extreme Fear), s\u0142abe momentum i wysokie ryzyko korekty. Model bez edge dla maina \u2014 zero risk, nie zwi\u0119kszaj ryzyka. XRP i TRX unikamy ze wzgl\u0119du na historyczne straty i s\u0142abe sygna\u0142y.",
  "new_lessons": [
-  "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
-  "Model bez edge dla maina \u2014 zero risk, nie zwi\u0119kszaj ryzyka",
-  "Sample za ma\u0142y, edge nieudowodniony w 10 transakcjach"
+  "Main 2/2 strata (-0.45%) \u2014 zero edge, zero risk, nie zwi\u0119kszaj ryzyka",
+  "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
+  "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
  ],
  "lessons": [
+  "Main 2/2 strata (-0.45%) \u2014 zero edge, zero risk, nie zwi\u0119kszaj ryzyka",
+  "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
+  "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Main 2/2 strata (-0.45%) \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Model bez edge dla maina \u2014 zero risk, nie zwi\u0119kszaj ryzyka",
   "Sample za ma\u0142y, edge nieudowodniony w 10 transakcjach",
-  "Main 2/2 strata (-0.45%) \u2014 zero edge, zero risk, nie zwi\u0119kszaj ryzyka",
-  "Practice +8.31% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Main 2/2 strata (-0.45%) \u2014 zero edge, zero risk",
-  "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Main 2/2 strata, edge nieudowodniony - zero risk, nie zwi\u0119kszaj ryzyka",
   "Practice +8.31% na 10 transakcjach - sample za ma\u0142y, edge nieudowodniony",
   "Model bez edge dla maina - zero edge, nie zwi\u0119kszaj ryzyka",
