@@ -1,57 +1,57 @@
 {
- "created_at": 1797194273028,
- "model_version": 139,
- "signals": 26947,
- "losers": 15974,
+ "created_at": 1797258875236,
+ "model_version": 140,
+ "signals": 28606,
+ "losers": 17270,
  "patterns": [
   {
    "feature": "btc_r96",
    "meaning": "Bitcoin return over the last 24 hours",
-   "strength": 0.345,
-   "losers_avg": 7e-05,
-   "winners_avg": -0.01248
+   "strength": 0.31,
+   "losers_avg": -0.00138,
+   "winners_avg": -0.01262
   },
   {
    "feature": "r_96",
    "meaning": "return over the last 24 hours",
-   "strength": 0.287,
-   "losers_avg": -0.00679,
-   "winners_avg": -0.02144
-  },
-  {
-   "feature": "r_2016",
-   "meaning": "return over the last 21 days",
-   "strength": 0.197,
-   "losers_avg": -0.17205,
-   "winners_avg": -0.13562
+   "strength": 0.26,
+   "losers_avg": -0.00823,
+   "winners_avg": -0.02141
   },
   {
    "feature": "d_ema200",
    "meaning": "price vs its 200-candle (50 h) average",
-   "strength": 0.184,
-   "losers_avg": -0.01277,
-   "winners_avg": -0.01927
+   "strength": 0.186,
+   "losers_avg": -0.01263,
+   "winners_avg": -0.01916
+  },
+  {
+   "feature": "dd_7d",
+   "meaning": "distance below the 7-day high (0 = at the high)",
+   "strength": 0.164,
+   "losers_avg": -0.12053,
+   "winners_avg": -0.10779
   },
   {
    "feature": "ema_trend",
    "meaning": "50-candle average vs 200-candle average (positive = uptrend)",
-   "strength": 0.173,
-   "losers_avg": -0.00991,
-   "winners_avg": -0.01386
+   "strength": 0.163,
+   "losers_avg": -0.01017,
+   "winners_avg": -0.01388
   }
  ],
  "candidates": [
   {
-   "name": "unikaj btc_r96 >= 0.008902",
-   "gain_on_old_data": 0.00528
+   "name": "unikaj dd_7d <= -0.1617",
+   "gain_on_old_data": 0.00418
   },
   {
-   "name": "unikaj r_96 >= 0.007498",
-   "gain_on_old_data": 0.00498
+   "name": "unikaj r_672 <= -0.1463",
+   "gain_on_old_data": 0.00417
   },
   {
-   "name": "unikaj vz <= 0.4037",
-   "gain_on_old_data": 0.00405
+   "name": "unikaj r_96 >= 0.007295",
+   "gain_on_old_data": 0.00364
   }
  ]
 }
