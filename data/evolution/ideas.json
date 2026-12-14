@@ -1,34 +1,4 @@
 {
- "49fcadb334": {
-  "name": "Filtr na spadku bitcoina",
-  "source": "internet research: Decrypt",
-  "rule": "btc_r96 < -0.01231",
-  "why": "Bitcoina spad\u0142 poni\u017cej $60k, co zwi\u0119ksza ryzyko spadk\u00f3w. W poprzednich b\u0142\u0119dach bot wykrywa\u0142 sygna\u0142y z negatywnym r_96, ale nie uwzgl\u0119dnia\u0142 silnego spadku bitcoina. Zgodnie z [Decrypt] Bitcoin Losses Are the Worst Since FTX, spadek bitcoina jest kluczowy dla bezpiecze\u0144stwa sygna\u0142\u00f3w.",
-  "gain": 0.0,
-  "tested_at": 1796760660859,
-  "model_version": 131,
-  "adopted": true
- },
- "8b61d484a5": {
-  "name": "Filtr na stabilno\u015bci rynku",
-  "source": "internet research: arXiv",
-  "rule": "vol_ratio < 1",
-  "why": "W poprzednich b\u0142\u0119dach bot nie uwzgl\u0119dnia\u0142 zmian w vol_ratio (wzrostu volatylno\u015bci). Zgodnie z [arXiv] Neckpinches in a Positively Curved Market, wzrost volatylno\u015bci mo\u017ce powodowa\u0107 'neckpinches' w rynku. Dodanie warunku vol_ratio < 1 zabezpiecza przed nieprzewidywalnymi ruchami.",
-  "gain": 0.0,
-  "tested_at": 1796760660859,
-  "model_version": 131,
-  "adopted": false
- },
- "90b23337df": {
-  "name": "Filtr na zabezpieczenie przed spadkami",
-  "source": "internet research: Cointelegraph",
-  "rule": "d_ema200 < -0.02389",
-  "why": "W poprzednich b\u0142\u0119dach bot nie uwzgl\u0119dnia\u0142 d_ema200 < -0.02389, co sugeruje silny spadek. Zgodnie z [Cointelegraph] Bitcoin sell-off driven by weak demand, spadek d_ema200 jest kluczowy dla zabezpieczenia przed d\u0142ugimi spadkami.",
-  "gain": 0.0,
-  "tested_at": 1796760660859,
-  "model_version": 131,
-  "adopted": false
- },
  "16f6809288": {
   "name": "unikaj btc_r96 >= 0.007359",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1797259024672,
+  "model_version": 140,
+  "adopted": false
+ },
+ "b91682a531": {
+  "name": "Filtr momentum 24h i trendu",
+  "source": "internet research: arXiv: directional skill is small and fragile; bot's mistakes show losing trades avg -0.00138 on btc_r96 and -0.01262 on r_96, with d_ema200 at -0.01263 and ema_trend at -0.01017",
+  "rule": "btc_r96 > -0.005 and d_ema200 > -0.005 and ema_trend > -0.001",
+  "why": "Sygna\u0142y z ujemnym momentum 24h i spadkowym trendem EMA 50/200 to dok\u0142adnie profil, w kt\u00f3rym bot traci\u0142 pieni\u0105dze; filtr odrzuca wej\u015bcia, gdy BTC ma jeszcze negatywny momentum i cena jest pod d\u0142ugoterminowym \u015brednim.",
+  "gain": 0.0,
+  "tested_at": 1797263126521,
+  "model_version": 140,
+  "adopted": false
+ },
+ "b51b05bb84": {
+  "name": "Filtr niskiej zmienno\u015bci i RSI",
+  "source": "internet research: arXiv: momentum baselines and volatility features; Fear & Greed at 6-7 Extreme Fear; Decrypt: BTC back under $47K after six-week ETF outflow streak",
+  "rule": "vol_96 < 0.0035 and rsi < 0.6",
+  "why": "W warunkach ekstremalnego strachu i niskiej zmienno\u015bci sygna\u0142y ML maj\u0105 ma\u0142o danych do uczenia si\u0119; filtr ogranicza wej\u015bcia do okien o umiarkowanej zmienno\u015bci i bez nadmiernego rozci\u0105gania RSI.",
+  "gain": 0.0,
+  "tested_at": 1797263126521,
+  "model_version": 140,
+  "adopted": false
+ },
+ "968ddc2c5e": {
+  "name": "Filtr odzysku i wolumenu",
+  "source": "internet research: bot's mistakes: dd_7d at -0.1205 on losing trades; Decrypt: BTC back under $47K; arXiv: information transmission and earnings dispersion studies on how signals decay",
+  "rule": "dd_7d < -0.05 and r_96 > -0.005 and vz > 0.6",
+  "why": "Sygna\u0142 powinien wymaga\u0107 odzysku z do\u0142ka 7-dniowego, dodatniego momentum 24h i aktywnego wolumenu, aby unikn\u0105\u0107 wej\u015b\u0107 w dalsz\u0105 korekt\u0119 po d\u0142ugim spadku.",
+  "gain": 0.0,
+  "tested_at": 1797263126521,
   "model_version": 140,
   "adopted": false
  }
