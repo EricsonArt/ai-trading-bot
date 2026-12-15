@@ -1,37 +1,38 @@
 {
- "created_at": 1797324142108,
+ "created_at": 1797327771065,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 5.4,
+ "seconds": 5.9,
  "directives": {
   "risk_level": 0.2,
-  "min_confidence_adj": 0.0,
+  "min_confidence_adj": 0.05,
   "symbol_bias": {
-   "BTC": "avoid",
+   "BTC": "reduce",
    "XRP": "avoid",
-   "TRX": "avoid"
+   "TRX": "avoid",
+   "LTC": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Rynek jest w silnej korekcie: BTC -31.3% w 30 dni, ETH -23.9%, SOL -22.4%, a Fear & Greed wynosi 6 (ekstremalny strach). Main straci\u0142 0.45% i ma 2/2 strata na XRP i TRX, wi\u0119c edge nie jest udowodniony. Practice +3.49% na 10 transakcjach to za ma\u0142y pr\u00f3bk\u0119, by zwi\u0119ksza\u0107 ryzyko. Model ma proven edge: False, wi\u0119c utrzymuj\u0119 minimalne ryzyko i blokuj\u0119 BTC, XRP oraz TRX.",
+ "reasoning": "Rynek jest w silnej korekcie: BTC -31.3% w 30 dni, ETH -23.9%, SOL -22.4%, a Fear & Greed wynosi 6 (ekstremalny strach). Model ma zero edge na mainie (710 trades, win rate 48%, avg +0.22%/trade vs always-buy -0.48%/trade), wi\u0119c nie zwi\u0119kszamy ryzyka. Practice +4.92% na 10 transakcjach to sample za ma\u0142e, edge nieudowodniony. XRP i TRX straci\u0142y 2/2 na mainie, LTC ma najwy\u017csz\u0105 zmienno\u015b\u0107 4.2% i s\u0142aby momentum 24h -2.2% po +9.2% 7d \u2014 unikamy tych symboli. Min_confidence_adj 0.05 podnosi pr\u00f3g wej\u015bcia do 0.78, co dodatkowo ogranicza ryzyko.",
  "new_lessons": [
-  "Main 2/2 strata na XRP i TRX \u2014 zero edge, zero risk, nie zwi\u0119kszaj ryzyka",
-  "Practice +3.49% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
+  "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero risk, nie zwi\u0119kszaj ryzyka",
+  "Practice +4.92% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka"
  ],
  "lessons": [
+  "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero risk, nie zwi\u0119kszaj ryzyka",
+  "Practice +4.92% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
+  "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Main 2/2 strata na XRP i TRX \u2014 zero edge, zero risk, nie zwi\u0119kszaj ryzyka",
   "Practice +3.49% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "BTC 24h -5.8%, 30d -31.3% i Fear & Greed 6 \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Practice +4.01% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero risk, nie zwi\u0119kszaj ryzyka",
   "Practice +3.63% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Practice +7.62% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Practice +8.23% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Practice +7.82% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "XRP i TRX: 2/2 strata na mainie - zero edge, zero risk, nie zwi\u0119kszaj ryzyka",
-  "Practice +8.14% na 10 transakcjach - sample za ma\u0142y, edge nieudowodniony"
+  "XRP i TRX: 2/2 strata na mainie - zero edge, zero risk, nie zwi\u0119kszaj ryzyka"
  ],
  "equity_at": 995.52
 }
