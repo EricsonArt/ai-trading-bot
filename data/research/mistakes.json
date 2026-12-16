@@ -1,57 +1,57 @@
 {
- "created_at": 1797358470591,
- "model_version": 142,
- "signals": 29457,
- "losers": 17147,
+ "created_at": 1797407674897,
+ "model_version": 143,
+ "signals": 28041,
+ "losers": 16422,
  "patterns": [
   {
    "feature": "btc_r96",
    "meaning": "Bitcoin return over the last 24 hours",
-   "strength": 0.248,
-   "losers_avg": -0.00163,
-   "winners_avg": -0.01056
-  },
-  {
-   "feature": "r_672",
-   "meaning": "return over the last 7 days",
-   "strength": 0.224,
-   "losers_avg": -0.09218,
-   "winners_avg": -0.06828
-  },
-  {
-   "feature": "dd_7d",
-   "meaning": "distance below the 7-day high (0 = at the high)",
-   "strength": 0.211,
-   "losers_avg": -0.1203,
-   "winners_avg": -0.10395
+   "strength": 0.318,
+   "losers_avg": -0.00085,
+   "winners_avg": -0.01231
   },
   {
    "feature": "r_96",
    "meaning": "return over the last 24 hours",
-   "strength": 0.21,
-   "losers_avg": -0.0074,
-   "winners_avg": -0.01748
+   "strength": 0.293,
+   "losers_avg": -0.00668,
+   "winners_avg": -0.02068
   },
   {
-   "feature": "r_2016",
-   "meaning": "return over the last 21 days",
-   "strength": 0.191,
-   "losers_avg": -0.18368,
-   "winners_avg": -0.14936
+   "feature": "d_ema200",
+   "meaning": "price vs its 200-candle (50 h) average",
+   "strength": 0.227,
+   "losers_avg": -0.01208,
+   "winners_avg": -0.01974
+  },
+  {
+   "feature": "ema_trend",
+   "meaning": "50-candle average vs 200-candle average (positive = uptrend)",
+   "strength": 0.216,
+   "losers_avg": -0.00964,
+   "winners_avg": -0.0144
+  },
+  {
+   "feature": "r_672",
+   "meaning": "return over the last 7 days",
+   "strength": 0.173,
+   "losers_avg": -0.09115,
+   "winners_avg": -0.07246
   }
  ],
  "candidates": [
   {
-   "name": "unikaj r_672 <= -0.1419",
-   "gain_on_old_data": 0.00591
+   "name": "unikaj dd_7d <= -0.1607",
+   "gain_on_old_data": 0.0055
   },
   {
-   "name": "unikaj dd_7d <= -0.1576",
-   "gain_on_old_data": 0.00574
+   "name": "unikaj r_672 <= -0.1463",
+   "gain_on_old_data": 0.00549
   },
   {
-   "name": "unikaj r_96 >= 0.008016",
-   "gain_on_old_data": 0.00366
+   "name": "unikaj btc_r96 >= 0.008483",
+   "gain_on_old_data": 0.00448
   }
  ]
 }
