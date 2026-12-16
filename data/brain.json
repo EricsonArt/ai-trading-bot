@@ -1,29 +1,29 @@
 {
- "created_at": 1797437746554,
+ "created_at": 1797441379641,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 14.7,
+ "seconds": 5.8,
  "directives": {
   "risk_level": 0.2,
   "min_confidence_adj": 0.05,
   "symbol_bias": {
    "BTC": "reduce",
-   "ETH": "reduce",
    "XRP": "avoid",
    "TRX": "avoid",
    "LTC": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Main straci\u0142 0.45% na dw\u00f3ch stratach, a model nie ma udowodnionego edge (47% win rate, avg -0.05%/trade). Rynek jest w panice (Fear & Greed 6), BTC spad\u0142 31.5% w 30 dni, wi\u0119c ryzyko jest wysokie. Practice +2.11% na 10 transakcjach to za ma\u0142y pr\u00f3bk\u0119, by m\u00f3wi\u0107 o edge. Z tego powodu obni\u017cam ryzyko do 0.2, podnosz\u0119 pr\u00f3g wej\u015bcia o 0.05 i unikam XRP, TRX i LTC.",
+ "reasoning": "Rynek jest w silnym spadku (BTC -31.5% w 30 dni, Fear & Greed 6) i model ma zero edge \u2014 out-of-sample 47% win rate, avg -0.05%/trade, edge proven: False. Main straci\u0142 0.45% na 2 stratach, wi\u0119c zero ryzyka i nie zwi\u0119kszaj ryzyka. Practice +1.81% na 10 transakcjach to sample za ma\u0142y, edge nieudowodniony. XRP i TRX to 2/2 strata na mainie, LTC +3.6% w 24h ale 7d +12.8% po 30d -7.7% to niebezpieczny trend.",
  "new_lessons": [
   "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
   "Main -0.45% przy 2 stratach \u2014 edge nieudowodniony, zero ryzyka",
-  "Practice +2.11% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
+  "Practice +1.81% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
  ],
  "lessons": [
   "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
   "Main -0.45% przy 2 stratach \u2014 edge nieudowodniony, zero ryzyka",
+  "Practice +1.81% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Practice +2.11% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Main -0.45% przy 2 stratach \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Practice +2.75% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
@@ -32,8 +32,7 @@
   "Model bez edge dla maina \u2014 zero edge, nie zwi\u0119kszaj ryzyka",
   "Practice +4.16% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Practice +4.08% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "Practice +4.02% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "Practice +6.55% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
+  "Practice +4.02% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
  ],
  "equity_at": 995.52
 }
