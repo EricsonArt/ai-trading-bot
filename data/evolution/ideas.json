@@ -1,34 +1,4 @@
 {
- "106b1e5edd": {
-  "name": "unikaj r_96 >= 0.006697",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.0067",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1796983317117,
-  "model_version": 135,
-  "adopted": false
- },
- "01900da70a": {
-  "name": "unikaj r_96 >= 0.01507",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.01507",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1796983317117,
-  "model_version": 135,
-  "adopted": false
- },
- "89dfc4a640": {
-  "name": "Odbicie BTC + lokalna si\u0142a",
-  "source": "internet research: B\u0142\u0105d botu: btc_r96 < 0.01751, rel_r96 < -0.005 i rank_r96 < 0.4",
-  "rule": "btc_r96 > -0.01231 and r_96 > -0.005 and rank_r96 > 0.4",
-  "why": "Bot kupowa\u0142 na negatywnym momentum BTC, ale dzi\u015b BTC odwr\u00f3ci\u0142 spadki \u2014 odbicie na poziomie -1.2% to sygna\u0142, \u017ce krzywa \u015bmierci jest tylko chwilowa, a nie trwa\u0142e wyczerpanie.",
-  "gain": 0.0,
-  "tested_at": 1797058786441,
-  "model_version": 136,
-  "adopted": false
- },
  "944a649c51": {
   "name": "Bessowy trend + niski ATR",
   "source": "internet research: B\u0142\u0105d botu: d_ema200 < -0.02389, ema_trend < -0.001, atr",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: distance below the 7-day high (0 = at the high)",
   "gain": 0.0,
   "tested_at": 1797452199759,
+  "model_version": 144,
+  "adopted": false
+ },
+ "a457a6a4be": {
+  "name": "Wysoka wolumetryczna zmiana w kr\u00f3tkim czasie",
+  "source": "internet research: Cointelegraph, Decrypt",
+  "rule": "vz > 0.69 and btc_r96 < -0.005",
+  "why": "Z ostatnich b\u0142\u0119d\u00f3w botu: btc_r96 < -0.005 i wzrost wolumenu (vz > 0.69) prowadzi do strat, co zgodnie jest z analiz\u0105 z [Decrypt] o atakach na kryptografi\u0119 i z [Cointelegraph] o ryzyku wolumetrycznym. Wskazuje na nieprzewidziane zmiany w strukturze rynku.",
+  "gain": 0.0,
+  "tested_at": 1797494195491,
+  "model_version": 144,
+  "adopted": false
+ },
+ "cec2a7b87b": {
+  "name": "Niski RSI z wysokim ryzykiem",
+  "source": "internet research: arXiv, bot's mistakes",
+  "rule": "rsi < 0.6 and btc_r96 < -0.01231",
+  "why": "Z ostatnich b\u0142\u0119d\u00f3w botu: r_96 < -0.01231 i RSI < 0.6 sugeruje, \u017ce model nie uwzgl\u0119dnia zmian w strukturze rynku, co zgodnie jest z [arXiv] na geometrycznej niepewno\u015bci sygna\u0142\u00f3w. Wskazuje na zbyt wysokie ryzyko w kr\u00f3tkim terminie.",
+  "gain": 0.0,
+  "tested_at": 1797494195491,
+  "model_version": 144,
+  "adopted": false
+ },
+ "b59a190bcf": {
+  "name": "Daleki od 7-dniowego maximum",
+  "source": "internet research: Cointelegraph, bot's mistakes",
+  "rule": "dd_7d < -0.05 and btc_r96 > -0.005",
+  "why": "Z ostatnich b\u0142\u0119d\u00f3w botu: dd_7d < -0.05 i r_96 > -0.005 prowadzi do strat, co zgodnie jest z [Cointelegraph] o ryzyku wolumetrycznym. Wskazuje na nieprzewidziane zmiany w strukturze rynku.",
+  "gain": 0.0,
+  "tested_at": 1797494195491,
   "model_version": 144,
   "adopted": false
  }

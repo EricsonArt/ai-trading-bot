@@ -63,12 +63,78 @@
  },
  "description": "position style, buy when the model is at least 73% sure, target 2.4x / stop 2x the expected move, hold up to 72 h, 25% of equity per trade, only if btc_vol96 > 0.0024 and btc_r96 < -0.01231 and rel_r672 < -0.01085 and btc_r16 < 0.00602",
  "model_version": 144,
- "generation": 224,
+ "generation": 225,
  "reason": "",
  "challengers": [
   {
    "style": "position",
-   "threshold": 0.58,
+   "threshold": 0.61,
+   "tp": 3.2,
+   "sl": 1.0,
+   "hold": 1.5,
+   "size": 0.25,
+   "rules": [
+    {
+     "feature": "btc_r16",
+     "op": "<",
+     "value": -0.00081
+    },
+    {
+     "feature": "btc_vol96",
+     "op": ">",
+     "value": 0.0023
+    },
+    {
+     "feature": "btc_r96",
+     "op": "<",
+     "value": -0.0138
+    },
+    {
+     "feature": "d_ema50",
+     "op": "<",
+     "value": 0.00035
+    }
+   ],
+   "id": "7c72f77971",
+   "parent": "136555fa56",
+   "origin": "mutation: sl"
+  },
+  {
+   "style": "position",
+   "threshold": 0.59,
+   "tp": 2.8,
+   "sl": 0.8,
+   "hold": 1.5,
+   "size": 0.25,
+   "rules": [
+    {
+     "feature": "btc_r16",
+     "op": "<",
+     "value": -0.00081
+    },
+    {
+     "feature": "btc_vol96",
+     "op": ">",
+     "value": 0.0023
+    },
+    {
+     "feature": "btc_r96",
+     "op": "<",
+     "value": -0.0138
+    },
+    {
+     "feature": "d_ema50",
+     "op": "<",
+     "value": -0.00387
+    }
+   ],
+   "id": "3bdc157330",
+   "parent": "52dcd74f32",
+   "origin": "mutation: tp"
+  },
+  {
+   "style": "position",
+   "threshold": 0.59,
    "tp": 2.4,
    "sl": 0.8,
    "hold": 1.5,
@@ -77,32 +143,32 @@
     {
      "feature": "btc_r16",
      "op": "<",
-     "value": 0.00127
-    },
-    {
-     "feature": "rel_r672",
-     "op": "<",
-     "value": -0.01605
+     "value": -0.00081
     },
     {
      "feature": "btc_vol96",
      "op": ">",
-     "value": 0.00335
+     "value": 0.0023
     },
     {
      "feature": "btc_r96",
      "op": "<",
-     "value": -0.01983
+     "value": -0.0138
+    },
+    {
+     "feature": "d_ema50",
+     "op": "<",
+     "value": -0.00387
     }
    ],
-   "id": "80cc861508",
-   "parent": "27cebf8646",
+   "id": "52dcd74f32",
+   "parent": "a04c0f43b6",
    "origin": "mutation: threshold"
   },
   {
    "style": "position",
-   "threshold": 0.58,
-   "tp": 2.0,
+   "threshold": 0.59,
+   "tp": 3.2,
    "sl": 0.8,
    "hold": 1.5,
    "size": 0.25,
@@ -110,93 +176,22 @@
     {
      "feature": "btc_r16",
      "op": "<",
-     "value": 0.00127
-    },
-    {
-     "feature": "rel_r672",
-     "op": "<",
-     "value": -0.01605
+     "value": -0.00081
     },
     {
      "feature": "btc_vol96",
      "op": ">",
-     "value": 0.00335
+     "value": 0.0023
     },
     {
      "feature": "btc_r96",
      "op": "<",
-     "value": -0.01983
+     "value": -0.0138
     }
    ],
-   "id": "b0c39da55a",
-   "parent": "80cc861508",
-   "origin": "mutation: tp"
-  },
-  {
-   "style": "position",
-   "threshold": 0.58,
-   "tp": 2.0,
-   "sl": 0.8,
-   "hold": 1.5,
-   "size": 0.25,
-   "rules": [
-    {
-     "feature": "rel_r672",
-     "op": "<",
-     "value": -0.01605
-    },
-    {
-     "feature": "btc_vol96",
-     "op": ">",
-     "value": 0.00335
-    },
-    {
-     "feature": "btc_r96",
-     "op": "<",
-     "value": -0.01983
-    },
-    {
-     "feature": "btc_r16",
-     "op": "<",
-     "value": 0.002
-    }
-   ],
-   "id": "78d1c99d44",
-   "parent": "06783a39eb",
-   "origin": "mutation: threshold"
-  },
-  {
-   "style": "position",
-   "threshold": 0.58,
-   "tp": 2.0,
-   "sl": 0.8,
-   "hold": 1.5,
-   "size": 0.25,
-   "rules": [
-    {
-     "feature": "rel_r672",
-     "op": "<",
-     "value": -0.01605
-    },
-    {
-     "feature": "btc_vol96",
-     "op": ">",
-     "value": 0.00332
-    },
-    {
-     "feature": "btc_r96",
-     "op": "<",
-     "value": -0.01983
-    },
-    {
-     "feature": "btc_r16",
-     "op": "<",
-     "value": 0.002
-    }
-   ],
-   "id": "4e86346bf5",
-   "parent": "78d1c99d44",
-   "origin": "mutation: tweak_rule"
+   "id": "c96c9d470d",
+   "parent": "760fa927b8",
+   "origin": "mutation: drop_rule"
   }
  ],
  "since": 1796628721158
