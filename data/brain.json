@@ -1,33 +1,32 @@
 {
- "created_at": 1797534044212,
+ "created_at": 1797541301307,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 6.6,
+ "seconds": 9.2,
  "directives": {
   "risk_level": 0.2,
-  "min_confidence_adj": 0.0,
+  "min_confidence_adj": 0.03,
   "symbol_bias": {
-   "LTC": "reduce",
+   "XRP": "avoid",
    "TRX": "avoid",
-   "DOGE": "avoid",
-   "XRP": "avoid"
+   "DOGE": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Rynek jest w panice (Fear & Greed 8, BTC -29.1% na 30 dni), wi\u0119c ryzyko systematyczne jest wysokie. Model ma zero udowodnionego edge \u2014 48% win rate i avg +0.20%/trade vs always-buy -0.48%/trade. Practice +9.31% na 38 transakcjach to za ma\u0142y pr\u00f3bk\u0119, \u017ceby zwi\u0119ksza\u0107 ryzyko. Trzymam zero ryzyka, zero edge.",
+ "reasoning": "Praktyczny rachunek (+9.31%) jest zbyt ma\u0142\u0105 pr\u00f3bk\u0105, by uzna\u0107 edge; main straci\u0142 2/2, a model pokazuje 52% win rate przy avg +0.48%/trade. Wszystkie sygna\u0142y s\u0105 poni\u017cej progu 0.73, wi\u0119c nie ma \u017cadnego otwarcia, a struktura rynku (Fear & Greed 8, 30d -28%) jest nieprzewidywalna. Z tego powodu obni\u017cam ryzyko do 0.2, dodaj\u0119 +0.03 do progu wej\u015bcia i omijam XRP, TRX i DOGE, kt\u00f3re maj\u0105 konkretne straty w danych.",
  "new_lessons": [
+  "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
   "DOGE strata -8.57% na practice \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
-  "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
   "Fast model: 48% win rate, avg +0.20%/trade vs always-buy -0.48%/trade \u2014 edge nieudowodniony, zero ryzyka"
  ],
  "lessons": [
+  "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
   "DOGE strata -8.57% na practice \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
-  "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
   "Fast model: 48% win rate, avg +0.20%/trade vs always-buy -0.48%/trade \u2014 edge nieudowodniony, zero ryzyka",
+  "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
   "Practice +8.35% na 34 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Fast model: 48% win rate, avg +0.20%/trade vs always-buy -0.48% \u2014 edge nieudowodniony, zero ryzyka",
   "Practice +7.95% na 34 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
   "Practice +2.90% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Fast model out-of-sample: 48% win rate, avg +0.20%/trade vs always-buy -0.48% \u2014 edge nieudowodniony, zero ryzyka",
   "Main -0.45% przy 2 stratach \u2014 edge nieudowodniony, nie zwi\u0119kszaj ryzyka",
