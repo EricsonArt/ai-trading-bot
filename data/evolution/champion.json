@@ -63,112 +63,79 @@
  },
  "description": "position style, buy when the model is at least 73% sure, target 2.4x / stop 2x the expected move, hold up to 72 h, 25% of equity per trade, only if btc_vol96 > 0.0024 and btc_r96 < -0.01231 and rel_r672 < -0.01085 and btc_r16 < 0.00602",
  "model_version": 146,
- "generation": 227,
+ "generation": 228,
  "reason": "",
  "challengers": [
   {
    "style": "position",
-   "threshold": 0.74,
-   "tp": 2.2,
-   "sl": 1.0,
+   "threshold": 0.73,
+   "tp": 2.8,
+   "sl": 1.2,
    "hold": 1.5,
    "size": 0.25,
    "rules": [
+    {
+     "feature": "btc_vol96",
+     "op": ">",
+     "value": 0.0024
+    },
+    {
+     "feature": "rel_r672",
+     "op": "<",
+     "value": 0.0161
+    },
+    {
+     "feature": "btc_r16",
+     "op": "<",
+     "value": 0.00602
+    },
     {
      "feature": "btc_r96",
      "op": "<",
      "value": -0.01231
-    },
-    {
-     "feature": "btc_vol96",
-     "op": ">",
-     "value": 0.00265
-    },
-    {
-     "feature": "rel_r672",
-     "op": "<",
-     "value": -0.01085
-    },
-    {
-     "feature": "btc_r16",
-     "op": "<",
-     "value": -0.0027
     }
    ],
-   "id": "340136957e",
-   "parent": "f7391c4e6a",
-   "origin": "mutation: sl"
-  },
-  {
-   "style": "position",
-   "threshold": 0.74,
-   "tp": 2.2,
-   "sl": 1.0,
-   "hold": 1.5,
-   "size": 0.25,
-   "rules": [
-    {
-     "feature": "btc_vol96",
-     "op": ">",
-     "value": 0.00265
-    },
-    {
-     "feature": "rel_r672",
-     "op": "<",
-     "value": -0.01085
-    },
-    {
-     "feature": "btc_r16",
-     "op": "<",
-     "value": -0.00328
-    },
-    {
-     "feature": "btc_r96",
-     "op": "<",
-     "value": -0.01235
-    }
-   ],
-   "id": "2398bb878c",
-   "parent": "340136957e+c46c7429c0",
+   "id": "6378561679",
+   "parent": "e076ecc49c+b4f1e0dd73",
    "origin": "crossover"
   },
   {
    "style": "position",
    "threshold": 0.74,
-   "tp": 2.2,
+   "tp": 2.4,
    "sl": 1.2,
    "hold": 1.5,
    "size": 0.25,
    "rules": [
+    {
+     "feature": "btc_vol96",
+     "op": ">",
+     "value": 0.0024
+    },
     {
      "feature": "btc_r96",
      "op": "<",
      "value": -0.01231
     },
     {
-     "feature": "btc_vol96",
-     "op": ">",
-     "value": 0.00265
-    },
-    {
      "feature": "rel_r672",
      "op": "<",
-     "value": -0.01085
+     "value": 0.0161
     },
     {
      "feature": "btc_r16",
      "op": "<",
-     "value": -0.0027
+     "value": 0.00602
     }
    ],
-   "id": "f7391c4e6a",
-   "parent": "0353a22e13",
-   "origin": "mutation: tweak_rule"
+   "id": "5b53e19c34",
+   "parent": "82bbaeea65",
+   "origin": "mutation: sl"
   },
   {
    "style": "position",
    "threshold": 0.74,
-   "tp": 2.2,
+   "tp": 2.0,
    "sl": 1.2,
    "hold": 1.5,
    "size": 0.25,
@@ -176,27 +143,60 @@
     {
      "feature": "btc_vol96",
      "op": ">",
-     "value": 0.00265
-    },
-    {
-     "feature": "rel_r672",
-     "op": "<",
-     "value": -0.01085
-    },
-    {
-     "feature": "btc_r16",
-     "op": "<",
-     "value": -0.00328
+     "value": 0.0024
     },
     {
      "feature": "btc_r96",
      "op": "<",
-     "value": -0.01235
+     "value": -0.01231
+    },
+    {
+     "feature": "rel_r672",
+     "op": "<",
+     "value": 0.0161
+    },
+    {
+     "feature": "btc_r16",
+     "op": "<",
+     "value": 0.00602
     }
    ],
-   "id": "c46c7429c0",
-   "parent": "0bbc1f7eee",
-   "origin": "mutation: tweak_rule"
+   "id": "7d4258f0d5",
+   "parent": "5b53e19c34",
+   "origin": "mutation: tp"
+  },
+  {
+   "style": "position",
+   "threshold": 0.74,
+   "tp": 2.8,
+   "sl": 1.2,
+   "hold": 1.5,
+   "size": 0.25,
+   "rules": [
+    {
+     "feature": "btc_vol96",
+     "op": ">",
+     "value": 0.0024
+    },
+    {
+     "feature": "btc_r96",
+     "op": "<",
+     "value": -0.01231
+    },
+    {
+     "feature": "btc_r16",
+     "op": "<",
+     "value": 0.00602
+    },
+    {
+     "feature": "rel_r672",
+     "op": "<",
+     "value": 0.01499
+    }
+   ],
+   "id": "8ee40f5c37",
+   "parent": "b4f1e0dd73",
+   "origin": "mutation: add_rule"
   }
  ],
  "since": 1796628721158
