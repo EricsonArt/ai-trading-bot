@@ -63,26 +63,21 @@
  },
  "description": "position style, buy when the model is at least 73% sure, target 2.4x / stop 2x the expected move, hold up to 72 h, 25% of equity per trade, only if btc_vol96 > 0.0024 and btc_r96 < -0.01231 and rel_r672 < -0.01085 and btc_r16 < 0.00602",
  "model_version": 148,
- "generation": 230,
+ "generation": 231,
  "reason": "",
  "challengers": [
   {
    "style": "position",
    "threshold": 0.7,
-   "tp": 2.2,
-   "sl": 2.0,
+   "tp": 2.4,
+   "sl": 2.6,
    "hold": 1.5,
    "size": 0.25,
    "rules": [
     {
      "feature": "btc_vol96",
      "op": ">",
-     "value": 0.00244
-    },
-    {
-     "feature": "rel_r672",
-     "op": "<",
-     "value": -0.01085
+     "value": 0.0024
     },
     {
      "feature": "btc_r96",
@@ -90,61 +85,94 @@
      "value": -0.01231
     },
     {
+     "feature": "rel_r672",
+     "op": "<",
+     "value": -0.01085
+    },
+    {
      "feature": "btc_r16",
      "op": "<",
-     "value": 0.00539
+     "value": 0.00797
     }
    ],
-   "id": "eb39cc1c32",
-   "parent": "f7f61f5dde+b307720012",
+   "id": "eb43be21c5",
+   "parent": "ecc2847803",
+   "origin": "mutation: threshold"
+  },
+  {
+   "style": "position",
+   "threshold": 0.69,
+   "tp": 2.2,
+   "sl": 2.6,
+   "hold": 1.5,
+   "size": 0.25,
+   "rules": [
+    {
+     "feature": "btc_vol96",
+     "op": ">",
+     "value": 0.0024
+    },
+    {
+     "feature": "btc_r96",
+     "op": "<",
+     "value": -0.01231
+    },
+    {
+     "feature": "rel_r672",
+     "op": "<",
+     "value": -0.01085
+    },
+    {
+     "feature": "btc_r16",
+     "op": "<",
+     "value": 0.00602
+    }
+   ],
+   "id": "941aba96de",
+   "parent": "6fc7aab136",
+   "origin": "mutation: threshold"
+  },
+  {
+   "style": "position",
+   "threshold": 0.75,
+   "tp": 2.4,
+   "sl": 2.0,
+   "hold": 1.5,
+   "size": 0.25,
+   "rules": [
+    {
+     "feature": "btc_r96",
+     "op": "<",
+     "value": -0.01231
+    },
+    {
+     "feature": "rel_r672",
+     "op": "<",
+     "value": -0.01085
+    },
+    {
+     "feature": "btc_vol96",
+     "op": ">",
+     "value": 0.00281
+    },
+    {
+     "feature": "btc_r16",
+     "op": "<",
+     "value": 0.00602
+    }
+   ],
+   "id": "ab9f524489",
+   "parent": "4d9ffdc6c3+457104e35e",
    "origin": "crossover"
   },
   {
    "style": "position",
-   "threshold": 0.7,
-   "tp": 2.2,
+   "threshold": 0.73,
+   "tp": 2.0,
    "sl": 2.0,
    "hold": 1.5,
    "size": 0.25,
    "rules": [
-    {
-     "feature": "btc_vol96",
-     "op": ">",
-     "value": 0.00244
-    },
-    {
-     "feature": "rel_r672",
-     "op": "<",
-     "value": -0.01085
-    },
-    {
-     "feature": "btc_r96",
-     "op": "<",
-     "value": -0.01231
-    },
-    {
-     "feature": "btc_r16",
-     "op": "<",
-     "value": 0.00448
-    }
-   ],
-   "id": "a73b6800a5",
-   "parent": "eb39cc1c32+78639db54e",
-   "origin": "crossover"
-  },
-  {
-   "style": "position",
-   "threshold": 0.7,
-   "tp": 2.2,
-   "sl": 2.0,
-   "hold": 1.5,
-   "size": 0.25,
-   "rules": [
-    {
-     "feature": "btc_vol96",
-     "op": ">",
-     "value": 0.00245
-    },
     {
      "feature": "btc_r96",
      "op": "<",
@@ -158,45 +186,17 @@
     {
      "feature": "btc_r16",
      "op": "<",
-     "value": 0.00535
-    }
-   ],
-   "id": "c0f6804edb",
-   "parent": "2d40461104",
-   "origin": "mutation: tweak_rule"
-  },
-  {
-   "style": "position",
-   "threshold": 0.7,
-   "tp": 2.2,
-   "sl": 2.0,
-   "hold": 1.5,
-   "size": 0.25,
-   "rules": [
+     "value": 0.00602
+    },
     {
      "feature": "btc_vol96",
      "op": ">",
-     "value": 0.00246
-    },
-    {
-     "feature": "btc_r96",
-     "op": "<",
-     "value": -0.01231
-    },
-    {
-     "feature": "rel_r672",
-     "op": "<",
-     "value": -0.01085
-    },
-    {
-     "feature": "btc_r16",
-     "op": "<",
-     "value": 0.00539
+     "value": 0.00281
     }
    ],
-   "id": "b307720012",
-   "parent": "eb176af744",
-   "origin": "mutation: tweak_rule"
+   "id": "53d19aa4db",
+   "parent": "6a4c5247df",
+   "origin": "mutation: sl"
   }
  ],
  "since": 1796628721158

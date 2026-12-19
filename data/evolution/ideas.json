@@ -1,34 +1,4 @@
 {
- "ca7a00c51e": {
-  "name": "unikaj r_96 >= 0.007498",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.0075",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1797194366412,
-  "model_version": 139,
-  "adopted": false
- },
- "3b54e8138a": {
-  "name": "unikaj vz <= 0.4037",
-  "source": "own mistakes (auto)",
-  "rule": "vz > 0.40368",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: trading volume vs 24h average (0.69 = normal, higher = busier)",
-  "gain": 0.0,
-  "tested_at": 1797194366412,
-  "model_version": 139,
-  "adopted": false
- },
- "8a3f644c87": {
-  "name": "unikaj dd_7d <= -0.1617",
-  "source": "own mistakes (auto)",
-  "rule": "dd_7d > -0.16172",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: distance below the 7-day high (0 = at the high)",
-  "gain": 0.0,
-  "tested_at": 1797259024672,
-  "model_version": 140,
-  "adopted": false
- },
  "269fc737d5": {
   "name": "unikaj r_96 >= 0.007295",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: trading volume vs 24h average (0.69 = normal, higher = busier)",
   "gain": 0.0,
   "tested_at": 1797644665848,
+  "model_version": 148,
+  "adopted": false
+ },
+ "973d462d43": {
+  "name": "Wysoka zmienno\u015b\u0107 w kr\u00f3tkim czasie",
+  "source": "internet research: arXiv research: On the Geometry of Signal-Driven Allocations",
+  "rule": "r_96 < -0.01231 and r_16 > 0.00602",
+  "why": "W ostatnich 24 godzinach (r_96) i 4 godzinach (r_16) obserwuje si\u0119 zbyt du\u017c\u0105 zmienno\u015b\u0107, co zwi\u0119ksza ryzyko dla botu. Zgodnie z badaniami, gdy r_96 < -0.01231 i r_16 > 0.00602, bot nie dzia\u0142a poprawnie. Wskazuje na brak stabilno\u015bci w sygnalach.",
+  "gain": 0.0,
+  "tested_at": 1797661659303,
+  "model_version": 148,
+  "adopted": false
+ },
+ "ea20a1c6f8": {
+  "name": "Niski wska\u017anik RSI",
+  "source": "internet research: arXiv research: The Missing Response Rule",
+  "rule": "rsi < 0.6",
+  "why": "Wskazuje na zbyt du\u017c\u0105 ilo\u015b\u0107 sprzeda\u017cy w ostatnich 14 dniach, co mo\u017ce prowadzi\u0107 do zbyt du\u017cych strat. W ostatnich 24 godzinach (btc_r96) i 7 dniach (r_672) obserwuje si\u0119 niskie warto\u015bci, co zwi\u0119ksza ryzyko dla botu.",
+  "gain": 0.0,
+  "tested_at": 1797661659303,
+  "model_version": 148,
+  "adopted": false
+ },
+ "00fb7c9c27": {
+  "name": "Daleki od 7-dniowego maximum",
+  "source": "internet research: arXiv research: TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting",
+  "rule": "dd_7d < -0.1589",
+  "why": "W ostatnich 7 dniach (dd_7d) obserwuje si\u0119 zbyt du\u017c\u0105 odleg\u0142o\u015b\u0107 od maximum, co sugeruje, \u017ce cena jest w stanie spadku. Wskazuje na brak stabilno\u015bci w sygnalach i potencjalne straty.",
+  "gain": 0.0,
+  "tested_at": 1797661659303,
   "model_version": 148,
   "adopted": false
  }
