@@ -1,24 +1,4 @@
 {
- "02d868a8e1": {
-  "name": "unikaj r_96 >= 0.008016",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.00802",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1797358554965,
-  "model_version": 142,
-  "adopted": false
- },
- "3b908bfd98": {
-  "name": "unikaj r_672 <= -0.1419",
-  "source": "own mistakes (auto)",
-  "rule": "r_672 > -0.14187",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 7 days",
-  "gain": 0.0,
-  "tested_at": 1797358554965,
-  "model_version": 142,
-  "adopted": false
- },
  "be74968627": {
   "name": "unikaj dd_7d <= -0.1576",
   "source": "own mistakes (auto)",
@@ -798,5 +778,25 @@
   "tested_at": 1797733470956,
   "model_version": 150,
   "adopted": false
+ },
+ "0240648a51": {
+  "name": "Wzrost wolumenu BTC",
+  "source": "internet research: Decrypt",
+  "rule": "vz > 0.54",
+  "why": "Z ostatnich b\u0142\u0119d\u00f3w: BTC_r96 < -0.01231 i rel_r672 < -0.01085 sugeruj\u0105, \u017ce wzrost wolumenu (vz > 0.54) mo\u017ce zredukowa\u0107 ryzyko z powodu atak\u00f3w North Korea. \u0179r\u00f3d\u0142o: [Decrypt] Crypto Thefts Topped a Record $10 Billion w 2026 z North Korea.",
+  "gain": 0.0,
+  "tested_at": 1797751810675,
+  "model_version": 150,
+  "adopted": false
+ },
+ "49fcadb334": {
+  "name": "Niski zysk BTC",
+  "source": "internet research: Cointelegraph",
+  "rule": "btc_r96 < -0.01231",
+  "why": "Z b\u0142\u0119d\u00f3w: btc_r96 < -0.01231 i btc_r16 < 0.00602. Niski zysk BTC w ci\u0105gu 24h (btc_r96 < -0.012) sugeruje, \u017ce rynkowe zmiany s\u0105 niepewne. \u0179r\u00f3d\u0142o: [Cointelegraph] Binance restricts KuCoin transactions following EU sanctions.",
+  "gain": 0.0,
+  "tested_at": 1797751810675,
+  "model_version": 150,
+  "adopted": true
  }
 }
