@@ -1,15 +1,15 @@
 {
- "created_at": 1797659461341,
+ "created_at": 1797745726903,
  "source": "cloud",
  "model": "qwen3:4b",
- "seconds": 318.9,
- "digest": "Dzi\u015b w krypty wci\u0105\u017c obserwuje si\u0119 wysokie poziomy strachu (12-10 na skali 0-100), co sugeruje, \u017ce rynek jest w stanie podatno\u015bci na ruchy nieprzewidywalne. Warto zwr\u00f3ci\u0107 uwag\u0119 na rosn\u0105ce ryzyko z powodu zwi\u0119kszonego przep\u0142ywu \u015brodk\u00f3w i potencjalnych atak\u00f3w z North Korea, kt\u00f3re stanowi\u0105 ponad 86% wszystkich w\u0142amanych \u015brodk\u00f3w w 2026 r.",
+ "seconds": 414.2,
+ "digest": "Dzi\u015b w crypto: wzrost ryzyka z powodu sankcji EU, atak\u00f3w z North Korea oraz wzrostu koszt\u00f3w energii dla minera. Najwa\u017cniejsze dla trader\u00f3w to monitorowanie zmian w cenie BTC, wolumenu i stabilno\u015bci rynku. Wskaz\u00f3wka: unikaj transakcji z podmiotami poddanych sankcjach.",
  "mood": "fear",
  "fng": [
   {
-   "value": 12,
+   "value": 13,
    "label": "Extreme Fear",
-   "ts": 1797638400000
+   "ts": 1797724800000
   }
  ],
  "used": [
@@ -85,6 +85,11 @@
   },
   {
    "kind": "Decrypt",
+   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
+  },
+  {
+   "kind": "Decrypt",
    "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
    "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
   },
@@ -107,11 +112,6 @@
    "kind": "Decrypt",
    "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi"
-  },
-  {
-   "kind": "Decrypt",
-   "title": "Morning Minute: Anthropic Offers $100M to Test Claude\u2019s Biology Ideas",
-   "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas"
   },
   {
    "kind": "Babypips",
@@ -141,19 +141,19 @@
  ],
  "ideas": [
   {
-   "name": "Wysoka zmienno\u015b\u0107 w kr\u00f3tkim czasie",
-   "rule": "r_96 < -0.01231 and r_16 > 0.00602",
-   "why": "W ostatnich 24 godzinach (r_96) i 4 godzinach (r_16) obserwuje si\u0119 zbyt du\u017c\u0105 zmienno\u015b\u0107, co zwi\u0119ksza ryzyko dla botu. Zgodnie z badaniami, gdy r_96 < -0.01231 i r_16 > 0.00602, bot nie dzia\u0142a poprawnie. Wskazuje na brak stabilno\u015bci w sygnalach."
+   "name": "Wzrost wolumenu BTC",
+   "rule": "vz > 0.54",
+   "why": "Z ostatnich b\u0142\u0119d\u00f3w: BTC_r96 < -0.01231 i rel_r672 < -0.01085 sugeruj\u0105, \u017ce wzrost wolumenu (vz > 0.54) mo\u017ce zredukowa\u0107 ryzyko z powodu atak\u00f3w North Korea. \u0179r\u00f3d\u0142o: [Decrypt] Crypto Thefts Topped a Record $10 Billion w 2026 z North Korea."
   },
   {
-   "name": "Niski wska\u017anik RSI",
+   "name": "Niski RSI",
    "rule": "rsi < 0.6",
-   "why": "Wskazuje na zbyt du\u017c\u0105 ilo\u015b\u0107 sprzeda\u017cy w ostatnich 14 dniach, co mo\u017ce prowadzi\u0107 do zbyt du\u017cych strat. W ostatnich 24 godzinach (btc_r96) i 7 dniach (r_672) obserwuje si\u0119 niskie warto\u015bci, co zwi\u0119ksza ryzyko dla botu."
+   "why": "Z b\u0142\u0119d\u00f3w: rsi > 0.6 w 16% losowych transakcji. RSI < 0.6 oznacza, \u017ce cena jest nadmiernie obci\u0105\u017cona, co zwi\u0119ksza ryzyko. \u0179r\u00f3d\u0142o: [arXiv] On the Geometry of Signal-Driven Allocations: zbyt wysokie ryzyko w przypadku zbyt du\u017cych b\u0142\u0119d\u00f3w w sygnalach."
   },
   {
-   "name": "Daleki od 7-dniowego maximum",
-   "rule": "dd_7d < -0.1589",
-   "why": "W ostatnich 7 dniach (dd_7d) obserwuje si\u0119 zbyt du\u017c\u0105 odleg\u0142o\u015b\u0107 od maximum, co sugeruje, \u017ce cena jest w stanie spadku. Wskazuje na brak stabilno\u015bci w sygnalach i potencjalne straty."
+   "name": "Niski zysk BTC",
+   "rule": "btc_r96 < -0.01231",
+   "why": "Z b\u0142\u0119d\u00f3w: btc_r96 < -0.01231 i btc_r16 < 0.00602. Niski zysk BTC w ci\u0105gu 24h (btc_r96 < -0.012) sugeruje, \u017ce rynkowe zmiany s\u0105 niepewne. \u0179r\u00f3d\u0142o: [Cointelegraph] Binance restricts KuCoin transactions following EU sanctions."
   }
  ]
 }
