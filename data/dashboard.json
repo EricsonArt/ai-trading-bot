@@ -1,9 +1,9 @@
 {
- "generated_at": 1797843681844,
- "last_candle": 1797842700000,
+ "generated_at": 1797845204692,
+ "last_candle": 1797843600000,
  "start_ts": 1790508600000,
  "start_cash": 1000.0,
- "benchmark_return": -0.46653999999999995,
+ "benchmark_return": -0.46587,
  "series": [
   [
    1790508600000,
@@ -9786,9 +9786,9 @@
    1093.07
   ],
   [
-   1797842700000,
+   1797843600000,
    995.52,
-   533.46,
+   534.13,
    1093.07
   ]
  ],
@@ -9900,7 +9900,7 @@
    {
     "name": "Lepiej ni\u017c samo trzymanie BTC",
     "ok": true,
-    "value": "+46.2 pkt"
+    "value": "+46.1 pkt"
    },
    {
     "name": "Najwi\u0119kszy spadek mniejszy ni\u017c 20%",
@@ -11302,91 +11302,91 @@
  },
  "signals": {
   "BTC": {
-   "p": 0.4053,
-   "threshold": 0.71,
+   "p": 0.2884,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1797842700000
+   "ts": 1797843600000
   },
   "ETH": {
-   "p": 0.3262,
-   "threshold": 0.71,
+   "p": 0.273,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1797842700000
+   "ts": 1797843600000
   },
   "SOL": {
-   "p": 0.5126,
-   "threshold": 0.71,
+   "p": 0.3824,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1797842700000
+   "ts": 1797843600000
   },
   "XRP": {
-   "p": 0.4989,
-   "threshold": 0.71,
+   "p": 0.399,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1797842700000
+   "ts": 1797843600000
   },
   "DOGE": {
-   "p": 0.2774,
-   "threshold": 0.71,
+   "p": 0.262,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1797842700000
+   "ts": 1797843600000
   },
   "ADA": {
-   "p": 0.1971,
-   "threshold": 0.71,
+   "p": 0.1641,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1797842700000
+   "ts": 1797843600000
   },
   "BNB": {
-   "p": 0.3713,
-   "threshold": 0.71,
+   "p": 0.3677,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1797842700000
+   "ts": 1797843600000
   },
   "LINK": {
-   "p": 0.1199,
-   "threshold": 0.71,
+   "p": 0.1069,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1797842700000
+   "ts": 1797843600000
   },
   "AVAX": {
-   "p": 0.3729,
-   "threshold": 0.71,
+   "p": 0.3342,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1797842700000
+   "ts": 1797843600000
   },
   "LTC": {
-   "p": 0.4939,
-   "threshold": 0.71,
+   "p": 0.4109,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1797842700000
+   "ts": 1797843600000
   },
   "DOT": {
-   "p": 0.391,
-   "threshold": 0.71,
+   "p": 0.3611,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1797842700000
+   "ts": 1797843600000
   },
   "TRX": {
-   "p": 0.3488,
-   "threshold": 0.71,
+   "p": 0.3108,
+   "threshold": 0.73,
    "action": "wait",
-   "ts": 1797842700000
+   "ts": 1797843600000
   }
  },
  "prices": {
-  "BTC": 45297.6,
-  "ETH": 1490.16,
-  "SOL": 57.91,
-  "XRP": 0.7608,
-  "DOGE": 0.04786,
+  "BTC": 45354.1,
+  "ETH": 1496.2,
+  "SOL": 57.93,
+  "XRP": 0.7623,
+  "DOGE": 0.04808,
   "ADA": 0.1283,
-  "BNB": 441.5,
-  "LINK": 7.747,
-  "AVAX": 5.804,
-  "LTC": 41.69,
-  "DOT": 0.564,
-  "TRX": 0.2783
+  "BNB": 442.9,
+  "LINK": 7.765,
+  "AVAX": 5.824,
+  "LTC": 41.61,
+  "DOT": 0.565,
+  "TRX": 0.2782
  },
  "model": {
   "version": 152,
@@ -11842,51 +11842,73 @@
  ],
  "directives": {
   "risk_level": 0.2,
-  "min_confidence_adj": -0.02,
+  "min_confidence_adj": 0.0,
   "symbol_bias": {
-   "LTC": "reduce",
    "XRP": "avoid",
-   "TRX": "avoid"
+   "TRX": "avoid",
+   "DOGE": "avoid"
   },
   "regime": "bear"
  },
  "brain": {
-  "created_at": 1797834676062,
-  "source": "cloud",
-  "model": "qwen3:4b",
+  "created_at": 1797844191049,
+  "source": "local",
+  "model": "mimo2.6:9b",
   "directives": {
    "risk_level": 0.2,
-   "min_confidence_adj": -0.02,
+   "min_confidence_adj": 0.0,
    "symbol_bias": {
-    "LTC": "reduce",
     "XRP": "avoid",
-    "TRX": "avoid"
+    "TRX": "avoid",
+    "DOGE": "avoid"
    },
    "regime": "bear"
   },
-  "reasoning": "Main account straci\u0142 0.45% w 2 tradeach, model nie ma udowodnionego edge. Practice account zyska\u0142 9.31% ale sample za ma\u0142y. Model win rate 47% < 50% i avg return +0.03% < always-buy -0.47%. Wszystkie sygna\u0142y modelu poni\u017cej 71% pewno\u015bci. W krypty wysokie poziomy strachu (12/100) z North Korea. Zmniejsz ryzyko dla LTC, unikaj XRP i TRX.",
+  "reasoning": "Regim: strach ekstremalny (14/100), BTC -20.7% w 30 dni, ale volatylno\u015b\u0107 dzienna 2.8%. Main account straci\u0142 0.45% na dw\u00f3ch transakcjach (XRP -8.11%, TRX -3.25%), praktyczny +9.31% na 38 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony. Fast model: 48% win rate, avg +0.18%/trade vs always-buy -0.46%/trade \u2014 edge nieudowodniony, zero ryzyka. Wszystkie symbole poni\u017cej threshold 0.71, wi\u0119c zero ryzyka i zero wej\u015b\u0107.",
   "new_lessons": [
-   "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
-   "Fast model: 47% win rate, avg +0.03%/trade vs always-buy -0.47%/trade \u2014 edge nieudowodniony, zero ryzyka",
-   "Dzi\u015b w krypty wysokie poziomy strachu (12/100) \u2014 ryzyko z atakami z North Korea, unikaj wra\u017ce\u0144"
+   "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
+   "Fast model: 48% win rate, avg +0.18%/trade vs always-buy -0.46%/trade \u2014 edge nieudowodniony, zero ryzyka",
+   "Practice +9.31% na 38 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
   ],
   "lessons": [
+   "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
+   "Fast model: 48% win rate, avg +0.18%/trade vs always-buy -0.46%/trade \u2014 edge nieudowodniony, zero ryzyka",
+   "Practice +9.31% na 38 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
    "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
    "Fast model: 47% win rate, avg +0.03%/trade vs always-buy -0.47%/trade \u2014 edge nieudowodniony, zero ryzyka",
    "Dzi\u015b w krypty wysokie poziomy strachu (12/100) \u2014 ryzyko z atakami z North Korea, unikaj wra\u017ce\u0144",
-   "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
    "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
-   "Practice +9.31% na 38 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
    "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka",
    "Practice +9.31% na 38 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony, zero ryzyka",
    "Fast model: 46% win rate, avg +0.01%/trade vs always-buy -0.47%/trade \u2014 edge nieudowodniony, zero ryzyka",
    "Fast model: 50% win rate, avg +0.04%/trade vs always-buy -0.65%/trade \u2014 edge nieudowodniony, zero ryzyka",
-   "XRP/TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
-   "Fast model: 48% win rate, avg +0.20%/trade vs always-buy -0.48% \u2014 edge nieudowodniony, zero ryzyka"
+   "XRP/TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka"
   ],
-  "seconds": 156.6
+  "seconds": 9.7
  },
  "brain_journal": [
+  {
+   "created_at": 1797844191049,
+   "source": "local",
+   "model": "mimo2.6:9b",
+   "directives": {
+    "risk_level": 0.2,
+    "min_confidence_adj": 0.0,
+    "symbol_bias": {
+     "XRP": "avoid",
+     "TRX": "avoid",
+     "DOGE": "avoid"
+    },
+    "regime": "bear"
+   },
+   "reasoning": "Regim: strach ekstremalny (14/100), BTC -20.7% w 30 dni, ale volatylno\u015b\u0107 dzienna 2.8%. Main account straci\u0142 0.45% na dw\u00f3ch transakcjach (XRP -8.11%, TRX -3.25%), praktyczny +9.31% na 38 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony. Fast model: 48% win rate, avg +0.18%/trade vs always-buy -0.46%/trade \u2014 edge nieudowodniony, zero ryzyka. Wszystkie symbole poni\u017cej threshold 0.71, wi\u0119c zero ryzyka i zero wej\u015b\u0107.",
+   "new_lessons": [
+    "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
+    "Fast model: 48% win rate, avg +0.18%/trade vs always-buy -0.46%/trade \u2014 edge nieudowodniony, zero ryzyka",
+    "Practice +9.31% na 38 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
+   ],
+   "equity_at": 995.52
+  },
   {
    "created_at": 1797834676062,
    "source": "cloud",
@@ -12084,29 +12106,6 @@
     "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
     "Fast model: 47% win rate, avg +0.03%/trade vs always-buy -0.47%/trade \u2014 edge nieudowodniony, zero ryzyka",
     "Practice +9.31% na 38 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony, zero ryzyka"
-   ],
-   "equity_at": 995.52
-  },
-  {
-   "created_at": 1797762579336,
-   "source": "local",
-   "model": "mimo2.6:9b",
-   "directives": {
-    "risk_level": 0.2,
-    "min_confidence_adj": 0.05,
-    "symbol_bias": {
-     "LTC": "reduce",
-     "XRP": "avoid",
-     "TRX": "avoid",
-     "DOGE": "avoid"
-    },
-    "regime": "bear"
-   },
-   "reasoning": "Rynek jest w ekstremalnym strachu (Fear & Greed 13), BTC spad\u0142 24.7% w 30 dni, co sugeruje ryzykowny re\u017cim. Model fast ma 47% win rate i avg +0.03%/trade vs always-buy -0.47%/trade \u2014 edge nieudowodniony. Main account straci\u0142 0.45% na 2 stratach, a practice +9.31% na 38 transakcjach to za ma\u0142y sample. XRP i TRX maj\u0105 2/2 strata na mainie, wi\u0119c zero edge. DOGE straci\u0142 8.57% na stop-loss w practice. Wobec tego zero ryzyka i zero edge.",
-   "new_lessons": [
-    "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka",
-    "Fast model: 47% win rate, avg +0.03%/trade vs always-buy -0.47%/trade \u2014 edge nieudowodniony, zero ryzyka",
-    "Practice +9.31% na 38 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
    ],
    "equity_at": 995.52
   }
