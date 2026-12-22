@@ -1,5 +1,5 @@
 {
- "generated_at": 1797896372218,
+ "generated_at": 1797906454096,
  "last_candle": 1797894900000,
  "start_ts": 1790508600000,
  "start_cash": 1000.0,
@@ -11924,9 +11924,9 @@
   "regime": "bear"
  },
  "brain": {
-  "created_at": 1797889382811,
-  "source": "local",
-  "model": "mimo2.6:9b",
+  "created_at": 1797906454085,
+  "source": "cloud",
+  "model": "qwen3:4b",
   "directives": {
    "risk_level": 0.2,
    "min_confidence_adj": 0.05,
@@ -11938,29 +11938,52 @@
    },
    "regime": "bear"
   },
-  "reasoning": "Rynek jest w silnym trendzie spadkowym: BTC -25.3% w 30 dni, ETH -12.3%, SOL -19.1%, XRP -19.8%, a indeks strachu wynosi 14 (Extreme Fear). Model ma 49% win rate i \u015brednio +0.33%/trade, ale zawsze-kupuj daje -0.46%/trade, wi\u0119c edge nie jest udowodniony. Practice account +9.31% na 38 transakcjach to za ma\u0142y pr\u00f3bk\u0119, by uzna\u0107 edge za realny. XRP i TRX maj\u0105 2/2 straty na mainie, wi\u0119c zero edge, zero ryzyka. DOGE ma stop-loss strat\u0119 -8.57% i nisk\u0105 pewno\u015b\u0107 0.77, wi\u0119c unikam. Wszystkie symbole maj\u0105 niskie prawdopodobie\u0144stwo zysku poni\u017cej progu 0.78, wi\u0119c zero ryzyka. Zmniejszam ryzyko po losing streakach i niskiej pewno\u015bci modelu.",
+  "reasoning": "Model nie ma udowodnionego edge (47% win rate, avg +0.01%/trade vs always-buy -0.47%/trade). Main account straci\u0142 0.45% w ci\u0105gu 2 dni. Wszystkie sygna\u0142y modelu maj\u0105 poni\u017cej 0.78 progu. Wysokie poziomy strachu (14/100) i ataki North Korea zwi\u0119kszaj\u0105 ryzyko. Zmniejszamy ryzyko dla XRP i SOL, unikamy XRP, TRX i DOGE.",
   "new_lessons": [
    "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
-   "Practice +9.31% na 38 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony, zero ryzyka",
-   "Fast model: 49% win rate, avg +0.33%/trade vs always-buy -0.46%/trade \u2014 edge nieudowodniony, zero ryzyka"
+   "Fast model: 47% win rate, avg +0.01%/trade vs always-buy -0.47%/trade \u2014 edge nieudowodniony, zero ryzyka",
+   "Dzi\u015b w krypty wysokie poziomy strachu (12/100) \u2014 ryzyko z atakami z North Korea, unikaj wra\u017ce\u0144"
   ],
   "lessons": [
    "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
+   "Fast model: 47% win rate, avg +0.01%/trade vs always-buy -0.47%/trade \u2014 edge nieudowodniony, zero ryzyka",
+   "Dzi\u015b w krypty wysokie poziomy strachu (12/100) \u2014 ryzyko z atakami z North Korea, unikaj wra\u017ce\u0144",
    "Practice +9.31% na 38 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony, zero ryzyka",
    "Fast model: 49% win rate, avg +0.33%/trade vs always-buy -0.46%/trade \u2014 edge nieudowodniony, zero ryzyka",
    "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
    "Fast model: 48% win rate, avg +0.18%/trade vs always-buy -0.46%/trade \u2014 edge nieudowodniony, zero ryzyka",
    "Practice +9.31% na 38 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
    "Fast model: 47% win rate, avg +0.03%/trade vs always-buy -0.47%/trade \u2014 edge nieudowodniony, zero ryzyka",
-   "Dzi\u015b w krypty wysokie poziomy strachu (12/100) \u2014 ryzyko z atakami z North Korea, unikaj wra\u017ce\u0144",
    "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
    "XRP i TRX: 2/2 strata na mainie \u2014 zero edge, zero ryzyka",
-   "Fast model: 46% win rate, avg +0.01%/trade vs always-buy -0.47%/trade \u2014 edge nieudowodniony, zero ryzyka",
-   "Fast model: 50% win rate, avg +0.04%/trade vs always-buy -0.65%/trade \u2014 edge nieudowodniony, zero ryzyka"
+   "Fast model: 46% win rate, avg +0.01%/trade vs always-buy -0.47%/trade \u2014 edge nieudowodniony, zero ryzyka"
   ],
-  "seconds": 21.2
+  "seconds": 103.5
  },
  "brain_journal": [
+  {
+   "created_at": 1797906454085,
+   "source": "cloud",
+   "model": "qwen3:4b",
+   "directives": {
+    "risk_level": 0.2,
+    "min_confidence_adj": 0.05,
+    "symbol_bias": {
+     "SOL": "reduce",
+     "XRP": "avoid",
+     "TRX": "avoid",
+     "DOGE": "avoid"
+    },
+    "regime": "bear"
+   },
+   "reasoning": "Model nie ma udowodnionego edge (47% win rate, avg +0.01%/trade vs always-buy -0.47%/trade). Main account straci\u0142 0.45% w ci\u0105gu 2 dni. Wszystkie sygna\u0142y modelu maj\u0105 poni\u017cej 0.78 progu. Wysokie poziomy strachu (14/100) i ataki North Korea zwi\u0119kszaj\u0105 ryzyko. Zmniejszamy ryzyko dla XRP i SOL, unikamy XRP, TRX i DOGE.",
+   "new_lessons": [
+    "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
+    "Fast model: 47% win rate, avg +0.01%/trade vs always-buy -0.47%/trade \u2014 edge nieudowodniony, zero ryzyka",
+    "Dzi\u015b w krypty wysokie poziomy strachu (12/100) \u2014 ryzyko z atakami z North Korea, unikaj wra\u017ce\u0144"
+   ],
+   "equity_at": 995.52
+  },
   {
    "created_at": 1797889382811,
    "source": "local",
@@ -12160,28 +12183,6 @@
     "regime": "bear"
    },
    "reasoning": "Main account straci\u0142 0.45% i obie zamkni\u0119te transakcje (XRP, TRX) to straty, wi\u0119c zero edge. Fast model pokazuje 48% win rate i +0.18%/trade vs always-buy -0.46%/trade, czyli edge nieudowodniony. Practice +9.31% na 38 transakcjach to za ma\u0142y sample, \u017ceby uzna\u0107 edge. Wszystkie symbole maj\u0105 proba poni\u017cej threshold 0.75, wi\u0119c zero ryzyka i zero trades.",
-   "new_lessons": [
-    "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
-    "Fast model: 48% win rate, avg +0.18%/trade vs always-buy -0.46%/trade \u2014 edge nieudowodniony, zero ryzyka",
-    "Practice +9.31% na 38 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony, zero ryzyka"
-   ],
-   "equity_at": 995.52
-  },
-  {
-   "created_at": 1797847821691,
-   "source": "local",
-   "model": "mimo2.6:9b",
-   "directives": {
-    "risk_level": 0.2,
-    "min_confidence_adj": 0.02,
-    "symbol_bias": {
-     "XRP": "avoid",
-     "TRX": "avoid",
-     "DOGE": "avoid"
-    },
-    "regime": "bear"
-   },
-   "reasoning": "Main account straci\u0142 0.45% na dw\u00f3ch symbolach (XRP, TRX), kt\u00f3re model sugerowa\u0142 z wysok\u0105 pewno\u015bci\u0105, ale strata by\u0142a 2/2 \u2014 to konkretny sygna\u0142, \u017ce model nie ma udowodnionej przewagi. Practice account +9.31% na 38 transakcjach to za ma\u0142y pr\u00f3bk\u0119, \u017ceby uzna\u0107 edge za prawdziwy. Fear & Greed 14 (Extreme Fear) i spadki BTC -20.7% w 30 dni sugeruj\u0105, \u017ce rynek jest w silnym trendzie spadkowym, wi\u0119c nie zwi\u0119kszam ryzyka. Rekomenduj\u0119 zero ryzyka, unikaj\u0105c XRP, TRX i DOGE, z minimalnym zwi\u0119kszeniem min_confidence_adj do 0.02.",
    "new_lessons": [
     "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka, nie zwi\u0119kszaj ryzyka",
     "Fast model: 48% win rate, avg +0.18%/trade vs always-buy -0.46%/trade \u2014 edge nieudowodniony, zero ryzyka",
