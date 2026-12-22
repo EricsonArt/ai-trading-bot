@@ -1,34 +1,4 @@
 {
- "a6e3571ad9": {
-  "name": "unikaj dd_7d <= -0.1611",
-  "source": "own mistakes (auto)",
-  "rule": "dd_7d > -0.16107",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: distance below the 7-day high (0 = at the high)",
-  "gain": 0.0,
-  "tested_at": 1797496188854,
-  "model_version": 145,
-  "adopted": false
- },
- "26df309b57": {
-  "name": "unikaj r_672 <= -0.1459",
-  "source": "own mistakes (auto)",
-  "rule": "r_672 > -0.14589",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 7 days",
-  "gain": 0.0,
-  "tested_at": 1797496188854,
-  "model_version": 145,
-  "adopted": false
- },
- "f266119e45": {
-  "name": "unikaj r_2016 <= -0.2877",
-  "source": "own mistakes (auto)",
-  "rule": "r_2016 > -0.28765",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 21 days",
-  "gain": 0.0,
-  "tested_at": 1797496188854,
-  "model_version": 145,
-  "adopted": false
- },
  "fdbd1eb5b6": {
   "name": "unikaj r_672 <= -0.1516",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: distance below the 7-day high (0 = at the high)",
   "gain": 0.0,
   "tested_at": 1797927511102,
+  "model_version": 154,
+  "adopted": false
+ },
+ "0f32c4a3a4": {
+  "name": "Odrzu\u0107 sygna\u0142y w panice i na spadkowym momentum",
+  "source": "internet research: W\u0142asne b\u0142\u0119dy: r_96 < -0.01231 i vol_96 > 0.0024 (aktywna strategia) oraz dd_7d < -0.1589 \u2014 wszystkie przynios\u0142y straty; dzi\u015b Fear & Greed 6-12 Extreme Fear, BTC_r96 \u2248 -0.027, r_672 ",
+  "rule": "r_96 > -0.004 and vol_96 < 0.0024 and rsi < 0.55",
+  "why": "Model kupuje w momentach, gdy rynek jest ju\u017c w panice i spadki s\u0105 silne \u2014 to dok\u0142adnie moment, w kt\u00f3rym cena ma dalszy dojazd. Ograniczenie do r_96 > -0.004, vol_96 < 0.0024 i rsi < 0.55 odrzuca sygna\u0142y z nadmiernego popytu i z rosn\u0105cej zmienno\u015bci, co jest zgodne z w\u0142asnymi b\u0142\u0119dami.",
+  "gain": 0.0,
+  "tested_at": 1797928666027,
+  "model_version": 154,
+  "adopted": false
+ },
+ "c12619fcfa": {
+  "name": "Wymagaj struktury trendu i unikaj kupna w dolnej cz\u0119\u015bci zakresu",
+  "source": "internet research: W\u0142asne b\u0142\u0119dy: dd_7d < -0.1589 i vol_96 > 0.003 \u2014 sygna\u0142y z g\u0142\u0119bokiego spadku i rosn\u0105cej zmienno\u015bci przynios\u0142y straty; dzi\u015b BTC_r96 \u2248 -0.027, rel_r96 \u2248 -0.024.",
+  "rule": "d_ema50 > -0.005 and d_ema200 > -0.005 and bb < 0.1",
+  "why": "Kupno w dolnej cz\u0119\u015bci zakresu (bb < 0.1) z negatywnym momentum wzgl\u0119dem \u015brednich EMA50 i EMA200 to sygna\u0142, kt\u00f3ry model generuje w momentach, gdy cena ma dalszy dojazd. Wymaganie d_ema50 > -0.005 i d_ema200 > -0.005 odrzuca sygna\u0142y z nadmiernego popytu i z silnym spadkiem w kr\u00f3tkim horyzoncie.",
+  "gain": 0.0,
+  "tested_at": 1797928666027,
+  "model_version": 154,
+  "adopted": false
+ },
+ "22fe1d84a7": {
+  "name": "Wymagaj relatywnego momentum i unikaj sygna\u0142\u00f3w na wysokim wolumenie",
+  "source": "internet research: W\u0142asne b\u0142\u0119dy: rank_r96 < 0.3, vz > 0.54 i vol_96 > 0.003 \u2014 wszystkie przynios\u0142y straty; dzi\u015b BTC_r96 \u2248 -0.027, rel_r96 \u2248 -0.024, Fear & Greed 6-12 Extreme Fear.",
+  "rule": "rank_r96 > 0.4 and rel_r96 > -0.005 and vz < 0.6",
+  "why": "Model kupuje na niskim rankingu momentum i wysokim wolumenie \u2014 to sygna\u0142y z nadmiernego popytu i z rosn\u0105cej zmienno\u015bci, kt\u00f3re przynios\u0142y straty. Wymaganie rank_r96 > 0.4, rel_r96 > -0.005 i vz < 0.6 odrzuca sygna\u0142y z nadmiernego popytu i z silnym spadkiem w kr\u00f3tkim horyzoncie.",
+  "gain": 0.0,
+  "tested_at": 1797928666027,
   "model_version": 154,
   "adopted": false
  }
