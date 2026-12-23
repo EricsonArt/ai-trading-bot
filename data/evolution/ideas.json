@@ -1,34 +1,4 @@
 {
- "0482e1608d": {
-  "name": "unikaj dd_7d <= -0.163",
-  "source": "own mistakes (auto)",
-  "rule": "dd_7d > -0.16295",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: distance below the 7-day high (0 = at the high)",
-  "gain": 0.0,
-  "tested_at": 1797540993510,
-  "model_version": 146,
-  "adopted": false
- },
- "e0eee3dd78": {
-  "name": "unikaj r_96 >= 0.00681",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.00681",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1797540993510,
-  "model_version": 146,
-  "adopted": false
- },
- "ea8bf7af4b": {
-  "name": "Oczekuj na odzysk, nie kupuj w panice",
-  "source": "internet research: Bot traci\u0142, gdy sygna\u0142 pojawia\u0142 si\u0119 przy g\u0142\u0119bokim spadku 24h (btc_r96, r_96, btc_r16) \u2014 dzi\u015b BTC spad\u0142 4,3% i testuje 50K.",
-  "rule": "r_96 > -0.004 and r_16 > -0.002 and btc_r16 > -0.002",
-  "why": "Warunek odrzuca sygna\u0142y generowane w fazie paniki, gdy kr\u00f3tkoterminowy odzysk jest jeszcze nieistotny. W dzisiejszej scenariuszu (OpenAI poni\u017cej celu, dolar powy\u017cej 105) kupno na dnie bez potwierdzenia odzysku to dok\u0142adnie b\u0142\u0105d, kt\u00f3ry bot pope\u0142nia\u0142.",
-  "gain": 0.0,
-  "tested_at": 1797591992727,
-  "model_version": 147,
-  "adopted": false
- },
  "bb31787968": {
   "name": "Wymagaj potwierdzenia trendu i spadku zmienno\u015bci",
   "source": "internet research: Losing trades: d_ema200, ema_trend, vol_ratio \u2014 bot kupowa\u0142 w trendzie spadkowym przy rosn\u0105cej zmienno\u015bci.",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: distance below the 7-day high (0 = at the high)",
   "gain": 0.0,
   "tested_at": 1797971874868,
+  "model_version": 155,
+  "adopted": false
+ },
+ "0ae5f21e45": {
+  "name": "Panika BTC \u2014 filtr",
+  "source": "internet research: B\u0142\u0105d botu: w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni, straty s\u0105 najwi\u0119ksze; Decrypt: 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K; Fear & Greed ",
+  "rule": "rel_r96 < -0.005 and dd_7d < -0.05 and r_96 < -0.005",
+  "why": "Bot kupuje w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni \u2014 to dok\u0142adnie kontekst, w kt\u00f3rym jego sygna\u0142y trac\u0105 pieni\u0105dze. W tym oknie BTC ma rekordowe pozycje futures i wi\u0119kszo\u015b\u0107 BTC jest w straty, wi\u0119c d\u017awiga i korelacja z BTC s\u0105 ryzykiem.",
+  "gain": 0.0,
+  "tested_at": 1798013208456,
+  "model_version": 155,
+  "adopted": false
+ },
+ "4d744f7832": {
+  "name": "Rank momentum \u2014 filtr",
+  "source": "internet research: B\u0142\u0105d botu: rank_r96 < 0.3 i rank_r672 < 0.3 to cz\u0119ste w stratnych sygna\u0142ach; Decrypt: 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K.",
+  "rule": "rank_r96 < 0.3 and rank_r672 < 0.3",
+  "why": "Bot kupuje w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni \u2014 to dok\u0142adnie kontekst, w kt\u00f3rym jego sygna\u0142y trac\u0105 pieni\u0105dze. W tym oknie BTC ma rekordowe pozycje futures i wi\u0119kszo\u015b\u0107 BTC jest w straty, wi\u0119c d\u017awiga i korelacja z BTC s\u0105 ryzykiem.",
+  "gain": 0.0,
+  "tested_at": 1798013208456,
+  "model_version": 155,
+  "adopted": false
+ },
+ "555268e225": {
+  "name": "Panika BTC \u2014 filtr",
+  "source": "internet research: B\u0142\u0105d botu: w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni, straty s\u0105 najwi\u0119ksze; Decrypt: 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K; Fear & Greed ",
+  "rule": "vz < 0.5 and vol_ratio < 0.9 and r_96 < -0.005",
+  "why": "Bot kupuje w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni \u2014 to dok\u0142adnie kontekst, w kt\u00f3rym jego sygna\u0142y trac\u0105 pieni\u0105dze. W tym oknie BTC ma rekordowe pozycje futures i wi\u0119kszo\u015b\u0107 BTC jest w straty, wi\u0119c d\u017awiga i korelacja z BTC s\u0105 ryzykiem.",
+  "gain": 0.0,
+  "tested_at": 1798013208456,
   "model_version": 155,
   "adopted": false
  }
