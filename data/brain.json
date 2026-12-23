@@ -1,28 +1,30 @@
 {
- "created_at": 1798039757370,
+ "created_at": 1798043385748,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 9.1,
+ "seconds": 5.9,
  "directives": {
   "risk_level": 0.2,
   "min_confidence_adj": 0.05,
   "symbol_bias": {
+   "BTC": "reduce",
    "XRP": "avoid",
    "TRX": "avoid",
    "DOGE": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Rynek jest w panice (Fear & Greed 10), a bot kupuje w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni \u2014 to dok\u0142adnie kontekst, w kt\u00f3rym jego sygna\u0142y trac\u0105 pieni\u0105dze. Main straci\u0142 0.45% (2/2 straty), a practice +9.32% na 10 transakcjach to sample za ma\u0142e, edge nieudowodniony. Fast model daje avg +0.40%/trade vs always-buy -0.49%/trade \u2014 edge nieudowodniony, zero ryzyka.",
+ "reasoning": "Rynek jest w panice (Fear & Greed 10), BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni, co jest dok\u0142adnie kontekstem, w kt\u00f3rym sygna\u0142y modelu trac\u0105 pieni\u0105dze. Main straci\u0142 0.45% (2 straty z 2), wi\u0119c zero edge \u2014 zero ryzyka. Practice +9.49% na 10 transakcjach to sample za ma\u0142y, edge nieudowodniony. Fast model: avg +0.40%/trade vs always-buy -0.49%/trade \u2014 edge nieudowodniony. Wszystkie sygna\u0142y s\u0105 poni\u017cej progu 0.8, wi\u0119c zero ryzyka.",
  "new_lessons": [
   "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
-  "Practice +9.32% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
+  "Practice +9.49% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Fast model: avg +0.40%/trade vs always-buy -0.49%/trade \u2014 edge nieudowodniony"
  ],
  "lessons": [
   "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
-  "Practice +9.32% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
+  "Practice +9.49% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Fast model: avg +0.40%/trade vs always-buy -0.49%/trade \u2014 edge nieudowodniony",
+  "Practice +9.32% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Practice +10.01% na 10 zamkni\u0119tych transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony, zero ryzyka",
   "Fast model: avg +0.40%/trade vs always-buy -0.49%/trade \u2014 edge nieudowodniony, zero ryzyka",
   "Practice +10.02% na 10 zamkni\u0119tych transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony, zero ryzyka",
@@ -30,8 +32,7 @@
   "Sygna\u0142y na g\u0142\u0119bokim spadku (r_96 < -0.012) i wysokiej zmienno\u015bci (vol_96 > 0.003) trac\u0105 pieni\u0105dze \u2014 unikaj takich sygna\u0142\u00f3w",
   "Rynek w panice (Fear & Greed 12) wymaga ostro\u017cniejszych sygna\u0142\u00f3w \u2014 redukcja ryzyka na poziomie 15%",
   "CLM model: 68% dok\u0142adno\u015b\u0107, ale 50% win rate \u2014 nie wystarczaj\u0105cy edge dla maina",
-  "Practice +9.08% na 10 zamkni\u0119tych transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony, zero ryzyka",
-  "Fast model: 49% win rate, avg +0.32%/trade vs always-buy -0.46%/trade \u2014 edge nieudowodniony, zero ryzyka"
+  "Practice +9.08% na 10 zamkni\u0119tych transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony, zero ryzyka"
  ],
  "equity_at": 995.52
 }
