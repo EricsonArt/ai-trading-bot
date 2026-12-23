@@ -1,31 +1,32 @@
 {
- "created_at": 1797987029499,
- "source": "cloud",
- "model": "qwen3:4b",
- "seconds": 177.7,
+ "created_at": 1798012201569,
+ "source": "local",
+ "model": "mimo2.6:9b",
+ "seconds": 3.1,
  "directives": {
   "risk_level": 0.2,
-  "min_confidence_adj": -0.02,
+  "min_confidence_adj": 0.0,
   "symbol_bias": {
+   "BTC": "reduce",
    "XRP": "avoid",
    "TRX": "avoid",
    "DOGE": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Rynek w panice (Fear & Greed 12) i BTC spad\u0142 24h o 2.7% \u2014 model ma zero edge na mainie. Z ostatnich 2 transakcji na mainie: 2 straty. Redukuj\u0119 ryzyko do 15% i unikam sygna\u0142\u00f3w z g\u0142\u0119bokim spadkiem i wysok\u0105 zmienno\u015bci\u0105.",
+ "reasoning": "Rynek jest w panice (Fear & Greed 10), BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni, co jest dok\u0142adnie kontekstem, w kt\u00f3rym sygna\u0142y modelu trac\u0105 pieni\u0105dze. Main straci\u0142 0.45% na dw\u00f3ch transakcjach, a practice pokazuje +9.32% na 10 transakcjach, ale sample jest za ma\u0142y, by uzna\u0107 to za udowodniony edge. Fast model ma 47% win rate i avg +0.22%/trade vs always-buy -0.48%/trade, co nie jest wystarczaj\u0105cym edge dla maina.",
  "new_lessons": [
-  "Sygna\u0142y na g\u0142\u0119bokim spadku (r_96 < -0.012) i wysokiej zmienno\u015bci (vol_96 > 0.003) trac\u0105 pieni\u0105dze \u2014 unikaj takich sygna\u0142\u00f3w",
-  "Rynek w panice (Fear & Greed 12) wymaga ostro\u017cniejszych sygna\u0142\u00f3w \u2014 redukcja ryzyka na poziomie 15%",
-  "CLM model: 68% dok\u0142adno\u015b\u0107, ale 50% win rate \u2014 nie wystarczaj\u0105cy edge dla maina"
+  "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
+  "Practice +10.02% na 10 zamkni\u0119tych transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony, zero ryzyka",
+  "Fast model: 47% win rate, avg +0.22%/trade vs always-buy -0.48%/trade \u2014 edge nieudowodniony, zero ryzyka"
  ],
  "lessons": [
-  "Sygna\u0142y na g\u0142\u0119bokim spadku (r_96 < -0.012) i wysokiej zmienno\u015bci (vol_96 > 0.003) trac\u0105 pieni\u0105dze \u2014 unikaj takich sygna\u0142\u00f3w",
-  "Rynek w panice (Fear & Greed 12) wymaga ostro\u017cniejszych sygna\u0142\u00f3w \u2014 redukcja ryzyka na poziomie 15%",
-  "CLM model: 68% dok\u0142adno\u015b\u0107, ale 50% win rate \u2014 nie wystarczaj\u0105cy edge dla maina",
   "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
   "Practice +10.02% na 10 zamkni\u0119tych transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony, zero ryzyka",
   "Fast model: 47% win rate, avg +0.22%/trade vs always-buy -0.48%/trade \u2014 edge nieudowodniony, zero ryzyka",
+  "Sygna\u0142y na g\u0142\u0119bokim spadku (r_96 < -0.012) i wysokiej zmienno\u015bci (vol_96 > 0.003) trac\u0105 pieni\u0105dze \u2014 unikaj takich sygna\u0142\u00f3w",
+  "Rynek w panice (Fear & Greed 12) wymaga ostro\u017cniejszych sygna\u0142\u00f3w \u2014 redukcja ryzyka na poziomie 15%",
+  "CLM model: 68% dok\u0142adno\u015b\u0107, ale 50% win rate \u2014 nie wystarczaj\u0105cy edge dla maina",
   "Practice +9.08% na 10 zamkni\u0119tych transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony, zero ryzyka",
   "Fast model: 49% win rate, avg +0.32%/trade vs always-buy -0.46%/trade \u2014 edge nieudowodniony, zero ryzyka",
   "Practice +8.27% na 10 zamkni\u0119tych transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony, zero ryzyka",
