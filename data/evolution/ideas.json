@@ -1,34 +1,4 @@
 {
- "2487402e12": {
-  "name": "Wysoka zmiana wolumenu",
-  "source": "internet research: CoinDesk, Decrypt",
-  "rule": "vz > 0.7",
-  "why": "Wczoraj na rynku kryptowalut wyst\u0105pi\u0142 spadek bitcoina poni\u017cej $42 tys. z powodu obaw zwi\u0105zanych z kryptografi\u0105, co doprowadzi\u0142o do marginalnych wywo\u0142ania w kredytach dla firm jak Trump Media. Rynki s\u0105 w stanie ekstremalnego strachu (Fear & Greed index: 19), a cena bitcoina spada w kierunku 60% od ma",
-  "gain": 0.0,
-  "tested_at": 1797644665848,
-  "model_version": 148,
-  "adopted": false
- },
- "5843114455": {
-  "name": "Niski wska\u017anik RSI",
-  "source": "internet research: arXiv research",
-  "rule": "rsi < 0.35",
-  "why": "Wczoraj na rynku kryptowalut wyst\u0105pi\u0142 spadek bitcoina poni\u017cej $42 tys. z powodu obaw zwi\u0105zanych z kryptografi\u0105, co doprowadzi\u0142o do marginalnych wywo\u0142ania w kredytach dla firm jak Trump Media. Rynki s\u0105 w stanie ekstremalnego strachu (Fear & Greed index: 19), a cena bitcoina spada w kierunku 60% od ma",
-  "gain": 0.0,
-  "tested_at": 1797644665848,
-  "model_version": 148,
-  "adopted": false
- },
- "ac6db41dfd": {
-  "name": "Spadek wolumenu",
-  "source": "internet research: arXiv research",
-  "rule": "vz < 0.7",
-  "why": "Wczoraj na rynku kryptowalut wyst\u0105pi\u0142 spadek bitcoina poni\u017cej $42 tys. z powodu obaw zwi\u0105zanych z kryptografi\u0105, co doprowadzi\u0142o do marginalnych wywo\u0142ania w kredytach dla firm jak Trump Media. Rynki s\u0105 w stanie ekstremalnego strachu (Fear & Greed index: 19), a cena bitcoina spada w kierunku 60% od ma",
-  "gain": 0.0,
-  "tested_at": 1797644665848,
-  "model_version": 148,
-  "adopted": false
- },
  "4a701c3991": {
   "name": "unikaj dd_7d <= -0.1589",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1798061007413,
+  "model_version": 157,
+  "adopted": false
+ },
+ "8aac11d6bb": {
+  "name": "Rejection: kr\u00f3tki impuls ro\u015bnie, ale d\u0142ugoterminowy trend jest wci\u0105\u017c ujemny",
+  "source": "internet research: B\u0142\u0119dy botu: btc_r96 i r_96 to g\u0142\u00f3wne cechy z najwi\u0119ksz\u0105 \u015bredni\u0105 strat\u0105 (-0.00279 i -0.01108); news o Fear & Greed 10-14 potwierdza, \u017ce rynek jest w panice.",
+  "rule": "r_96 < -0.004 and r_16 < -0.00122 and vol_ratio < 1",
+  "why": "Sygna\u0142 kupna jest akceptowany tylko przy btc_r96 < -0.01097, ale rejekcja na r_96 > -0.004 i r_16 > -0.00122 by\u0142a ju\u017c odrzucona. Nowa regu\u0142a dodaje vol_ratio < 1 jako warunek: bot kupuje w oknie, w kt\u00f3rym kr\u00f3tkoterminowa zmienno\u015b\u0107 ro\u015bnie wzgl\u0119dem d\u0142ugoterminowej \u2014 czyli w panice, gdzie kr\u00f3tkie odwr\u00f3",
+  "gain": 0.0,
+  "tested_at": 1798099271317,
+  "model_version": 157,
+  "adopted": false
+ },
+ "762f5dd3c6": {
+  "name": "Rejection: momentum rank 24h i 7d oba poni\u017cej mediana",
+  "source": "internet research: B\u0142\u0119dy botu: rank_r96 i rank_r672 to cechy z najwi\u0119ksz\u0105 \u015bredni\u0105 strat\u0105; news Decrypt o 'Trenches' i memecoinach pokazuje, \u017ce ranking momentum jest cz\u0119sto fa\u0142szywy.",
+  "rule": "rank_r96 < 0.3 and rank_r672 < 0.3 and rel_r96 < -0.005",
+  "why": "Bot kupuje tylko przy rank_r96 < 0.3 i rank_r672 < 0.3, ale odrzuca\u0142 ju\u017c rel_r96 > -0.005 i rel_r96 < -0.005 z dd_7d < -0.05. Nowa regu\u0142a dodaje rel_r96 < -0.005 jako warunek, co eliminuje sygna\u0142y, gdzie coin jest s\u0142abszy ni\u017c Bitcoin \u2014 dok\u0142adnie w oknie, w kt\u00f3rym straty s\u0105 najwi\u0119ksze.",
+  "gain": 0.0,
+  "tested_at": 1798099271317,
+  "model_version": 157,
+  "adopted": false
+ },
+ "6de32681fa": {
+  "name": "Rejection: kr\u00f3tkie odwr\u00f3cenie bez potwierdzenia d\u0142ugoterminowego trendu",
+  "source": "internet research: B\u0142\u0119dy botu: d_ema200 i r_96 to cechy z najwi\u0119ksz\u0105 \u015bredni\u0105 strat\u0105; news o Fear & Greed 10-14 pokazuje, \u017ce kr\u00f3tkie odwr\u00f3cenia w panice s\u0105 najcz\u0119stsze.",
+  "rule": "r_96 < -0.004 and r_32 < -0.00011 and d_ema200 < -0.00138",
+  "why": "Bot kupuje tylko przy btc_r96 < -0.01097, ale odrzuca\u0142 ju\u017c r_96 < 0.0048 i r_96 < 0.01352. Nowa regu\u0142a dodaje r_32 < -0.00011 i d_ema200 < -0.00138 jako warunki, co eliminuje sygna\u0142y, gdzie kr\u00f3tkie odwr\u00f3cenie nie ma potwierdzenia w 8-godzinnym i 50-godzinnym trendzie \u2014 dok\u0142adnie w oknie, w kt\u00f3rym st",
+  "gain": 0.0,
+  "tested_at": 1798099271317,
   "model_version": 157,
   "adopted": false
  }
