@@ -1,51 +1,51 @@
 {
  "model": {
-  "version": 157,
+  "version": 158,
   "variant": "position",
   "threshold": 0.8,
-  "edge": true,
-  "trained_at": 1798060929690,
-  "data_until": 1798002000000,
-  "train_seconds": 321.7,
+  "edge": false,
+  "trained_at": 1798105004566,
+  "data_until": 1798045200000,
+  "train_seconds": 389.4,
   "metrics": {
    "trend": {
-    "auc": 0.4981,
-    "threshold": 0.8,
-    "base_rate": 0.3859,
-    "trades": 391,
-    "win_rate": 0.44757,
-    "avg": -0.00089,
-    "total": -0.34962,
-    "profit_factor": 0.94519,
-    "score": -1.20106,
-    "baseline_avg": -0.00347,
-    "baseline_trades": 13400
+    "auc": 0.4947,
+    "threshold": 0.78,
+    "base_rate": 0.3861,
+    "trades": 559,
+    "win_rate": 0.41682,
+    "avg": -0.0009,
+    "total": -0.50501,
+    "profit_factor": 0.94634,
+    "score": -1.71818,
+    "baseline_avg": -0.00345,
+    "baseline_trades": 13394
    },
    "position": {
-    "auc": 0.5074,
+    "auc": 0.5045,
     "threshold": 0.8,
-    "base_rate": 0.4253,
-    "trades": 705,
-    "win_rate": 0.50213,
-    "avg": 0.00379,
-    "total": 2.67286,
-    "profit_factor": 1.18515,
-    "score": 0.88777,
-    "baseline_avg": -0.00481,
-    "baseline_trades": 3828
+    "base_rate": 0.4262,
+    "trades": 719,
+    "win_rate": 0.48401,
+    "avg": 0.00221,
+    "total": 1.5878,
+    "profit_factor": 1.10573,
+    "score": -0.18776,
+    "baseline_avg": -0.00472,
+    "baseline_trades": 3822
    },
    "long": {
-    "auc": 0.4803,
-    "threshold": 0.8,
-    "base_rate": 0.4155,
-    "trades": 573,
-    "win_rate": 0.48866,
-    "avg": -0.00525,
-    "total": -3.00911,
-    "profit_factor": 0.80544,
-    "score": -4.56508,
-    "baseline_avg": -0.00658,
-    "baseline_trades": 1811
+    "auc": 0.4835,
+    "threshold": 0.78,
+    "base_rate": 0.4154,
+    "trades": 675,
+    "win_rate": 0.45778,
+    "avg": -0.00578,
+    "total": -3.89906,
+    "profit_factor": 0.79065,
+    "score": -5.57769,
+    "baseline_avg": -0.00662,
+    "baseline_trades": 1810
    }
   }
  },
@@ -56,12 +56,12 @@
   "XRP": 0.7922,
   "DOGE": 0.05054,
   "ADA": 0.1313,
-  "BNB": 462.5,
-  "LINK": 7.874,
-  "AVAX": 5.939,
-  "LTC": 42.52,
-  "DOT": 0.567,
-  "TRX": 0.2861
+  "BNB": 463.0,
+  "LINK": 7.868,
+  "AVAX": 5.931,
+  "LTC": 42.53,
+  "DOT": 0.565,
+  "TRX": 0.2858
  },
  "feature_ranges": {
   "r_1": [
@@ -278,36 +278,36 @@
   "description": "position style, buy when the model is at least 75% sure, target 2.4x / stop 2x the expected move, hold up to 72 h, 25% of equity per trade, only if btc_vol96 > 0.0024 and btc_r96 < -0.01097 and rel_r672 < -0.01085 and btc_r16 < -0.00122",
   "stats": {
    "search": {
-    "trades": 148,
-    "avg": 0.03705,
-    "win_rate": 0.6014,
-    "growth": 1.28941,
-    "score": 0.9027
+    "trades": 158,
+    "avg": 0.03891,
+    "win_rate": 0.5886,
+    "growth": 1.45783,
+    "score": 1.08077
    },
    "select": {
-    "trades": 18,
-    "avg": 0.00571,
-    "win_rate": 0.5556,
-    "growth": 0.02327,
-    "score": -0.0486
+    "trades": 26,
+    "avg": 0.01567,
+    "win_rate": 0.6538,
+    "growth": 0.09924,
+    "score": 0.02781
    },
    "holdout": {
-    "trades": 48,
-    "avg": 0.0193,
-    "win_rate": 0.6042,
-    "growth": 0.22554,
-    "score": 0.11921
+    "trades": 53,
+    "avg": 0.01504,
+    "win_rate": 0.6038,
+    "growth": 0.19244,
+    "score": 0.07796
    }
   },
-  "edge": false,
+  "edge": true,
   "baseline": {
-   "search": -0.00394,
-   "select": -0.00271,
-   "holdout": -0.00915
+   "search": -0.00382,
+   "select": -0.00258,
+   "holdout": -0.00924
   },
-  "generation": 245,
+  "generation": 246,
   "since": 1798013208456,
-  "model_version": 157
+  "model_version": 158
  },
  "last_ts": 1798102800000,
  "bench_start_px": 84912.34,
@@ -2888,319 +2888,75 @@
    "equity": 1000.0,
    "recent_trades": []
   },
-  "2212125212": {
+  "7964040eb9": {
    "recipe": {
     "style": "position",
-    "threshold": 0.76,
+    "threshold": 0.77,
     "tp": 2.4,
-    "sl": 1.4,
-    "hold": 1.5,
-    "size": 0.25,
-    "rules": [
-     {
-      "feature": "btc_r96",
-      "op": "<",
-      "value": -0.01231
-     },
-     {
-      "feature": "rel_r672",
-      "op": "<",
-      "value": -0.01085
-     }
-    ],
-    "id": "2212125212",
-    "parent": "253435b142+454fa1c343",
-    "origin": "crossover"
-   },
-   "joined": 1798097400000,
-   "trader": {
-    "acct": {
-     "cash": 1000.0,
-     "positions": {},
-     "pending": {},
-     "start_ts": 1798097400000
-    },
-    "last_ts": 1798102800000,
-    "peak": 1000.0,
-    "paused_until": 0,
-    "sym_perf": {},
-    "benched_until": {},
-    "signals": {
-     "BTC": {
-      "p": 0.1058,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "ETH": {
-      "p": 0.2637,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "SOL": {
-      "p": 0.1907,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "XRP": {
-      "p": 0.2376,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "DOGE": {
-      "p": 0.1435,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "ADA": {
-      "p": 0.0856,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "BNB": {
-      "p": 0.1595,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "LINK": {
-      "p": 0.278,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "AVAX": {
-      "p": 0.226,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "LTC": {
-      "p": 0.5523,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "DOT": {
-      "p": 0.1718,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "TRX": {
-      "p": 0.4999,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     }
-    },
-    "recent_equity": [
-     [
-      1798097400000,
-      1000.0
-     ],
-     [
-      1798098300000,
-      1000.0
-     ],
-     [
-      1798099200000,
-      1000.0
-     ],
-     [
-      1798100100000,
-      1000.0
-     ],
-     [
-      1798101000000,
-      1000.0
-     ],
-     [
-      1798101900000,
-      1000.0
-     ],
-     [
-      1798102800000,
-      1000.0
-     ]
-    ],
-    "counters": {
-     "trades": 0,
-     "wins": 0
-    }
-   },
-   "role": "challenger",
-   "equity": 1000.0,
-   "recent_trades": []
-  },
-  "cdfb34b0da": {
-   "recipe": {
-    "style": "position",
-    "threshold": 0.76,
-    "tp": 2.4,
-    "sl": 1.4,
-    "hold": 1.5,
-    "size": 0.25,
-    "rules": [
-     {
-      "feature": "rel_r672",
-      "op": "<",
-      "value": -0.01085
-     },
-     {
-      "feature": "btc_r96",
-      "op": "<",
-      "value": -0.01235
-     }
-    ],
-    "id": "cdfb34b0da",
-    "parent": "dae7b8d4eb+bfe7d0f7a3",
-    "origin": "crossover"
-   },
-   "joined": 1798097400000,
-   "trader": {
-    "acct": {
-     "cash": 1000.0,
-     "positions": {},
-     "pending": {},
-     "start_ts": 1798097400000
-    },
-    "last_ts": 1798102800000,
-    "peak": 1000.0,
-    "paused_until": 0,
-    "sym_perf": {},
-    "benched_until": {},
-    "signals": {
-     "BTC": {
-      "p": 0.1058,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "ETH": {
-      "p": 0.2637,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "SOL": {
-      "p": 0.1907,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "XRP": {
-      "p": 0.2376,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "DOGE": {
-      "p": 0.1435,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "ADA": {
-      "p": 0.0856,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "BNB": {
-      "p": 0.1595,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "LINK": {
-      "p": 0.278,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "AVAX": {
-      "p": 0.226,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "LTC": {
-      "p": 0.5523,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "DOT": {
-      "p": 0.1718,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "TRX": {
-      "p": 0.4999,
-      "threshold": 0.76,
-      "action": "wait",
-      "ts": 1798102800000
-     }
-    },
-    "recent_equity": [
-     [
-      1798097400000,
-      1000.0
-     ],
-     [
-      1798098300000,
-      1000.0
-     ],
-     [
-      1798099200000,
-      1000.0
-     ],
-     [
-      1798100100000,
-      1000.0
-     ],
-     [
-      1798101000000,
-      1000.0
-     ],
-     [
-      1798101900000,
-      1000.0
-     ],
-     [
-      1798102800000,
-      1000.0
-     ]
-    ],
-    "counters": {
-     "trades": 0,
-     "wins": 0
-    }
-   },
-   "role": "challenger",
-   "equity": 1000.0,
-   "recent_trades": []
-  },
-  "e4e039638f": {
-   "recipe": {
-    "style": "position",
-    "threshold": 0.79,
-    "tp": 2.4,
-    "sl": 2.4,
+    "sl": 1.8,
     "hold": 1.5,
     "size": 0.25,
     "rules": [
      {
       "feature": "btc_vol96",
       "op": ">",
-      "value": 0.0024
+      "value": 0.00274
+     },
+     {
+      "feature": "rel_r672",
+      "op": "<",
+      "value": -0.01085
+     },
+     {
+      "feature": "btc_r16",
+      "op": "<",
+      "value": 0.00096
+     },
+     {
+      "feature": "btc_r96",
+      "op": "<",
+      "value": -0.01097
+     }
+    ],
+    "id": "7964040eb9",
+    "parent": "64ff62ae1d+d2cd756045",
+    "origin": "crossover"
+   },
+   "joined": 1798102800000,
+   "trader": {
+    "acct": {
+     "cash": 1000.0,
+     "positions": {},
+     "pending": {},
+     "start_ts": 1798102800000
+    },
+    "last_ts": 1798101900000,
+    "peak": 1000.0,
+    "paused_until": 0,
+    "sym_perf": {},
+    "benched_until": {},
+    "signals": {},
+    "recent_equity": [],
+    "counters": {
+     "trades": 0,
+     "wins": 0
+    }
+   },
+   "role": "challenger"
+  },
+  "0ee6b8574e": {
+   "recipe": {
+    "style": "position",
+    "threshold": 0.77,
+    "tp": 2.4,
+    "sl": 1.8,
+    "hold": 1.5,
+    "size": 0.25,
+    "rules": [
+     {
+      "feature": "btc_r16",
+      "op": "<",
+      "value": 0.00013
      },
      {
       "feature": "btc_r96",
@@ -3213,159 +2969,106 @@
       "value": -0.01085
      },
      {
-      "feature": "btc_r16",
-      "op": "<",
-      "value": 0.00133
+      "feature": "btc_vol96",
+      "op": ">",
+      "value": 0.00274
      }
     ],
-    "id": "e4e039638f",
-    "parent": "1e2ae6133f",
-    "origin": "mutation: sl"
+    "id": "0ee6b8574e",
+    "parent": "eb34e70a24+591bb9b640",
+    "origin": "crossover"
    },
-   "joined": 1798097400000,
+   "joined": 1798102800000,
    "trader": {
     "acct": {
      "cash": 1000.0,
      "positions": {},
      "pending": {},
-     "start_ts": 1798097400000
+     "start_ts": 1798102800000
     },
-    "last_ts": 1798102800000,
+    "last_ts": 1798101900000,
     "peak": 1000.0,
     "paused_until": 0,
     "sym_perf": {},
     "benched_until": {},
-    "signals": {
-     "BTC": {
-      "p": 0.1058,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "ETH": {
-      "p": 0.2637,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "SOL": {
-      "p": 0.1907,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "XRP": {
-      "p": 0.2376,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "DOGE": {
-      "p": 0.1435,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "ADA": {
-      "p": 0.0856,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "BNB": {
-      "p": 0.1595,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "LINK": {
-      "p": 0.278,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "AVAX": {
-      "p": 0.226,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "LTC": {
-      "p": 0.5523,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "DOT": {
-      "p": 0.1718,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "TRX": {
-      "p": 0.4999,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     }
-    },
-    "recent_equity": [
-     [
-      1798097400000,
-      1000.0
-     ],
-     [
-      1798098300000,
-      1000.0
-     ],
-     [
-      1798099200000,
-      1000.0
-     ],
-     [
-      1798100100000,
-      1000.0
-     ],
-     [
-      1798101000000,
-      1000.0
-     ],
-     [
-      1798101900000,
-      1000.0
-     ],
-     [
-      1798102800000,
-      1000.0
-     ]
-    ],
+    "signals": {},
+    "recent_equity": [],
     "counters": {
      "trades": 0,
      "wins": 0
     }
    },
-   "role": "challenger",
-   "equity": 1000.0,
-   "recent_trades": []
+   "role": "challenger"
   },
-  "1e2ae6133f": {
+  "003c3a806b": {
    "recipe": {
     "style": "position",
-    "threshold": 0.79,
+    "threshold": 0.77,
     "tp": 2.4,
-    "sl": 2.0,
+    "sl": 1.8,
+    "hold": 1.5,
+    "size": 0.25,
+    "rules": [
+     {
+      "feature": "btc_r16",
+      "op": "<",
+      "value": 0.00062
+     },
+     {
+      "feature": "btc_vol96",
+      "op": ">",
+      "value": 0.00274
+     },
+     {
+      "feature": "rel_r672",
+      "op": "<",
+      "value": -0.01085
+     },
+     {
+      "feature": "btc_r96",
+      "op": "<",
+      "value": -0.01097
+     }
+    ],
+    "id": "003c3a806b",
+    "parent": "91cc31a409",
+    "origin": "mutation: tweak_rule"
+   },
+   "joined": 1798102800000,
+   "trader": {
+    "acct": {
+     "cash": 1000.0,
+     "positions": {},
+     "pending": {},
+     "start_ts": 1798102800000
+    },
+    "last_ts": 1798101900000,
+    "peak": 1000.0,
+    "paused_until": 0,
+    "sym_perf": {},
+    "benched_until": {},
+    "signals": {},
+    "recent_equity": [],
+    "counters": {
+     "trades": 0,
+     "wins": 0
+    }
+   },
+   "role": "challenger"
+  },
+  "89479be9f3": {
+   "recipe": {
+    "style": "position",
+    "threshold": 0.77,
+    "tp": 2.4,
+    "sl": 1.8,
     "hold": 1.5,
     "size": 0.25,
     "rules": [
      {
       "feature": "btc_vol96",
       "op": ">",
-      "value": 0.0024
-     },
-     {
-      "feature": "btc_r96",
-      "op": "<",
-      "value": -0.01097
+      "value": 0.00274
      },
      {
       "feature": "rel_r672",
@@ -3375,141 +3078,42 @@
      {
       "feature": "btc_r16",
       "op": "<",
-      "value": 0.00133
+      "value": 0.00032
+     },
+     {
+      "feature": "btc_r96",
+      "op": "<",
+      "value": -0.01097
      }
     ],
-    "id": "1e2ae6133f",
-    "parent": "9426856b89",
-    "origin": "mutation: threshold"
+    "id": "89479be9f3",
+    "parent": "7964040eb9",
+    "origin": "mutation: tweak_rule"
    },
-   "joined": 1798097400000,
+   "joined": 1798102800000,
    "trader": {
     "acct": {
      "cash": 1000.0,
      "positions": {},
      "pending": {},
-     "start_ts": 1798097400000
+     "start_ts": 1798102800000
     },
-    "last_ts": 1798102800000,
+    "last_ts": 1798101900000,
     "peak": 1000.0,
     "paused_until": 0,
     "sym_perf": {},
     "benched_until": {},
-    "signals": {
-     "BTC": {
-      "p": 0.1058,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "ETH": {
-      "p": 0.2637,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "SOL": {
-      "p": 0.1907,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "XRP": {
-      "p": 0.2376,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "DOGE": {
-      "p": 0.1435,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "ADA": {
-      "p": 0.0856,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "BNB": {
-      "p": 0.1595,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "LINK": {
-      "p": 0.278,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "AVAX": {
-      "p": 0.226,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "LTC": {
-      "p": 0.5523,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "DOT": {
-      "p": 0.1718,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     },
-     "TRX": {
-      "p": 0.4999,
-      "threshold": 0.79,
-      "action": "wait",
-      "ts": 1798102800000
-     }
-    },
-    "recent_equity": [
-     [
-      1798097400000,
-      1000.0
-     ],
-     [
-      1798098300000,
-      1000.0
-     ],
-     [
-      1798099200000,
-      1000.0
-     ],
-     [
-      1798100100000,
-      1000.0
-     ],
-     [
-      1798101000000,
-      1000.0
-     ],
-     [
-      1798101900000,
-      1000.0
-     ],
-     [
-      1798102800000,
-      1000.0
-     ]
-    ],
+    "signals": {},
+    "recent_equity": [],
     "counters": {
      "trades": 0,
      "wins": 0
     }
    },
-   "role": "challenger",
-   "equity": 1000.0,
-   "recent_trades": []
+   "role": "challenger"
   }
  },
- "updated_at": 1798103775202,
+ "updated_at": 1798105144341,
  "directives": {
   "risk_level": 0.2,
   "min_confidence_adj": 0.05,
