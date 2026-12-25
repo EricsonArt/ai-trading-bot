@@ -1,28 +1,28 @@
 {
- "created_at": 1798211452389,
+ "created_at": 1798215083161,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 5.5,
+ "seconds": 5.4,
  "directives": {
-  "risk_level": 0.8,
+  "risk_level": 0.6,
   "min_confidence_adj": 0.05,
   "symbol_bias": {
-   "LTC": "reduce",
    "XRP": "avoid",
    "TRX": "avoid",
    "DOGE": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Rynek jest w panice (Fear & Greed 15), ale BTC odzyskuje poziom z grudnia, wi\u0119c kr\u00f3tkoterminowe odbicia s\u0105 realne. Main account ma 2/2 straty (XRP, TRX), a practice +10.79% na tylko 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony. Model ma 48% win rate i avg +0.26%/trade vs always-buy -0.47%/trade, wi\u0119c edge jest w\u0105ski i wymaga ostro\u017cno\u015bci. Zwi\u0119kszam min_confidence_adj do 0.05, aby wej\u015bcia by\u0142y jeszcze bardziej ostro\u017cne, i unikam XRP, TRX, DOGE na podstawie historycznych strat.",
+ "reasoning": "Rynek jest w panice (Fear & Greed 15), ale BTC odzyskuje poziom z grudnia, wi\u0119c kr\u00f3tkoterminowe odbicia s\u0105 realne. Model ma edge nieudowodniony (champion 58 trades, avg +1.61%/trade, edge False), a main account straci\u0142 2/2. Zwi\u0119kszam min_confidence_adj do 0.05 i unikam XRP, TRX, DOGE. Practice +10.79% na 10 transakcjach to sample za ma\u0142y.",
  "new_lessons": [
   "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
   "Practice +10.79% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 i niskim rankiem 24h/7d s\u0105 najgorsze"
+  "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 i s\u0142abym momentum s\u0105 najgorsze"
  ],
  "lessons": [
   "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
   "Practice +10.79% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
+  "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 i s\u0142abym momentum s\u0105 najgorsze",
   "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 i niskim rankiem 24h/7d s\u0105 najgorsze",
   "Mainie 2/2 straty (XRP, TRX) \u2014 zero edge, zero ryzyka",
   "Za ma\u0142y sample w practice, potrzeba wi\u0119cej transakcji do potwierdzenia edge",
@@ -31,8 +31,7 @@
   "Practice +9.79% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Sygna\u0142y na g\u0142\u0119bokim spadku (r_96 < -0.012) i wysokiej zmienno\u015bci (vol_96 > 0.003) trac\u0105 pieni\u0105dze \u2014 unikaj takich sygna\u0142\u00f3w",
   "XRP i TRX: 2/2 straty \u2014 zero edge, zero ryzyka",
-  "Mainie: 2/2 straty \u2014 zero edge, zero ryzyka",
-  "Practice +10.60% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
+  "Mainie: 2/2 straty \u2014 zero edge, zero ryzyka"
  ],
  "equity_at": 995.52
 }
