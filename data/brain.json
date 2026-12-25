@@ -1,19 +1,21 @@
 {
- "created_at": 1798215083161,
+ "created_at": 1798218708768,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 5.4,
+ "seconds": 5.6,
  "directives": {
-  "risk_level": 0.6,
-  "min_confidence_adj": 0.05,
+  "risk_level": 0.3,
+  "min_confidence_adj": 0.0,
   "symbol_bias": {
+   "SOL": "reduce",
+   "ADA": "reduce",
    "XRP": "avoid",
    "TRX": "avoid",
    "DOGE": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Rynek jest w panice (Fear & Greed 15), ale BTC odzyskuje poziom z grudnia, wi\u0119c kr\u00f3tkoterminowe odbicia s\u0105 realne. Model ma edge nieudowodniony (champion 58 trades, avg +1.61%/trade, edge False), a main account straci\u0142 2/2. Zwi\u0119kszam min_confidence_adj do 0.05 i unikam XRP, TRX, DOGE. Practice +10.79% na 10 transakcjach to sample za ma\u0142y.",
+ "reasoning": "Rynek jest w panice (Fear & Greed 15), ale BTC odzyskuje poziom z 10 grudnia, wi\u0119c kr\u00f3tkoterminowe odbicia s\u0105 realne. Main account straci\u0142 2/2 na XRP i TRX, co oznacza zero edge w tym symbolu. Practice account ma +10.79% na 10 transakcjach, ale sample jest za ma\u0142y do potwierdzenia edge. Fast model ma avg +0.26%/trade vs always-buy -0.47%/trade, ale edge jest nieudowodniony. Zalecam ostro\u017cne podej\u015bcie z minimalnym ryzykiem.",
  "new_lessons": [
   "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
   "Practice +10.79% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
