@@ -1,34 +1,4 @@
 {
- "1a10edb9f1": {
-  "name": "unikaj r_96 >= 0.005809",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.00581",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1797733470956,
-  "model_version": 150,
-  "adopted": false
- },
- "fc6a615234": {
-  "name": "unikaj dd_7d <= -0.1563",
-  "source": "own mistakes (auto)",
-  "rule": "dd_7d > -0.1563",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: distance below the 7-day high (0 = at the high)",
-  "gain": 0.0,
-  "tested_at": 1797777874552,
-  "model_version": 151,
-  "adopted": false
- },
- "ac96245cef": {
-  "name": "Panika to nie sygna\u0142: krach BTC + relatywny spadek + cichy handel",
-  "source": "internet research: Bot's mistakes: btc_r96, r_96, rel_r96, vz; rejected vz<0.7 alone, but the combination with a deep BTC 24h drop is a distinct regime",
-  "rule": "r_96 < -0.01231 and rel_r96 < -0.005 and vz < 0.7",
-  "why": "W panice (Fear 6-13) krach BTC i relatywny spadek to ucieczka kapita\u0142u, a nie wej\u015bcie. Bot ju\u017c traci\u0142 na czystym vz<0.7, wi\u0119c filtruje to, by nie kupowa\u0107 w panice, gdy rynek jest cichy i BTC spada \u2014 to dok\u0142adnie profil, w kt\u00f3rym algorytmy newsowe i LLM synchronizuj\u0105 si\u0119 i wyprzedaj\u0105.",
-  "gain": 0.0,
-  "tested_at": 1797838322906,
-  "model_version": 152,
-  "adopted": false
- },
  "88bbb5e49f": {
   "name": "Krach na rosn\u0105cej zmienno\u015bci: nie kupuj, gdy trend ucieka",
   "source": "internet research: Bot's mistakes: d_ema200, vol_ratio; rejected r_96+d_ema200+vol_ratio<1, so the opposite (rising vol) is the untested side",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1798193822918,
+  "model_version": 160,
+  "adopted": false
+ },
+ "95e94ae1a1": {
+  "name": "Panika i g\u0142\u0119boki oversell",
+  "source": "internet research: Cointelegraph: Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+  "rule": "rsi < 0.35 and r_96 < -0.02 and vol_ratio < 1",
+  "why": "RSI poni\u017cej 0.35 oznacza g\u0142\u0119boki oversell, a r_96 poni\u017cej -0.02 potwierdza spadkowy trend. vol_ratio poni\u017cej 1.0 oznacza, \u017ce kr\u00f3tkoterminowa zmienno\u015b\u0107 jest ni\u017csza ni\u017c d\u0142ugoterminowa, co sugeruje stabilizacj\u0119 rynku.",
+  "gain": 0.0,
+  "tested_at": 1798197914015,
+  "model_version": 160,
+  "adopted": false
+ },
+ "f05fa262d8": {
+  "name": "Kr\u00f3tkoterminowy impuls spadkowy",
+  "source": "internet research: Bot's own mistakes: btc_r16, r_96, r_672",
+  "rule": "btc_r16 < -0.002 and d_ema50 < -0.005 and d_ema200 < -0.005",
+  "why": "Bot nie powinien kupowa\u0107, gdy kr\u00f3tkoterminowy impuls spadkowy jest silny, a \u015brednie EMA50 i EMA200 s\u0105 poni\u017cej ceny. To potwierdza, \u017ce trend spadkowy jest jeszcze silny.",
+  "gain": 0.0,
+  "tested_at": 1798197914015,
+  "model_version": 160,
+  "adopted": false
+ },
+ "c743e0d05a": {
+  "name": "Niski wolumen i brak momentum",
+  "source": "internet research: Bot's own mistakes: rank_r96, rel_r96, vz",
+  "rule": "vz < 0.5 and r_96 < -0.005 and rank_r96 < 0.3",
+  "why": "Niski wolumen (vz < 0.5) oznacza brak zainteresowania rynku, a niski rank_r96 (< 0.3) potwierdza brak momentum. To sygna\u0142, \u017ce rynek nie jest gotowy do wzrostu.",
+  "gain": 0.0,
+  "tested_at": 1798197914015,
   "model_version": 160,
   "adopted": false
  }
