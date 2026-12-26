@@ -1,5 +1,5 @@
 {
- "generated_at": 1798234280982,
+ "generated_at": 1798245662601,
  "last_candle": 1798233300000,
  "start_ts": 1790508600000,
  "start_cash": 1000.0,
@@ -10407,7 +10407,7 @@
    {
     "name": "Konto g\u0142\u00f3wne handlowa\u0142o na papierze 90+ dni",
     "ok": false,
-    "value": "89 dni"
+    "value": "90 dni"
    },
    {
     "name": "Co najmniej 100 zamkni\u0119tych transakcji",
@@ -12444,12 +12444,12 @@
   "regime": "bear"
  },
  "brain": {
-  "created_at": 1798229629701,
-  "source": "local",
-  "model": "mimo2.6:9b",
+  "created_at": 1798245662585,
+  "source": "cloud",
+  "model": "qwen3:4b",
   "directives": {
    "risk_level": 0.2,
-   "min_confidence_adj": 0.05,
+   "min_confidence_adj": -0.02,
    "symbol_bias": {
     "XRP": "avoid",
     "TRX": "avoid",
@@ -12457,17 +12457,17 @@
    },
    "regime": "bear"
   },
-  "reasoning": "Rynek jest w panice (Fear & Greed 15), a model ma zero edge \u2014 mainie 2/2 straty, practice +10.79% na tylko 10 transakcjach. Wszystkie sygna\u0142y s\u0105 poni\u017cej progu 0.8, wi\u0119c nie ma \u017cadnego kandydata do wej\u015bcia. Zmniejszam ryzyko do minimum i unikam XRP, TRX i SOL.",
+  "reasoning": "Main account straci\u0142 0.45% w 2 trades, practice ma 10.79% w 10 trades. Model ma edge 0.26% vs always-buy, ale 2/2 straty w mainie. Rynek w panice (fear index 15), BTC odzyskuje poziom, ale ryzyko spadku wysokie. Zmniejsz ryzyko po 2 stratach i zwi\u0119ksz warunek wej\u015bcia.",
   "new_lessons": [
-   "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
+   "XRP i TRX: 2/2 straty \u2014 zero edge, zero ryzyka",
    "Practice +10.79% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
    "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 i s\u0142abym momentum s\u0105 najgorsze"
   ],
   "lessons": [
-   "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
+   "XRP i TRX: 2/2 straty \u2014 zero edge, zero ryzyka",
    "Practice +10.79% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
    "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 i s\u0142abym momentum s\u0105 najgorsze",
-   "XRP i TRX: 2/2 straty \u2014 zero edge, zero ryzyka",
+   "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
    "Mainie 2/2 straty (XRP, TRX) \u2014 zero edge, zero ryzyka",
    "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 i niskim rankiem 24h/7d s\u0105 najgorsze",
    "Za ma\u0142y sample w practice, potrzeba wi\u0119cej transakcji do potwierdzenia edge",
@@ -12477,9 +12477,31 @@
    "Sygna\u0142y na g\u0142\u0119bokim spadku (r_96 < -0.012) i wysokiej zmienno\u015bci (vol_96 > 0.003) trac\u0105 pieni\u0105dze \u2014 unikaj takich sygna\u0142\u00f3w",
    "Mainie: 2/2 straty \u2014 zero edge, zero ryzyka"
   ],
-  "seconds": 5.2
+  "seconds": 217.1
  },
  "brain_journal": [
+  {
+   "created_at": 1798245662585,
+   "source": "cloud",
+   "model": "qwen3:4b",
+   "directives": {
+    "risk_level": 0.2,
+    "min_confidence_adj": -0.02,
+    "symbol_bias": {
+     "XRP": "avoid",
+     "TRX": "avoid",
+     "SOL": "avoid"
+    },
+    "regime": "bear"
+   },
+   "reasoning": "Main account straci\u0142 0.45% w 2 trades, practice ma 10.79% w 10 trades. Model ma edge 0.26% vs always-buy, ale 2/2 straty w mainie. Rynek w panice (fear index 15), BTC odzyskuje poziom, ale ryzyko spadku wysokie. Zmniejsz ryzyko po 2 stratach i zwi\u0119ksz warunek wej\u015bcia.",
+   "new_lessons": [
+    "XRP i TRX: 2/2 straty \u2014 zero edge, zero ryzyka",
+    "Practice +10.79% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
+    "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 i s\u0142abym momentum s\u0105 najgorsze"
+   ],
+   "equity_at": 995.52
+  },
   {
    "created_at": 1798229629701,
    "source": "local",
@@ -12677,29 +12699,6 @@
     "regime": "bear"
    },
    "reasoning": "Rynek jest w panice (Fear & Greed 15), ale BTC odzyskuje poziom z 10 grudnia, wi\u0119c kr\u00f3tkoterminowe odbicia s\u0105 realne. Main account straci\u0142 0.45% na 2 transakcjach (XRP -8.11%, TRX -3.25%), wi\u0119c zero edge. Practice +10.79% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony. Fast model: avg +0.26%/trade vs always-buy -0.47%/trade, ale edge proven: False. Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 i niskim rankiem 24h/7d s\u0105 najgorsze. XRP i TRX: 2/2 straty \u2014 zero edge, zero ryzyka. TRX jest blocked przez learned rule 'btc_r96 < -0.01097'.",
-   "new_lessons": [
-    "Mainie 2/2 straty (XRP, TRX) \u2014 zero edge, zero ryzyka",
-    "Practice +10.79% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-    "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 i niskim rankiem 24h/7d s\u0105 najgorsze"
-   ],
-   "equity_at": 995.52
-  },
-  {
-   "created_at": 1798196915459,
-   "source": "local",
-   "model": "mimo2.6:9b",
-   "directives": {
-    "risk_level": 0.2,
-    "min_confidence_adj": 0.02,
-    "symbol_bias": {
-     "LTC": "reduce",
-     "XRP": "avoid",
-     "TRX": "avoid",
-     "DOGE": "avoid"
-    },
-    "regime": "bear"
-   },
-   "reasoning": "Rynek jest w panice (Fear & Greed 15), BTC odzyskuje poziom z grudnia, ale 30d -14.7% i g\u0142\u0119boki spadek r_96 blokuj\u0105 wi\u0119kszo\u015b\u0107 sygna\u0142\u00f3w. Mainie ma 2/2 straty, wi\u0119c zero ryzyka. Practice +10.79% na 10 transakcjach to za ma\u0142y sample, edge nieudowodniony.",
    "new_lessons": [
     "Mainie 2/2 straty (XRP, TRX) \u2014 zero edge, zero ryzyka",
     "Practice +10.79% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
