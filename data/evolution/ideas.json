@@ -1,14 +1,4 @@
 {
- "8a3f644c87": {
-  "name": "unikaj dd_7d <= -0.1617",
-  "source": "own mistakes (auto)",
-  "rule": "dd_7d > -0.16171",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: distance below the 7-day high (0 = at the high)",
-  "gain": 0.0,
-  "tested_at": 1797838322906,
-  "model_version": 152,
-  "adopted": false
- },
  "0fdf033e36": {
   "name": "unikaj r_96 >= 0.004631",
   "source": "own mistakes (auto)",
@@ -796,6 +786,16 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1798249549449,
+  "model_version": 161,
+  "adopted": false
+ },
+ "4fe9896a5b": {
+  "name": "Panika to nie sygna\u0142 kupna",
+  "source": "internet research: Cointelegraph: Bitcoin taps $50K, Glassnode warns bottom may not be in; Fear & Greed 10-15; Lido validator breach; Coinbase exploit",
+  "rule": "r_96 < -0.006 and r_2016 > 0.02 and vol_ratio > 1.15",
+  "why": "Bot traci najwi\u0119cej na r_96 i r_2016 (\u22120.00282 / \u22120.181), a w panice ceny s\u0105 najni\u017cej informacyjnie \u2014 koszt weryfikacji ro\u015bnie, wi\u0119c sygna\u0142 \u201ekupuj na spadkach",
+  "gain": 0.0,
+  "tested_at": 1798270709647,
   "model_version": 161,
   "adopted": false
  }
