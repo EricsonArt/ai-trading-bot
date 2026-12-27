@@ -1,20 +1,19 @@
 {
- "created_at": 1798399798561,
+ "created_at": 1798403460659,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 7.6,
+ "seconds": 15.7,
  "directives": {
   "risk_level": 0.2,
   "min_confidence_adj": 0.05,
   "symbol_bias": {
-   "ADA": "reduce",
+   "ADA": "avoid",
    "XRP": "avoid",
-   "TRX": "avoid",
-   "DOT": "avoid"
+   "TRX": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Main account straci\u0142 0.45% na dw\u00f3ch zamkni\u0119tych transakcjach, a XRP i TRX to 2/2 straty \u2014 st\u0105d zero edge, zero ryzyka. Practice +10.80% na 10 transakcjach to sample za ma\u0142y, edge nieudowodniony. Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 (DOT 3.1%, ADA 2.6%) trac\u0105 wi\u0119cej ni\u017c zyski, wi\u0119c obni\u017cam ryzyko i unikam tych symboli.",
+ "reasoning": "Rynek jest w strachu (Fear & Greed 16), ale BTC ma +1.4% w 24h i +7.0% w 7 dni, wi\u0119c nie jest to krach. Model ma udowodniony edge na danych historycznych (avg +0.34%/trade vs always-buy -0.47%), ale na danych unseen edge jest False (62 trades, avg +1.60%/trade). Ostatnie 10 closed trades na practice: 7 wins, 3 losses, ale sample za ma\u0142y. XRP i TRX maj\u0105 2/2 straty na mainie, wi\u0119c je unika\u0107. ADA ma 7.55% zysku na practice, ale 30d -15.4% i high volatility, wi\u0119c reduce. DOT ma 3.3% daily volatility i 30d -18.8%, wi\u0119c avoid. TRX ma 0.5% daily volatility i 30d -4.8%, wi\u0119c avoid. Min_confidence_adj 0.05, bo model ma udowodniony edge na danych historycznych, ale edge na unseen jest False.",
  "new_lessons": [
   "XRP 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
   "Practice +10.80% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
