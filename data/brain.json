@@ -1,37 +1,39 @@
 {
- "created_at": 1798374385954,
+ "created_at": 1798378013327,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 7.3,
+ "seconds": 5.5,
  "directives": {
   "risk_level": 0.2,
-  "min_confidence_adj": 0.02,
+  "min_confidence_adj": 0.05,
   "symbol_bias": {
+   "ADA": "reduce",
+   "SOL": "reduce",
    "XRP": "avoid",
    "TRX": "avoid",
    "DOT": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Rynek jest w panice (Fear & Greed 16), a model ma zero edge \u2014 47% win rate i avg +0.18%/trade vs always-buy -0.47%/trade, edge proven: False. Main account straci\u0142 0.45% na dw\u00f3ch symbolach (XRP, TRX), kt\u00f3re model powtarza jako straty, wi\u0119c obni\u017cam ryzyko i unikam tych symbol\u00f3w. Practice +10.85% na 10 transakcjach to za ma\u0142y sample, \u017ceby uzna\u0107 edge za udowodniony; DOT ma najwy\u017csz\u0105 zmienno\u015b\u0107 2.7% i s\u0142aby momentum -9.4% w 7 dni, wi\u0119c go te\u017c unikam.",
+ "reasoning": "Rynek jest w panice (Fear & Greed 16), a wszystkie 12 symboli maj\u0105 probabily poni\u017cej progu 0.75, wi\u0119c model nie ma \u017cadnego aktywnego sygna\u0142u. Main account straci\u0142 0.45% i obie zamkni\u0119te transakcje to straty (XRP -8.11%, TRX -3.25%), co potwierdza moj\u0105 wcze\u015bniejsz\u0105 rekomendacj\u0119. Practice account pokazuje +10.88%, ale na zaledwie 10 transakcjach, wi\u0119c to za ma\u0142y sample na udowodnienie edge. Zwi\u0119kszam min_confidence_adj do 0.05, aby jeszcze bardziej ograniczy\u0107 wej\u015bcia, i pozostaj\u0119 przy unikaniu XRP, TRX i DOT.",
  "new_lessons": [
-  "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
-  "Practice +10.85% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
+  "XRP 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
+  "Practice +10.88% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 (DOT 2.7%, ADA 2.2%) trac\u0105 wi\u0119cej ni\u017c zyski"
  ],
  "lessons": [
+  "XRP 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
+  "Practice +10.88% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
+  "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 (DOT 2.7%, ADA 2.2%) trac\u0105 wi\u0119cej ni\u017c zyski",
   "XRP i TRX: 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
   "Practice +10.85% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 (DOT 2.7%, ADA 2.2%) trac\u0105 wi\u0119cej ni\u017c zyski",
   "Przyk\u0142adowy sample za ma\u0142y, edge nieudowodniony (10 transakcji)",
   "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 i s\u0142abym momentum s\u0105 najgorsze",
   "Practice +10.78% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Fear & Greed 15: rynek w panice, b\u0142\u0119dy cen drogie, sygna\u0142y modelowe niepe\u0142ne",
   "Practice +10.75% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Sygna\u0142y z s\u0142abym momentum (btc_r96) trac\u0105 wi\u0119cej ni\u017c zyski",
-  "XRP 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
-  "Practice +10.77% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "Practice +10.76% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
+  "Practice +10.77% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
  ],
  "equity_at": 995.52
 }
