@@ -1,14 +1,4 @@
 {
- "581edea4b4": {
-  "name": "Unikaj sygna\u0142\u00f3w kupna przy spadaj\u0105cym kr\u00f3tkim momentum i wysokiej zmienno\u015bci",
-  "source": "internet research: B\u0142\u0119dne sygna\u0142y: r_1, r_2, r_4, r_96, atr, vol_ratio",
-  "rule": "r_16 < -0.001 and r_4 < -0.0005 and atr > 0.00415",
-  "why": "Bot kupowa\u0142 na sygna\u0142ach kr\u00f3tkoterminowych, gdy kr\u00f3tkoterminowe momentum by\u0142o ujemne, a \u015brednie straty by\u0142y wi\u0119ksze ni\u017c zyski. Warunek spadaj\u0105cego momentum (r_16 < -0.001, r_4 < -0.0005) i wysokiej zmienno\u015bci (atr > mediany) odrzuci\u0142by sygna\u0142y kupna w kr\u00f3tkich trendach spadkowych, gdzie bot systemat",
-  "gain": 0.0,
-  "tested_at": 1797971874868,
-  "model_version": 155,
-  "adopted": false
- },
  "462e1bc2ef": {
   "name": "Odrzu\u0107 sygna\u0142y kupna przy kr\u00f3tkim momentum ujemnym i trendzie spadkowym",
   "source": "internet research: B\u0142\u0119dne sygna\u0142y: r_96, d_ema200, ema_trend, vol_ratio, atr",
@@ -796,6 +786,16 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1798437026892,
+  "model_version": 165,
+  "adopted": false
+ },
+ "b900be84a7": {
+  "name": "Nie kupuj na spadkach, gdy zmienno\u015b\u0107 ro\u015bnie",
+  "source": "internet research: B\u0142\u0119dne sygna\u0142y: btc_r96 < -0.00437 i vol_ratio > 1.421; Fear & Greed w Extreme Fear (10-16).",
+  "rule": "r_96 < -0.00437 and vol_ratio < 1",
+  "why": "Spadek przy rosn\u0105cej zmienno\u015bci (vol_ratio > 1) oznacza panik\u0119, a nie okazj\u0119 \u2014 w warunkach hak\u00f3w i rekordowego strachu cena spada dalej zamiast odbija\u0107.",
+  "gain": 0.0,
+  "tested_at": 1798440952987,
   "model_version": 165,
   "adopted": false
  }
