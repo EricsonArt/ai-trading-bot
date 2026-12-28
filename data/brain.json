@@ -1,25 +1,29 @@
 {
- "created_at": 1798465667488,
+ "created_at": 1798469325441,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 6.4,
+ "seconds": 4.9,
  "directives": {
-  "risk_level": 0.4,
+  "risk_level": 0.3,
   "min_confidence_adj": 0.05,
   "symbol_bias": {
+   "LTC": "reduce",
    "XRP": "avoid",
    "TRX": "avoid",
    "DOT": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Rynek jest wyra\u017anie spadkowy: wszystkie g\u0142\u00f3wne aktywa trac\u0105 2-5% w 24h, a indeks strachu siedzi na Extreme Fear (13). Model ma 49% win rate i avg +0.27%/trade, ale wszystkie 12 sygna\u0142\u00f3w s\u0105 poni\u017cej threshold 0.76, co oznacza zero edge. Main account straci\u0142 0.45% na 2 transakcjach, a practice +9.89% na 10 \u2014 sample za ma\u0142y do potwierdzenia edge. Zwi\u0119kszam min_confidence_adj do 0.05 i unikam XRP, TRX, DOT.",
+ "reasoning": "Rynek jest w spadkowym re\u017cimie: BTC 30d -17.2%, Fear & Greed 13 (Extreme Fear), a wszystkie 12 sygna\u0142\u00f3w modela s\u0105 poni\u017cej progu 0.78. Na mainie bot straci\u0142 2/2 transakcje, wi\u0119c edge nie jest udowodniony i nie wolno zwi\u0119ksza\u0107 ryzyka. Practice +9.94% na 10 transakcjach to sample za ma\u0142e, by uzna\u0107 edge za prawdziwy, wi\u0119c utrzymuj\u0119 ostro\u017cny poziom ryzyka.",
  "new_lessons": [
-  "Mainie -0.45% na 2 transakcjach, practice +9.89% na 10 \u2014 edge nieudowodniony, nie zwi\u0119kszaj ryzyka",
-  "Model ma 49% win rate i avg +0.27%/trade, ale 12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.76 \u2014 zero edge",
-  "Fear & Greed 13 (Extreme Fear) + BTC 30d -18.8% \u2014 rynek spadkowy, filtr musi odrzuca\u0107 kr\u00f3tki momentum"
+  "Mainie -0.45% na 2 transakcjach, practice +9.94% na 10 \u2014 edge nieudowodniony, nie zwi\u0119kszaj ryzyka",
+  "12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.78 \u2014 zero edge, zero ryzyka",
+  "Practice +9.94% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
  ],
  "lessons": [
+  "Mainie -0.45% na 2 transakcjach, practice +9.94% na 10 \u2014 edge nieudowodniony, nie zwi\u0119kszaj ryzyka",
+  "12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.78 \u2014 zero edge, zero ryzyka",
+  "Practice +9.94% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Mainie -0.45% na 2 transakcjach, practice +9.89% na 10 \u2014 edge nieudowodniony, nie zwi\u0119kszaj ryzyka",
   "Model ma 49% win rate i avg +0.27%/trade, ale 12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.76 \u2014 zero edge",
   "Fear & Greed 13 (Extreme Fear) + BTC 30d -18.8% \u2014 rynek spadkowy, filtr musi odrzuca\u0107 kr\u00f3tki momentum",
@@ -28,10 +32,7 @@
   "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 (DOT 4.1%, ADA 3.2%) trac\u0105 wi\u0119cej ni\u017c zyski",
   "Practice +10.15% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Practice +10.10% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "Practice +9.86% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 (DOT 3.5%, ADA 3.1%) trac\u0105 wi\u0119cej ni\u017c zyski",
-  "Practice +9.76% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "Practice +9.94% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
+  "Practice +9.86% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
  ],
  "equity_at": 995.52
 }
