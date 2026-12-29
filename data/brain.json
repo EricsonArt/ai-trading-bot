@@ -1,8 +1,8 @@
 {
- "created_at": 1798580172365,
+ "created_at": 1798583802486,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 5.5,
+ "seconds": 5.6,
  "directives": {
   "risk_level": 0.2,
   "min_confidence_adj": 0.05,
@@ -11,30 +11,36 @@
    "ETH": "reduce",
    "SOL": "reduce",
    "XRP": "avoid",
+   "DOGE": "reduce",
+   "ADA": "reduce",
+   "BNB": "reduce",
+   "LINK": "reduce",
+   "AVAX": "reduce",
+   "LTC": "reduce",
    "TRX": "avoid",
-   "ADA": "avoid"
+   "DOT": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Rynek jest w silnym re\u017cimie spadkowym: BTC -20.8% na 30 dni, SOL -18.7%, XRP -21.3%, Fear & Greed 12 (Extreme Fear). Model ma zero edge: 12/12 sygna\u0142\u00f3w poni\u017cej threshold, main account 2/2 straty, a fast model na out-of-sample daje 46% win rate i avg +0.10%/trade. Practice +9.64% na 10 to sample za ma\u0142y i nie jest dowodem na edge. Dlatego zero ryzyka, zero edge, zero ryzyka.",
+ "reasoning": "Main 2/2 straty na XRP i TRX, a practice +9.89% na 10 to za ma\u0142y pr\u00f3bek. Model ma zero edge (proven edge: False), a 12/12 sygna\u0142\u00f3w jest poni\u017cej threshold 0.78. Fear & Greed 12 (Extreme Fear) i wszystkie ceny spadaj\u0105, wi\u0119c rynek jest w bardzo ryzykownym re\u017cimie. Z tego powodu obni\u017cam risk_level do 0.2, podnosz\u0119 min_confidence_adj do 0.05 i unikam XRP, TRX i DOT.",
  "new_lessons": [
-  "Main 2/2 straty \u2014 zero ryzyka, zero edge",
-  "12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.78 \u2014 edge nieudowodniony",
-  "Practice +9.64% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony"
+  "Main 2/2 straty \u2014 zero edge, zero ryzyka",
+  "Practice +9.89% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony",
+  "12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.78 \u2014 zero edge, zero ryzyka"
  ],
  "lessons": [
+  "Main 2/2 straty \u2014 zero edge, zero ryzyka",
+  "Practice +9.89% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony",
+  "12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.78 \u2014 zero edge, zero ryzyka",
   "Main 2/2 straty \u2014 zero ryzyka, zero edge",
   "12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.78 \u2014 edge nieudowodniony",
   "Practice +9.64% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony",
   "XRP 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
   "Practice +9.45% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony",
   "Practice +9.56% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.78 \u2014 zero edge, zero ryzyka",
   "Main account 2/2 straty na XRP i TRX \u2014 zero ryzyka",
   "Practice +10.21% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "Practice +9.62% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "Practice +10.50% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "Practice +10.10% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony"
+  "Practice +9.62% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony"
  ],
  "equity_at": 995.52
 }
