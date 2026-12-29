@@ -1,5 +1,5 @@
 {
- "generated_at": 1798504816819,
+ "generated_at": 1798514387738,
  "last_candle": 1798503300000,
  "start_ts": 1790508600000,
  "start_cash": 1000.0,
@@ -12834,9 +12834,9 @@
   "regime": "bear"
  },
  "brain": {
-  "created_at": 1798487448026,
-  "source": "local",
-  "model": "mimo2.6:9b",
+  "created_at": 1798514387727,
+  "source": "cloud",
+  "model": "qwen3:4b",
   "directives": {
    "risk_level": 0.2,
    "min_confidence_adj": 0.05,
@@ -12847,16 +12847,17 @@
    },
    "regime": "bear"
   },
-  "reasoning": "Rynek jest wyra\u017anie spadkowy: BTC 30d -18.2%, Fear & Greed 13 (Extreme Fear), a wszystkie 12 sygna\u0142\u00f3w modela s\u0105 poni\u017cej threshold 0.78. Main account straci\u0142 0.45% na 2 transakcjach, a practice account +9.80% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony. Model ma 48% win rate i avg +0.21%/trade, ale to nie wystarczy do zwi\u0119kszenia ryzyka.",
+  "reasoning": "Rynek spadkowy (BTC -3.1% w 24h), model nie ma udowodnionego edge (win rate 48% vs always-buy -0.47%), main account straty (2 transakcje), practice account zysk 10.82% na 39 transakcjach. Zmniejszamy ryzyko do 15% po d\u0142ugim zatrzymywaniu si\u0119 w straty i braku edge.",
   "new_lessons": [
    "XRP 2/2 straty \u2014 zero edge, zero ryzyka",
-   "12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.78 \u2014 zero edge, zero ryzyka",
-   "Rynek spadkowy, filtr musi odrzuca\u0107 kr\u00f3tki momentum"
+   "Rynek spadkowy, filtr musi odrzuca\u0107 kr\u00f3tki momentum",
+   "Mainie -0.45% na 2 transakcjach \u2014 edge nieudowodniony, nie zwi\u0119kszaj ryzyka"
   ],
   "lessons": [
    "XRP 2/2 straty \u2014 zero edge, zero ryzyka",
-   "12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.78 \u2014 zero edge, zero ryzyka",
    "Rynek spadkowy, filtr musi odrzuca\u0107 kr\u00f3tki momentum",
+   "Mainie -0.45% na 2 transakcjach \u2014 edge nieudowodniony, nie zwi\u0119kszaj ryzyka",
+   "12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.78 \u2014 zero edge, zero ryzyka",
    "XRP 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
    "Fear & Greed 13 + BTC 30d -18.2% \u2014 rynek spadkowy, filtr musi odrzuca\u0107 kr\u00f3tki momentum",
    "Mainie 2/2 straty, practice +9.86% na 10 \u2014 edge nieudowodniony, zero ryzyka",
@@ -12864,12 +12865,33 @@
    "Mainie -0.45% na 2 transakcjach \u2014 edge nieudowodniony, zero ryzyka",
    "Practice +10.47% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
    "Mainie -0.45% na 2 transakcjach, practice +9.94% na 10 \u2014 edge nieudowodniony, nie zwi\u0119kszaj ryzyka",
-   "Practice +9.94% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-   "Mainie -0.45% na 2 transakcjach, practice +9.89% na 10 \u2014 edge nieudowodniony, nie zwi\u0119kszaj ryzyka"
+   "Practice +9.94% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony"
   ],
-  "seconds": 7.5
+  "seconds": 85.2
  },
  "brain_journal": [
+  {
+   "created_at": 1798514387727,
+   "source": "cloud",
+   "model": "qwen3:4b",
+   "directives": {
+    "risk_level": 0.2,
+    "min_confidence_adj": 0.05,
+    "symbol_bias": {
+     "XRP": "avoid",
+     "TRX": "avoid",
+     "LTC": "avoid"
+    },
+    "regime": "bear"
+   },
+   "reasoning": "Rynek spadkowy (BTC -3.1% w 24h), model nie ma udowodnionego edge (win rate 48% vs always-buy -0.47%), main account straty (2 transakcje), practice account zysk 10.82% na 39 transakcjach. Zmniejszamy ryzyko do 15% po d\u0142ugim zatrzymywaniu si\u0119 w straty i braku edge.",
+   "new_lessons": [
+    "XRP 2/2 straty \u2014 zero edge, zero ryzyka",
+    "Rynek spadkowy, filtr musi odrzuca\u0107 kr\u00f3tki momentum",
+    "Mainie -0.45% na 2 transakcjach \u2014 edge nieudowodniony, nie zwi\u0119kszaj ryzyka"
+   ],
+   "equity_at": 995.52
+  },
   {
    "created_at": 1798487448026,
    "source": "local",
@@ -13067,29 +13089,6 @@
     "XRP 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
     "Practice +10.10% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
     "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 (DOT 4.1%, ADA 3.2%) trac\u0105 wi\u0119cej ni\u017c zyski"
-   ],
-   "equity_at": 995.52
-  },
-  {
-   "created_at": 1798451141087,
-   "source": "local",
-   "model": "mimo2.6:9b",
-   "directives": {
-    "risk_level": 0.2,
-    "min_confidence_adj": 0.05,
-    "symbol_bias": {
-     "DOT": "reduce",
-     "ADA": "avoid",
-     "XRP": "avoid",
-     "TRX": "avoid"
-    },
-    "regime": "bear"
-   },
-   "reasoning": "Main account straci\u0142 0.45% na dw\u00f3ch zamkni\u0119tych transakcjach (XRP -8.11%, TRX -3.25%), co potwierdza moj\u0105 wcze\u015bniejsz\u0105 rekomendacj\u0119 unikania XRP i TRX. Practice account (+9.86% na 10 transakcjach) pokazuje, \u017ce model ma potencjaln\u0105 przewag\u0119, ale sample 10 transakcji jest za ma\u0142e, aby potwierdzi\u0107 edge. Wszystkie 11 symboli maj\u0105 aktualne prawdopodobie\u0144stwo poni\u017cej progu 0.78, co oznacza, \u017ce model nie ma \u017cadnego aktywnego sygna\u0142u. Indeks strachu i \u017c\u0105dzy wynosi 13 (Extreme Fear), a BTC spad\u0142 19.2% w 30 dni, co sugeruje s\u0142ab\u0105 kondycj\u0119 rynku. Redukuj\u0119 ryzyko do 0.2 i podnosz\u0119 pr\u00f3g wej\u015bcia o 0.05, aby unikn\u0105\u0107 wej\u015b\u0107 w s\u0142abym momencie rynku.",
-   "new_lessons": [
-    "XRP 2/2 straty na mainie \u2014 zero edge, zero ryzyka",
-    "Practice +9.86% na 10 transakcjach \u2014 sample za ma\u0142y, edge nieudowodniony",
-    "Sygna\u0142y z wysok\u0105 zmienno\u015bci\u0105 (DOT 3.5%, ADA 3.1%) trac\u0105 wi\u0119cej ni\u017c zyski"
    ],
    "equity_at": 995.52
   }
@@ -49330,17 +49329,17 @@
    ]
   },
   "research": {
-   "created_at": 1798440242714,
-   "source": "local",
-   "model": "mimo2.6:9b",
-   "seconds": 22.0,
-   "digest": "Krypto dzi\u015b: rekordowe haki w \u015bwi\u0119ta (13 projekt\u00f3w w 3 dni), Bitcoin traci si\u0142\u0119 pod $48,5K, indeks strachu i \u017c\u0105dzy siedzi w Extreme Fear \u2014 to okno, w kt\u00f3rym model kupuje na spadkach i traci. Bot systematycznie traci na kr\u00f3tkich spadkach (btc_r96, r_96, d_ema200), wi\u0119c filtr musi odrzuca\u0107 sygna\u0142y, gdy kr\u00f3tki momentum i \u015brednia 200 s\u0105 ju\u017c negatywne, zamiast polega\u0107 na d\u0142ugim horyzoncie.",
+   "created_at": 1798514301185,
+   "source": "cloud",
+   "model": "qwen3:4b",
+   "seconds": 178.5,
+   "digest": "Dzi\u015b w crypto: Bitcoin traci na 48k z dzia\u0142a\u0144 na Kuba i ogranicze\u0144 AI, a stabilne kryptowaluty u\u017cywane jako \u015brodki p\u0142atnicze zwi\u0119kszaj\u0105 ryzyko. Wskaz\u00f3wka: zabezpiecz si\u0119 przed spadkiem poprzez analiz\u0119 p\u0142ynno\u015bci i wra\u017cliwo\u015bci na zmiany rynkowe.",
    "mood": "fear",
    "fng": [
     {
-     "value": 13,
+     "value": 12,
      "label": "Extreme Fear",
-     "ts": 1798416000000
+     "ts": 1798502400000
     }
    ],
    "used": [
@@ -49354,6 +49353,11 @@
     "CoinDesk: HTTPError"
    ],
    "items": [
+    {
+     "kind": "arXiv research",
+     "title": "State-Conditional Trading Behavior Across Onchain Execution Identities",
+     "url": "http://arxiv.org/abs/2612.41768v1"
+    },
     {
      "kind": "arXiv research",
      "title": "The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency",
@@ -49380,9 +49384,9 @@
      "url": "http://arxiv.org/abs/2612.31824v1"
     },
     {
-     "kind": "arXiv research",
-     "title": "A Kyle-Back mean-field model with a large population of insiders",
-     "url": "http://arxiv.org/abs/2612.30973v1"
+     "kind": "Cointelegraph",
+     "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+     "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "kind": "Cointelegraph",
@@ -49391,100 +49395,95 @@
     },
     {
      "kind": "Cointelegraph",
-     "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
-     "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+     "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "kind": "Cointelegraph",
-     "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-     "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+     "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "kind": "Cointelegraph",
-     "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
-     "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+     "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "kind": "Cointelegraph",
-     "title": "The $10B question: Where is crypto safe after 2026?",
-     "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "kind": "Cointelegraph",
-     "title": "The West is building walls. Build your plan B first",
-     "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+     "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "kind": "Decrypt",
-     "title": "The Year in Gaming 2026: AI Changes the Game",
-     "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game"
+     "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+     "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption"
     },
     {
      "kind": "Decrypt",
-     "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-     "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers"
+     "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+     "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules"
     },
     {
      "kind": "Decrypt",
-     "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-     "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
+     "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+     "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
     },
     {
      "kind": "Decrypt",
-     "title": "Every AI Tool You Need in 2027",
-     "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027"
+     "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+     "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below"
     },
     {
      "kind": "Decrypt",
-     "title": "The 10 Most-Hyped Crypto Projects of 2026",
-     "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026"
+     "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+     "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash"
     },
     {
      "kind": "Decrypt",
-     "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-     "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking"
+     "title": "Michael Saylor\u2019s Strategy Raises $300 Million, Buys Zero Bitcoin",
+     "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin"
     },
     {
      "kind": "Babypips",
-     "title": "AUD/USD Analysis for December 28, 2026: Can the Aussie Keep Its Recovery Going?",
-     "url": "https://www.babypips.com/analysis/premium-strategy-2026-12-28-audusd"
+     "title": "Chart Art: USD/JPY Eyes July Highs as Intervention Risks Mount",
+     "url": "https://www.babypips.com/analysis/chart-art-forex-usdjpy-eyes-july-highs-as-intervention-risks-mount-2026-12-29"
     },
     {
      "kind": "Babypips",
-     "title": "Chart Art: USD/CHF Approaching .8600 Area of Interest",
-     "url": "https://www.babypips.com/trading/chart-art-usdchf-approaching-8600-area-interest-2026-12-28"
+     "title": "Why January Can Be a Reset Month for Crowded Trades",
+     "url": "https://www.babypips.com/analysis/explainer-why-january-can-be-a-reset-month-for-crowded-trades-2026-12-29"
     },
     {
      "kind": "Babypips",
-     "title": "Taking a Trading Break Without the FOMO",
-     "url": "https://www.babypips.com/trading/psychology-taking-a-trading-break-without-the-fomo-2026-12-25"
+     "title": "Chart Art: GBP/JPY in Downtrend Correction Zone",
+     "url": "https://www.babypips.com/trading/chart-art-forex-gbpjpy-downtrend-correction-zone-2026-12-29"
     },
     {
      "kind": "Babypips",
-     "title": "Your Three Trades Might Be One Trade in Disguise",
-     "url": "https://www.babypips.com/analysis/explainer-your-three-trades-might-be-one-trade-in-disguise-2026-12-25"
+     "title": "Currency Intervention Explained: What Official Warnings Mean for USD/JPY",
+     "url": "https://www.babypips.com/news/explainer-currency-intervention-what-official-warnings-usdjpy-2026-12-29"
     },
     {
      "kind": "Babypips",
-     "title": "What a 6-Month US-China Trade Truce Means for Markets",
-     "url": "https://www.babypips.com/news/explainer-what-a-6-month-us-china-trade-truce-means-for-markets-2026-12-25"
+     "title": "Financial & Forex Market Recap: Dec. 28, 2026",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
     }
    ],
    "ideas": [
     {
-     "name": "Odrzu\u0107 sygna\u0142, gdy kr\u00f3tki momentum i \u015brednia 200 ju\u017c spadaj\u0105",
-     "rule": "r_96 < -0.004 and d_ema200 < -0.00138 and r_32 < -0.00011",
-     "why": "Model kupuje na spadkach, ale kr\u00f3tkie spadki (r_96, r_32) i odst\u0119p od \u015bredniej 200 (d_ema200) to dok\u0142adnie cechy, kt\u00f3re ju\u017c kosztowa\u0142y kapita\u0142 \u2014 to t\u0142o, na kt\u00f3rym cena nie odrobi straty."
+     "name": "Wra\u017cliwo\u015b\u0107 na zmiany rynkowe",
+     "rule": "vol_ratio > 1.421",
+     "why": "Z arXiv badania na temat zachowa\u0144 na rynku: adresy z transakcjami reaguj\u0105 r\u00f3\u017cnie na warunki rynkowe, co sugeruje, \u017ce modele z uwzgl\u0119dnieniem historii transakcji mog\u0105 poprawi\u0107 prognozy. W b\u0142\u0119dach botu: Bitcoin traci 0.00426 w 24h dla strat, co pokazuje brak stabilno\u015bci w kr\u00f3tkim terminie."
     },
     {
-     "name": "Nie kupuj na spadkach, gdy zmienno\u015b\u0107 ro\u015bnie",
-     "rule": "r_96 < -0.00437 and vol_ratio < 1",
-     "why": "Spadek przy rosn\u0105cej zmienno\u015bci (vol_ratio > 1) oznacza panik\u0119, a nie okazj\u0119 \u2014 w warunkach hak\u00f3w i rekordowego strachu cena spada dalej zamiast odbija\u0107."
+     "name": "P\u0142ytno\u015b\u0107 w kryptowalutach",
+     "rule": "vz > 0.5401",
+     "why": "Z Cointelegraph: Mt. Gox przes\u0142a\u0142 34,358 BTC, co sugeruje ryzyko spadku w kryptowalutach. W b\u0142\u0119dach botu: Bitcoin traci 0.00989 w 4h dla strat, co pokazuje brak p\u0142ynno\u015bci w kr\u00f3tkim terminie."
     },
     {
-     "name": "Odrzu\u0107, gdy kr\u00f3tki i \u015bredni momentum s\u0105 negatywne",
-     "rule": "btc_r16 < -0.002 and d_ema50 < -0.005 and d_ema200 < -0.005",
-     "why": "Model kupuje na spadkach, ale kr\u00f3tki momentum (btc_r16) i \u015brednie 50/200 (d_ema50, d_ema200) to cechy, kt\u00f3re ju\u017c kosztowa\u0142y kapita\u0142 \u2014 to t\u0142o, na kt\u00f3rym cena nie odrobi straty."
+     "name": "Ryzyko w stabilnych kryptowalutach",
+     "rule": "d_ema200 < -0.02795",
+     "why": "Z arXiv: Stabilne kryptowaluty jako \u015brodki p\u0142atnicze vs. zasob\u00f3w warto\u015bci. W b\u0142\u0119dach botu: Bitcoin traci 0.02742 w 24h dla strat, co pokazuje brak p\u0142ynno\u015bci w kr\u00f3tkim terminie."
     }
    ]
   }
