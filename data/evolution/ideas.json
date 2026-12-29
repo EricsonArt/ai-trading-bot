@@ -1,34 +1,4 @@
 {
- "a9378eb27d": {
-  "name": "unikaj r_96 >= 0.004799",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.0048",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798061007413,
-  "model_version": 157,
-  "adopted": false
- },
- "dc2e4433c5": {
-  "name": "unikaj r_96 >= 0.01352",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.01352",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798061007413,
-  "model_version": 157,
-  "adopted": false
- },
- "9c446c3d86": {
-  "name": "unikaj r_96 >= 0.01114",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.01114",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798105144313,
-  "model_version": 158,
-  "adopted": false
- },
  "09e8bc1206": {
   "name": "unikaj btc_r96 >= 0.01379",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1798571047780,
+  "model_version": 168,
+  "adopted": false
+ },
+ "5d887f6a88": {
+  "name": "Filtracja na realn\u0105 zmienno\u015b\u0107 i koszt",
+  "source": "internet research: Badanie 'How Much Does the Fill Model Matter?' pokaza\u0142o, \u017ce naiwny fill model zawy\u017ca zysk strategii o ~55% (BTCUSDT: +341 vs -191 USDT).",
+  "rule": "vol_ratio < 0.95 and atr < 0.004 and r_96 < -0.008",
+  "why": "W warunkach paniki (Extreme Fear) kr\u00f3tkie ruchy s\u0105 drogie w handlu. Ograniczenie sygna\u0142\u00f3w do niskiej zmienno\u015bci i niskiej ATR ogranicza straty na kosztach i fa\u0142szywych sygna\u0142ach.",
+  "gain": 0.0,
+  "tested_at": 1798588424744,
+  "model_version": 168,
+  "adopted": false
+ },
+ "8516ce2c22": {
+  "name": "Filtracja na g\u0142\u0119bok\u0105 panik\u0119",
+  "source": "internet research: Badanie 'What Backtests Cannot See' pokaza\u0142o, \u017ce sygna\u0142y w warunkach paniki maj\u0105 niski signal-to-noise ratio i s\u0105 trudne do rozr\u00f3\u017cnienia od szumu.",
+  "rule": "r_96 < -0.025 and r_2016 < -0.02 and vol_ratio < 1",
+  "why": "W warunkach paniki (Extreme Fear) kr\u00f3tkie ruchy s\u0105 drogie w handlu. Ograniczenie sygna\u0142\u00f3w do niskiej zmienno\u015bci i niskiej ATR ogranicza straty na kosztach i fa\u0142szywych sygna\u0142ach.",
+  "gain": 0.0,
+  "tested_at": 1798588424744,
+  "model_version": 168,
+  "adopted": false
+ },
+ "2e8b86e149": {
+  "name": "Filtracja na panik\u0119 i nisk\u0105 p\u0142ynno\u015b\u0107",
+  "source": "internet research: Badanie 'How Much Does the Fill Model Matter?' pokaza\u0142o, \u017ce w warunkach paniki (Extreme Fear) kr\u00f3tkie ruchy s\u0105 drogie w handlu i sygna\u0142y s\u0105 trudne do rozr\u00f3\u017cnienia od szumu.",
+  "rule": "r_96 < -0.015 and r_288 < -0.03 and vz < 0.7",
+  "why": "W warunkach paniki (Extreme Fear) kr\u00f3tkie ruchy s\u0105 drogie w handlu. Ograniczenie sygna\u0142\u00f3w do niskiej zmienno\u015bci i niskiej ATR ogranicza straty na kosztach i fa\u0142szywych sygna\u0142ach.",
+  "gain": 0.0,
+  "tested_at": 1798588424744,
   "model_version": 168,
   "adopted": false
  }
