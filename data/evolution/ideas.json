@@ -1,54 +1,4 @@
 {
- "2c8631c26e": {
-  "name": "unikaj r_96 >= 0.01164",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.01164",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798148904602,
-  "model_version": 159,
-  "adopted": false
- },
- "be74968627": {
-  "name": "unikaj dd_7d <= -0.1576",
-  "source": "own mistakes (auto)",
-  "rule": "dd_7d > -0.15761",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: distance below the 7-day high (0 = at the high)",
-  "gain": 0.0,
-  "tested_at": 1798193822918,
-  "model_version": 160,
-  "adopted": false
- },
- "016735e931": {
-  "name": "unikaj r_672 <= -0.1446",
-  "source": "own mistakes (auto)",
-  "rule": "r_672 > -0.1446",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 7 days",
-  "gain": 0.0,
-  "tested_at": 1798193822918,
-  "model_version": 160,
-  "adopted": false
- },
- "c1d252900f": {
-  "name": "unikaj btc_r96 >= 0.01344",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.01344",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798193822918,
-  "model_version": 160,
-  "adopted": false
- },
- "da314902c1": {
-  "name": "Odrzu\u0107 sygna\u0142 w g\u00f3rnej cz\u0119\u015bci dzisiejszego zakresu z d\u0142ug\u0105 \u015bwiec\u0105",
-  "source": "internet research: Analiza \u015bwiec z listy funkcji oraz kontekst paniki na rynku (Bitcoin pod $46K, Extreme Fear).",
-  "rule": "vol_ratio < 0.75 and range_pos > 0.75 and upper_wick > 0.35",
-  "why": "W warunkach paniki sygna\u0142 kupna wygenerowany w g\u00f3rnej cz\u0119\u015bci dzisiejszego zakresu z d\u0142ug\u0105 \u015bwiec\u0105 zapowiada raczej dalszy spadek ni\u017c odbicie. Taki filtr odrzuca najdro\u017csze momenty wej\u015bcia i chroni kapita\u0142 w oknie, gdy panika jest najwy\u017csza.",
-  "gain": 0.0,
-  "tested_at": 1798249549449,
-  "model_version": 161,
-  "adopted": false
- },
  "c0d913b082": {
   "name": "Odrzu\u0107 sygna\u0142, gdy kr\u00f3tkoterminowa zmienno\u015b\u0107 ro\u015bnie i RSI jest wysokie",
   "source": "internet research: Badania o asymetrycznej informacji (PIN) oraz o kosztach i ryzyku w portfelach (arXiv) oraz o rozproszeniu semantycznym w komunikacji zarz\u0105dc\u00f3w.",
@@ -333,16 +283,6 @@
   "name": "unikaj btc_r96 >= 0.00681",
   "source": "own mistakes (auto)",
   "rule": "btc_r96 < 0.00681",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798571047780,
-  "model_version": 168,
-  "adopted": false
- },
- "8656053cda": {
-  "name": "unikaj btc_r96 >= 0.01441",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.01441",
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1798571047780,
@@ -796,6 +736,66 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 7 days",
   "gain": 0.0,
   "tested_at": 1798660272864,
+  "model_version": 170,
+  "adopted": false
+ },
+ "8656053cda": {
+  "name": "unikaj btc_r96 >= 0.01445",
+  "source": "own mistakes (auto)",
+  "rule": "btc_r96 < 0.01445",
+  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
+  "gain": 0.0,
+  "tested_at": 1798671420181,
+  "model_version": 170,
+  "adopted": false
+ },
+ "5cae4b736c": {
+  "name": "Kr\u00f3tkie spadki = fa\u0142szywy momentum",
+  "source": "internet research: Babypips 'Boredom Trades: How to Avoid Overtrading in Thin Markets' oraz 'What Backtests Cannot See'",
+  "rule": "r_1 < -0.002 and r_2 < -0.001 and r_4 < -0.001",
+  "why": "W warunkach paniki kr\u00f3tkie spadki (15-60 min) cz\u0119sto s\u0105 wynikiem cienkiej p\u0142ynno\u015bci, a nie realnego momentum. Bot kupuje w spadkach BTC, ale kr\u00f3tkie spadki w panice s\u0105 najbardziej zniekszta\u0142cone i naj\u0142atwiej do handlu fa\u0142szywego momentum.",
+  "gain": 0.0,
+  "tested_at": 1798671420181,
+  "model_version": 170,
+  "adopted": false
+ },
+ "df7c1d5c2d": {
+  "name": "Panika + niska p\u0142ynno\u015b\u0107 = unikaj",
+  "source": "internet research: Cointelegraph 'Bitcoin price tests $49K as markets brace for Fed minutes' oraz 'How Much Does the Fill Model Matter?'",
+  "rule": "vz < 0.5 and vol_ratio < 0.9 and r_16 < -0.005",
+  "why": "W panice (Fear & Greed 10-16) i niskiej p\u0142ynno\u015bci (vz < 0.5) bot kupuje w momentach, gdy fill mo\u017ce by\u0107 znacznie gorszy ni\u017c oczekiwano. Niska p\u0142ynno\u015b\u0107 + spadki = ryzyko fa\u0142szywego momentum.",
+  "gain": 0.0,
+  "tested_at": 1798671420181,
+  "model_version": 170,
+  "adopted": false
+ },
+ "ef9b20f21f": {
+  "name": "Spadki BTC + relatywne s\u0142abo\u015b\u0107 = unikaj",
+  "source": "internet research: Babypips 'Bitcoin 2026 Recap & What Could Shape 2027' oraz 'Real Returns, Misleading Lessons'",
+  "rule": "r_96 < -0.01 and r_16 < -0.005 and rel_r96 < -0.01",
+  "why": "Bot kupuje w spadkach BTC, ale je\u015bli BTC spada i coin spada wzgl\u0119dem niego, to sygna\u0142 jest fa\u0142szywy. W panice (Fear & Greed 10-16) i spadkach BTC (btc_r96 < -0.01), relatywne s\u0142abo\u015b\u0107 (rel_r96 < -0.01) oznacza, \u017ce sygna\u0142 jest fa\u0142szywy.",
+  "gain": 0.0,
+  "tested_at": 1798671420181,
+  "model_version": 170,
+  "adopted": false
+ },
+ "16f6809288": {
+  "name": "unikaj btc_r96 >= 0.007392",
+  "source": "own mistakes (auto)",
+  "rule": "btc_r96 < 0.00739",
+  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
+  "gain": 0.0,
+  "tested_at": 1798671420181,
+  "model_version": 170,
+  "adopted": false
+ },
+ "53cd2ba9da": {
+  "name": "unikaj r_96 >= 0.01194",
+  "source": "own mistakes (auto)",
+  "rule": "r_96 < 0.01194",
+  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
+  "gain": 0.0,
+  "tested_at": 1798671420181,
   "model_version": 170,
   "adopted": false
  }
