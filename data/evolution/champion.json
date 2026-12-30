@@ -34,149 +34,169 @@
  },
  "stats": {
   "search": {
-   "trades": 175,
-   "avg": 0.0221,
-   "win_rate": 0.5886,
-   "growth": 0.86131,
-   "score": 0.4064
+   "trades": 162,
+   "avg": 0.03678,
+   "win_rate": 0.6111,
+   "growth": 1.4063,
+   "score": 1.0159
   },
   "select": {
    "trades": 27,
-   "avg": 0.01206,
+   "avg": 0.01862,
    "win_rate": 0.6296,
-   "growth": 0.07912,
-   "score": 0.01227
+   "growth": 0.12298,
+   "score": 0.05164
   },
   "holdout": {
-   "trades": 63,
-   "avg": 0.0159,
-   "win_rate": 0.5238,
-   "growth": 0.24364,
-   "score": 0.13079
+   "trades": 57,
+   "avg": 0.01736,
+   "win_rate": 0.5439,
+   "growth": 0.24041,
+   "score": 0.12683
   }
  },
  "edge": true,
  "baseline": {
-  "search": -0.00429,
-  "select": -0.00276,
-  "holdout": -0.00946
+  "search": -0.00445,
+  "select": -0.00263,
+  "holdout": -0.0092
  },
  "description": "position style, buy when the model is at least 73% sure, target 2.4x / stop 2x the expected move, hold up to 72 h, 25% of equity per trade, only if btc_vol96 > 0.0024 and btc_r96 < -0.01231 and rel_r672 < -0.01085 and btc_r16 < 0.00602",
- "model_version": 168,
- "generation": 262,
+ "model_version": 169,
+ "generation": 263,
  "reason": "",
  "challengers": [
   {
    "style": "position",
-   "threshold": 0.78,
-   "tp": 3.4,
-   "sl": 2.0,
-   "hold": 1.5,
-   "size": 0.25,
-   "rules": [
-    {
-     "feature": "btc_r16",
-     "op": "<",
-     "value": -0.01576
-    },
-    {
-     "feature": "btc_vol96",
-     "op": ">",
-     "value": 0.00278
-    },
-    {
-     "feature": "btc_r96",
-     "op": "<",
-     "value": 0.00089
-    }
-   ],
-   "id": "1eb6c11974",
-   "parent": "6aec37de41",
-   "origin": "mutation: tweak_rule"
-  },
-  {
-   "style": "position",
-   "threshold": 0.79,
-   "tp": 3.4,
-   "sl": 2.0,
-   "hold": 1.5,
-   "size": 0.25,
-   "rules": [
-    {
-     "feature": "btc_vol96",
-     "op": ">",
-     "value": 0.00278
-    },
-    {
-     "feature": "btc_r16",
-     "op": "<",
-     "value": -0.0117
-    },
-    {
-     "feature": "btc_r96",
-     "op": "<",
-     "value": -0.00118
-    }
-   ],
-   "id": "a7c8100131",
-   "parent": "b9ddc82b17+7eff589f4a",
-   "origin": "crossover"
-  },
-  {
-   "style": "position",
-   "threshold": 0.79,
-   "tp": 3.4,
-   "sl": 2.0,
-   "hold": 1.5,
-   "size": 0.25,
-   "rules": [
-    {
-     "feature": "btc_r16",
-     "op": "<",
-     "value": -0.01043
-    },
-    {
-     "feature": "btc_vol96",
-     "op": ">",
-     "value": 0.00278
-    },
-    {
-     "feature": "btc_r96",
-     "op": "<",
-     "value": -0.00129
-    }
-   ],
-   "id": "84713710c0",
-   "parent": "a7e8898ece",
-   "origin": "mutation: threshold"
-  },
-  {
-   "style": "position",
-   "threshold": 0.79,
+   "threshold": 0.77,
    "tp": 2.8,
    "sl": 2.0,
    "hold": 1.5,
    "size": 0.25,
    "rules": [
     {
+     "feature": "btc_r96",
+     "op": "<",
+     "value": -0.00324
+    },
+    {
+     "feature": "rel_r672",
+     "op": "<",
+     "value": 0.01009
+    },
+    {
      "feature": "btc_r16",
      "op": "<",
-     "value": -0.01043
+     "value": -0.01259
     },
     {
      "feature": "btc_vol96",
      "op": ">",
-     "value": 0.00278
+     "value": 0.00266
+    }
+   ],
+   "id": "0bfdb279a7",
+   "parent": "812c469edc+a4f764c6f7",
+   "origin": "crossover"
+  },
+  {
+   "style": "position",
+   "threshold": 0.77,
+   "tp": 2.6,
+   "sl": 2.0,
+   "hold": 1.5,
+   "size": 0.25,
+   "rules": [
+    {
+     "feature": "btc_vol96",
+     "op": ">",
+     "value": 0.0027
+    },
+    {
+     "feature": "rel_r672",
+     "op": "<",
+     "value": 0.01009
+    },
+    {
+     "feature": "btc_r16",
+     "op": "<",
+     "value": -0.01259
     },
     {
      "feature": "btc_r96",
      "op": "<",
-     "value": -0.00129
+     "value": -0.00396
     }
    ],
-   "id": "a8539c8d58",
-   "parent": "44720be007",
-   "origin": "mutation: threshold"
+   "id": "3a93b0ad15",
+   "parent": "91752e302f",
+   "origin": "mutation: tp"
+  },
+  {
+   "style": "position",
+   "threshold": 0.77,
+   "tp": 2.6,
+   "sl": 2.0,
+   "hold": 1.5,
+   "size": 0.25,
+   "rules": [
+    {
+     "feature": "btc_vol96",
+     "op": ">",
+     "value": 0.0027
+    },
+    {
+     "feature": "rel_r672",
+     "op": "<",
+     "value": 0.01009
+    },
+    {
+     "feature": "btc_r16",
+     "op": "<",
+     "value": -0.01259
+    },
+    {
+     "feature": "btc_r96",
+     "op": "<",
+     "value": -0.00405
+    }
+   ],
+   "id": "28cefab1f4",
+   "parent": "3a93b0ad15",
+   "origin": "mutation: tweak_rule"
+  },
+  {
+   "style": "position",
+   "threshold": 0.77,
+   "tp": 2.6,
+   "sl": 2.0,
+   "hold": 1.5,
+   "size": 0.25,
+   "rules": [
+    {
+     "feature": "btc_vol96",
+     "op": ">",
+     "value": 0.0027
+    },
+    {
+     "feature": "btc_r96",
+     "op": "<",
+     "value": -0.00324
+    },
+    {
+     "feature": "rel_r672",
+     "op": "<",
+     "value": 0.01009
+    },
+    {
+     "feature": "btc_r16",
+     "op": "<",
+     "value": -0.01259
+    }
+   ],
+   "id": "1f93c33e44",
+   "parent": "d0412f86d1",
+   "origin": "mutation: sl"
   }
  ],
  "since": 1798293664716
