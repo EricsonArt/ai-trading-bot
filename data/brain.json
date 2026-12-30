@@ -1,26 +1,29 @@
 {
- "created_at": 1798648690857,
- "source": "cloud",
- "model": "qwen3:4b",
- "seconds": 167.6,
+ "created_at": 1798649442052,
+ "source": "local",
+ "model": "mimo2.6:9b",
+ "seconds": 14.6,
  "directives": {
   "risk_level": 0.2,
-  "min_confidence_adj": -0.02,
+  "min_confidence_adj": 0.02,
   "symbol_bias": {
-   "LTC": "reduce",
-   "DOGE": "reduce",
+   "DOT": "reduce",
    "XRP": "avoid",
+   "DOGE": "avoid",
    "TRX": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Rynek w panice (Fear & Greed 12), model nie ma edge (win rate 45% vs always-buy -0.50%), ostatnie 2 trades w main konta stracili. Zmniejsz ryzyko dla XRP i TRX (niskie confidence), redukcja LTC i DOGE z powodu wysokiej straty w ostatnich 7 dniach. Model nie ma udowodnionego edge dla 10 trades, sample za ma\u0142y, kluczowe: realne wype\u0142nienia obni\u017caj\u0105 zysk o 55%.",
+ "reasoning": "Rynek jest w panice (Fear & Greed 12), co zwi\u0119ksza ryzyko i koszty handlu. Model ma udowodniony edge tylko dla 10 trades, wi\u0119c utrzymuj\u0119 ostro\u017cne ryzyko. XRP, DOGE i TRX maj\u0105 s\u0142abe wyniki i nisk\u0105 pewno\u015b\u0107, wi\u0119c unikam ich.",
  "new_lessons": [
-  "Model nie ma udowodnionego edge dla 10 trades, pr\u00f3ba zbyt ma\u0142ego sampleu",
-  "Kluczowe: realne wype\u0142nienia zlecenia obni\u017caj\u0105 zysk o 55%, filtracja na zmienno\u015bci i koszty",
-  "W panicach rynek krypto ma wysokie koszty handlu i agresywny ruch, wi\u0119c unikaj sygna\u0142\u00f3w poni\u017cej 0.83"
+  "XRP to najgorszy symbol \u2014 2 straty i 0 zysk\u00f3w, unikaj go ca\u0142kowicie",
+  "DOT ma najwy\u017csz\u0105 zmienno\u015b\u0107 3.9% i s\u0142aby wynik 23%, ogranicz pozycje",
+  "LTC ma najwy\u017csz\u0105 pewno\u015b\u0107 0.52 i najlepszy wynik 25%, rozwa\u017c zwi\u0119kszenie pozycji"
  ],
  "lessons": [
+  "XRP to najgorszy symbol \u2014 2 straty i 0 zysk\u00f3w, unikaj go ca\u0142kowicie",
+  "DOT ma najwy\u017csz\u0105 zmienno\u015b\u0107 3.9% i s\u0142aby wynik 23%, ogranicz pozycje",
+  "LTC ma najwy\u017csz\u0105 pewno\u015b\u0107 0.52 i najlepszy wynik 25%, rozwa\u017c zwi\u0119kszenie pozycji",
   "Model nie ma udowodnionego edge dla 10 trades, pr\u00f3ba zbyt ma\u0142ego sampleu",
   "Kluczowe: realne wype\u0142nienia zlecenia obni\u017caj\u0105 zysk o 55%, filtracja na zmienno\u015bci i koszty",
   "W panicach rynek krypto ma wysokie koszty handlu i agresywny ruch, wi\u0119c unikaj sygna\u0142\u00f3w poni\u017cej 0.83",
@@ -29,10 +32,7 @@
   "12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.83 \u2014 zero edge, zero ryzyka",
   "Practice +11.88% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony",
   "12/12 sygna\u0142\u00f3w poni\u017cej threshold \u2014 zero edge, zero ryzyka",
-  "Practice +11.95% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "12/12 sygna\u0142\u00f3w poni\u017cej threshold 0.73 \u2014 zero edge, zero ryzyka",
-  "Practice +11.34% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony",
-  "Practice +10.94% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony"
+  "Practice +11.95% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony"
  ],
  "equity_at": 995.52
 }
