@@ -1,19 +1,19 @@
 {
- "created_at": 1798653084576,
+ "created_at": 1798656714081,
  "source": "local",
  "model": "mimo2.6:9b",
- "seconds": 14.7,
+ "seconds": 5.0,
  "directives": {
   "risk_level": 0.2,
   "min_confidence_adj": 0.05,
   "symbol_bias": {
-   "DOT": "avoid",
    "XRP": "avoid",
-   "DOGE": "avoid"
+   "DOGE": "avoid",
+   "DOT": "avoid"
   },
   "regime": "bear"
  },
- "reasoning": "Praktyczny rachunek +11.02% na 10 zamykanych transakcjach, ale to sample za ma\u0142e, by udowodni\u0107 edge. Model ma udowodniony edge na danych unseen (57 trades, avg +1.74%/trade), wi\u0119c nie zamykamy ryzyka ca\u0142kowicie, lecz obni\u017camy ryzyko: min_confidence_adj 0.05 i unikamy XRP, DOGE, DOT. XRP ma 2 straty i 0 zysk\u00f3w, DOT najwy\u017csz\u0105 zmienno\u015b\u0107 3.9% i s\u0142aby wynik 23%, DOGE -8.57% na stop-loss. Market w panice (Fear & Greed 12) i wszystkie sygna\u0142y poni\u017cej threshold 0.75, wi\u0119c zero edge, zero ryzyka. Regime: panic, reduce risk.",
+ "reasoning": "Rynek jest w panice (Fear & Greed 12), a wszystkie 12 sygna\u0142\u00f3w poni\u017cej threshold 0.83 \u2014 zero edge, zero ryzyka. Main 2/2 straty, wi\u0119c obni\u017cam ryzyko i unikam XRP, DOGE i DOT. Practice +11.02% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony.",
  "new_lessons": [
   "XRP: 2 straty, 0 zysk\u00f3w \u2014 zero edge, zero ryzyka",
   "DOT: najwy\u017csza zmienno\u015b\u0107 3.9% i s\u0142aby wynik 23%, ogranicz pozycje",
