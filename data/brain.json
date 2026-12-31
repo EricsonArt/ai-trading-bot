@@ -1,11 +1,11 @@
 {
- "created_at": 1798702176190,
- "source": "cloud",
- "model": "qwen3:4b",
- "seconds": 218.7,
+ "created_at": 1798702787323,
+ "source": "local",
+ "model": "mimo2.6:9b",
+ "seconds": 8.9,
  "directives": {
-  "risk_level": 0.2,
-  "min_confidence_adj": -0.02,
+  "risk_level": 0.5,
+  "min_confidence_adj": 0.02,
   "symbol_bias": {
    "LTC": "reduce",
    "XRP": "avoid",
@@ -14,15 +14,16 @@
   },
   "regime": "bear"
  },
- "reasoning": "Rynek w panice (Fear & Greed 10), model nie ma udowodnionego edge (win rate 48%, avg +0.19% vs always-buy -0.50%). Main account straci\u0142 0.45% w 2 trades, practice account ma 14.50% z 41 trades. Model nie spe\u0142nia pr\u00f3by (715 trades, edge False). Redukuj ryzyko po stratach i w panice.",
+ "reasoning": "Rynek jest w panice (Fear & Greed 10), a main account straci\u0142 0.45% na dw\u00f3ch z rz\u0119du. Model ma proven edge: False, wi\u0119c nie wolno zwi\u0119ksza\u0107 ryzyka. TRX jest zablokowane przez learned rule, a XRP/DOT maj\u0105 s\u0142abe wyniki. Zwi\u0119kszam min_confidence_adj do 0.02, aby unikn\u0105\u0107 wej\u015b\u0107 w panice.",
  "new_lessons": [
   "XRP: 2 straty, 0 zysk\u00f3w \u2014 zero edge, zero ryzyka",
   "DOT: najwy\u017csza zmienno\u015b\u0107 3.9% i s\u0142aby wynik 23%, ogranicz pozycje",
-  "W panice rynek krypto ma wysokie koszty handlu i agresywny ruch, wi\u0119c unikaj sygna\u0142\u00f3w poni\u017cej 0.83"
+  "Main 2/2 straty \u2014 zero edge, zero ryzyka"
  ],
  "lessons": [
   "XRP: 2 straty, 0 zysk\u00f3w \u2014 zero edge, zero ryzyka",
   "DOT: najwy\u017csza zmienno\u015b\u0107 3.9% i s\u0142aby wynik 23%, ogranicz pozycje",
+  "Main 2/2 straty \u2014 zero edge, zero ryzyka",
   "W panice rynek krypto ma wysokie koszty handlu i agresywny ruch, wi\u0119c unikaj sygna\u0142\u00f3w poni\u017cej 0.83",
   "Practice +11.02% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony",
   "XRP to najgorszy symbol \u2014 2 straty i 0 zysk\u00f3w, unikaj go ca\u0142kowicie",
@@ -31,7 +32,6 @@
   "Model nie ma udowodnionego edge dla 10 trades, pr\u00f3ba zbyt ma\u0142ego sampleu",
   "Kluczowe: realne wype\u0142nienia zlecenia obni\u017caj\u0105 zysk o 55%, filtracja na zmienno\u015bci i koszty",
   "W panicach rynek krypto ma wysokie koszty handlu i agresywny ruch, wi\u0119c unikaj sygna\u0142\u00f3w poni\u017cej 0.83",
-  "Main 2/2 straty \u2014 zero edge, zero ryzyka",
   "Practice +12.80% na 10 \u2014 sample za ma\u0142y, edge nieudowodniony"
  ],
  "equity_at": 995.52
