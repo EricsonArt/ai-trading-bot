@@ -1,9 +1,9 @@
 {
- "generated_at": 1798749982989,
- "last_candle": 1798749000000,
+ "generated_at": 1798751612015,
+ "last_candle": 1798749900000,
  "start_ts": 1790508600000,
  "start_cash": 1000.0,
- "benchmark_return": -0.41995000000000005,
+ "benchmark_return": -0.41959,
  "series": [
   [
    1790508600000,
@@ -9166,6 +9166,12 @@
    995.52,
    580.05,
    1143.1
+  ],
+  [
+   1798749900000,
+   995.52,
+   580.41,
+   1143.1
   ]
  ],
  "main": {
@@ -10730,91 +10736,91 @@
  },
  "signals": {
   "BTC": {
-   "p": 0.6361,
+   "p": 0.6223,
    "threshold": 0.76,
    "action": "wait",
-   "ts": 1798749000000
+   "ts": 1798749900000
   },
   "ETH": {
-   "p": 0.6861,
+   "p": 0.6854,
    "threshold": 0.76,
    "action": "wait",
-   "ts": 1798749000000
+   "ts": 1798749900000
   },
   "SOL": {
-   "p": 0.7304,
+   "p": 0.7236,
    "threshold": 0.76,
    "action": "wait",
-   "ts": 1798749000000
+   "ts": 1798749900000
   },
   "XRP": {
-   "p": 0.5219,
+   "p": 0.5113,
    "threshold": 0.76,
    "action": "wait",
-   "ts": 1798749000000
+   "ts": 1798749900000
   },
   "DOGE": {
-   "p": 0.4634,
+   "p": 0.4479,
    "threshold": 0.76,
    "action": "wait",
-   "ts": 1798749000000
+   "ts": 1798749900000
   },
   "ADA": {
-   "p": 0.2345,
+   "p": 0.2995,
    "threshold": 0.76,
    "action": "wait",
-   "ts": 1798749000000
+   "ts": 1798749900000
   },
   "BNB": {
-   "p": 0.7093,
+   "p": 0.686,
    "threshold": 0.76,
    "action": "wait",
-   "ts": 1798749000000
+   "ts": 1798749900000
   },
   "LINK": {
-   "p": 0.531,
+   "p": 0.4953,
    "threshold": 0.76,
    "action": "wait",
-   "ts": 1798749000000
+   "ts": 1798749900000
   },
   "AVAX": {
-   "p": 0.614,
+   "p": 0.6344,
    "threshold": 0.76,
    "action": "wait",
-   "ts": 1798749000000
+   "ts": 1798749900000
   },
   "LTC": {
-   "p": 0.7507,
+   "p": 0.7447,
    "threshold": 0.76,
    "action": "wait",
-   "ts": 1798749000000
+   "ts": 1798749900000
   },
   "DOT": {
-   "p": 0.4209,
+   "p": 0.4229,
    "threshold": 0.76,
    "action": "wait",
-   "ts": 1798749000000
+   "ts": 1798749900000
   },
   "TRX": {
-   "p": 0.744,
+   "p": 0.7267,
    "threshold": 0.76,
    "action": "wait",
-   "ts": 1798749000000
+   "ts": 1798749900000
   }
  },
  "prices": {
-  "BTC": 49253.57,
-  "ETH": 1586.22,
-  "SOL": 59.34,
-  "XRP": 0.739,
-  "DOGE": 0.04586,
-  "ADA": 0.1235,
-  "BNB": 460.1,
-  "LINK": 7.396,
-  "AVAX": 5.485,
-  "LTC": 39.81,
+  "BTC": 49283.99,
+  "ETH": 1587.36,
+  "SOL": 59.51,
+  "XRP": 0.74,
+  "DOGE": 0.04595,
+  "ADA": 0.1236,
+  "BNB": 460.9,
+  "LINK": 7.409,
+  "AVAX": 5.496,
+  "LTC": 39.76,
   "DOT": 0.52,
-  "TRX": 0.2867
+  "TRX": 0.2868
  },
  "model": {
   "version": 172,
@@ -11269,52 +11275,80 @@
   }
  ],
  "directives": {
-  "risk_level": 0.2,
+  "risk_level": 0.3,
   "min_confidence_adj": 0.03,
   "symbol_bias": {
+   "SOL": "reduce",
+   "ETH": "reduce",
+   "XRP": "avoid",
    "DOT": "avoid",
-   "TRX": "avoid",
-   "XRP": "avoid"
+   "TRX": "avoid"
   },
   "regime": "bear"
  },
  "brain": {
-  "created_at": 1798742785738,
+  "created_at": 1798750185455,
   "source": "local",
   "model": "mimo2.6:9b",
   "directives": {
-   "risk_level": 0.2,
+   "risk_level": 0.3,
    "min_confidence_adj": 0.03,
    "symbol_bias": {
+    "SOL": "reduce",
+    "ETH": "reduce",
+    "XRP": "avoid",
     "DOT": "avoid",
-    "TRX": "avoid",
-    "XRP": "avoid"
+    "TRX": "avoid"
    },
    "regime": "bear"
   },
-  "reasoning": "Rynek jest w panice: BTC -16% w 30 dni, Fear & Greed 19, aktywno\u015b\u0107 adres\u00f3w na dnie. Model ma zero edge (47% win rate, avg +0.09%/trade vs always-buy -0.51%), wi\u0119c nie wolno mu handlowa\u0107 na main account. XRP, DOT i TRX maj\u0105 s\u0142abe wyniki i wysok\u0105 zmienno\u015b\u0107 \u2014 unikaj XRP ca\u0142kowicie, ogranicz DOT i TRX. Trzymaj si\u0119 ostro\u017cnie i czekaj na lepsze dane.",
+  "reasoning": "Rynek jest w panice: BTC -19.2% w 30 dni, Fear & Greed 19 (ekstremalny strach), aktywno\u015b\u0107 adres\u00f3w na najni\u017cszym poziomie od 2019. Model ma zero edge (proven edge: False), a main account straci\u0142 0.45% na dw\u00f3ch stratach. Zalecam redukcj\u0119 ryzyka, unikanie XRP/DOT/TRX i podniesienie progu wej\u015bcia.",
   "new_lessons": [
-   "XRP 2/2 straty \u2014 zero edge, zero ryzyka; unikaj ca\u0142kowicie",
-   "DOT: najwy\u017csza zmienno\u015b\u0107 4.7% i s\u0142aby wynik \u2014 ogranicz pozycje",
-   "TRX: s\u0142aby wynik i niska zmienno\u015b\u0107 0.8% \u2014 ogranicz pozycje"
+   "XRP: 2/2 straty, zero edge \u2014 unikaj ca\u0142kowicie",
+   "DOT: najwy\u017csza zmienno\u015b\u0107 4.8% i s\u0142aby wynik 23% \u2014 ogranicz pozycje",
+   "TRX: s\u0142aby wynik i niska zmienno\u015b\u0107 0.7% \u2014 ogranicz pozycje"
   ],
   "lessons": [
+   "XRP: 2/2 straty, zero edge \u2014 unikaj ca\u0142kowicie",
+   "DOT: najwy\u017csza zmienno\u015b\u0107 4.8% i s\u0142aby wynik 23% \u2014 ogranicz pozycje",
+   "TRX: s\u0142aby wynik i niska zmienno\u015b\u0107 0.7% \u2014 ogranicz pozycje",
    "XRP 2/2 straty \u2014 zero edge, zero ryzyka; unikaj ca\u0142kowicie",
    "DOT: najwy\u017csza zmienno\u015b\u0107 4.7% i s\u0142aby wynik \u2014 ogranicz pozycje",
    "TRX: s\u0142aby wynik i niska zmienno\u015b\u0107 0.8% \u2014 ogranicz pozycje",
-   "XRP: 2/2 straty, zero edge \u2014 unikaj ca\u0142kowicie",
    "Main 2/2 straty \u2014 zero edge, zero ryzyka",
    "DOT: najwy\u017csza zmienno\u015b\u0107 4.7% i s\u0142aby wynik 23% \u2014 ogranicz pozycje",
    "XRP: 2 straty, 0 zysk\u00f3w \u2014 zero edge, zero ryzyka; unikaj ca\u0142kowicie",
    "DOT: najwy\u017csza zmienno\u015b\u0107 4.7% i s\u0142aby wynik 23%, ogranicz pozycje",
    "Main 2/2 straty \u2014 zero edge, zero ryzyka; zero ryzyka",
-   "DOT: najwy\u017csza zmienno\u015b\u0107 4.8% i s\u0142aby wynik 23%, ogranicz pozycje",
-   "DOT i TRX: s\u0142aby wynik i niska zmienno\u015b\u0107 TRX \u2014 ogranicz pozycje",
-   "XRP: 2 straty, 0 zysk\u00f3w \u2014 zero edge, zero ryzyka"
+   "DOT: najwy\u017csza zmienno\u015b\u0107 4.8% i s\u0142aby wynik 23%, ogranicz pozycje"
   ],
-  "seconds": 6.5
+  "seconds": 11.2
  },
  "brain_journal": [
+  {
+   "created_at": 1798750185455,
+   "source": "local",
+   "model": "mimo2.6:9b",
+   "directives": {
+    "risk_level": 0.3,
+    "min_confidence_adj": 0.03,
+    "symbol_bias": {
+     "SOL": "reduce",
+     "ETH": "reduce",
+     "XRP": "avoid",
+     "DOT": "avoid",
+     "TRX": "avoid"
+    },
+    "regime": "bear"
+   },
+   "reasoning": "Rynek jest w panice: BTC -19.2% w 30 dni, Fear & Greed 19 (ekstremalny strach), aktywno\u015b\u0107 adres\u00f3w na najni\u017cszym poziomie od 2019. Model ma zero edge (proven edge: False), a main account straci\u0142 0.45% na dw\u00f3ch stratach. Zalecam redukcj\u0119 ryzyka, unikanie XRP/DOT/TRX i podniesienie progu wej\u015bcia.",
+   "new_lessons": [
+    "XRP: 2/2 straty, zero edge \u2014 unikaj ca\u0142kowicie",
+    "DOT: najwy\u017csza zmienno\u015b\u0107 4.8% i s\u0142aby wynik 23% \u2014 ogranicz pozycje",
+    "TRX: s\u0142aby wynik i niska zmienno\u015b\u0107 0.7% \u2014 ogranicz pozycje"
+   ],
+   "equity_at": 995.52
+  },
   {
    "created_at": 1798742785738,
    "source": "local",
@@ -11523,53 +11557,30 @@
     "Main 2/2 straty \u2014 zero edge, zero ryzyka"
    ],
    "equity_at": 995.52
-  },
-  {
-   "created_at": 1798702176190,
-   "source": "cloud",
-   "model": "qwen3:4b",
-   "directives": {
-    "risk_level": 0.2,
-    "min_confidence_adj": -0.02,
-    "symbol_bias": {
-     "LTC": "reduce",
-     "XRP": "avoid",
-     "DOT": "avoid",
-     "TRX": "avoid"
-    },
-    "regime": "bear"
-   },
-   "reasoning": "Rynek w panice (Fear & Greed 10), model nie ma udowodnionego edge (win rate 48%, avg +0.19% vs always-buy -0.50%). Main account straci\u0142 0.45% w 2 trades, practice account ma 14.50% z 41 trades. Model nie spe\u0142nia pr\u00f3by (715 trades, edge False). Redukuj ryzyko po stratach i w panice.",
-   "new_lessons": [
-    "XRP: 2 straty, 0 zysk\u00f3w \u2014 zero edge, zero ryzyka",
-    "DOT: najwy\u017csza zmienno\u015b\u0107 3.9% i s\u0142aby wynik 23%, ogranicz pozycje",
-    "W panice rynek krypto ma wysokie koszty handlu i agresywny ruch, wi\u0119c unikaj sygna\u0142\u00f3w poni\u017cej 0.83"
-   ],
-   "equity_at": 995.52
   }
  ],
  "clm": {
-  "updated_at": 1798742909788,
+  "updated_at": 1798750287765,
   "latest": {
-   "BTC": 0.2498,
-   "ETH": 0.2558,
-   "SOL": 0.2228,
-   "XRP": 0.4463,
-   "DOGE": 0.3246,
-   "ADA": 0.3518,
-   "BNB": 0.2809,
-   "LINK": 0.2881,
-   "AVAX": 0.2648,
-   "LTC": 0.2992,
-   "DOT": 0.169,
-   "TRX": 0.3564
+   "BTC": 0.2455,
+   "ETH": 0.217,
+   "SOL": 0.2146,
+   "XRP": 0.4429,
+   "DOGE": 0.3017,
+   "ADA": 0.3379,
+   "BNB": 0.2635,
+   "LINK": 0.2589,
+   "AVAX": 0.2984,
+   "LTC": 0.2719,
+   "DOT": 0.189,
+   "TRX": 0.3388
   },
-  "seconds": 67.7,
+  "seconds": 47.3,
   "question": "Buying {sym} now and holding it for about two days will end in a profit.",
   "track_record": {
-   "n": 2544,
-   "accuracy": 0.6607704402515723,
-   "base_rate": 0.32822327044025157
+   "n": 2556,
+   "accuracy": 0.6584507042253521,
+   "base_rate": 0.3305946791862285
   }
  },
  "clm_test": {
