@@ -1,34 +1,4 @@
 {
- "87746b214a": {
-  "name": "unikaj r_96 >= 0.004962",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.00496",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798249549449,
-  "model_version": 161,
-  "adopted": false
- },
- "646b910db0": {
-  "name": "unikaj btc_r96 >= 0.01615",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.01615",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798249549449,
-  "model_version": 161,
-  "adopted": false
- },
- "fa9a4c3935": {
-  "name": "unikaj r_96 >= 0.004028",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.00403",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798293664716,
-  "model_version": 162,
-  "adopted": false
- },
  "438380dc0d": {
   "name": "unikaj btc_r96 >= 0.007487",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1798704596431,
+  "model_version": 171,
+  "adopted": false
+ },
+ "f7de133a11": {
+  "name": "Panika to nie sygna\u0142 kupna",
+  "source": "internet research: Cointelegraph: Bitcoin walczy o $50K, Fear & Greed na poziomie 19 Extreme Fear; Babypips: Bitcoin 2026 Recap \u2014 dwa zawa\u0142y z d\u017awigni\u0105 i 45,27% spadku w roku; Babypips: Bitcoin active",
+  "rule": "rsi < 0.35 and dd_7d < -0.05 and vz < 0.5",
+  "why": "W warunkach ekstremalnego strachu i spadaj\u0105cego aktywnego adresu, ka\u017cdy sygna\u0142 kupna na kr\u00f3tkim horyzoncie jest testowany przez dalsz\u0105 panik\u0119. RSI poni\u017cej 35 (dolna granica typowego zakresu) plus odst\u0119p poni\u017cej 5% od 7-dniowego maksimum i wolumen poni\u017cej 50% \u015bredniej 24h oznacza, \u017ce rynek nie ma jes",
+  "gain": 0.0,
+  "tested_at": 1798739561043,
+  "model_version": 171,
+  "adopted": false
+ },
+ "e5f7e08265": {
+  "name": "D\u0142ugie spadki to nie odrobocenie",
+  "source": "internet research: Babypips: Bitcoin 2026 Recap & What Could Shape 2027 \u2014 Bitcoin spad\u0142 45,27% w 2026 roku po dw\u00f3ch zawa\u0142ach z d\u017awigni\u0105; Decrypt: How AI and Quantum Fears Crashed Bitcoin in 2026 \u2014 Bit",
+  "rule": "r_96 < -0.02 and r_16 < -0.004 and d_ema200 < -0.02",
+  "why": "Bot ju\u017c odrzuci\u0142 pojedyncze warunki r_96 < -0.01, r_96 < -0.025 i d_ema200 < -0.02795, ale nie po\u0142\u0105czy\u0142 ich w jeden sp\u00f3jny filtr. D\u0142ugie spadki na 24h (poni\u017cej -2%), na 4h (poni\u017cej -0.4%) oraz g\u0142\u0119boka dysproporcja wzgl\u0119dem \u015bredniej 200-candle (poni\u017cej -2%) to dzi\u015b standard, a nie sygna\u0142 odrobocenia ",
+  "gain": 0.0,
+  "tested_at": 1798739561043,
+  "model_version": 171,
+  "adopted": false
+ },
+ "1aee74edf1": {
+  "name": "Korelacja z BTC decyduje",
+  "source": "internet research: Babypips: Bitcoin 2026 Recap \u2014 Bitcoin spad\u0142 45,27% w 2026 roku; Cointelegraph: Bitcoin battles for $50K as US stocks fall; Decrypt: How AI and Quantum Fears Crashed Bitcoin in 2026",
+  "rule": "r_96 < -0.015 and r_672 < -0.05 and rel_r672 < -0.02",
+  "why": "W warunkach globalnego strachu o AI i quantum, krypto porusza si\u0119 w tandemie z Bitcoinem \u2014 rel_r672 poni\u017cej -2% i r_672 poni\u017cej -5% oznaczaj\u0105, \u017ce spadki s\u0105 strukturalne, nie lokalne. Bot ju\u017c odrzuci\u0142 r_672 > -0.13511, ale nie uwzgl\u0119dni\u0142 korelacji z BTC, kt\u00f3ra w warunkach paniki decyduje, czy sygna\u0142 ",
+  "gain": 0.0,
+  "tested_at": 1798739561043,
   "model_version": 171,
   "adopted": false
  }
