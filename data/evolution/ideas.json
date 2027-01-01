@@ -1,34 +1,4 @@
 {
- "733f3ba2eb": {
-  "name": "unikaj btc_r96 >= 0.01672",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.01672",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798293664716,
-  "model_version": 162,
-  "adopted": false
- },
- "7c578711a1": {
-  "name": "Asymetryczna informacja",
-  "source": "internet research: arXiv: Asymmetric Information-Based Stock Trading",
-  "rule": "d_ema200 > -0.015",
-  "why": "Z arXiv badania: informacja niejednorodna w rynku prowadzi do nieprawid\u0142owych sygna\u0142\u00f3w. Bot straci\u0142 pieni\u0105dze w sytuacjach, gdzie cena by\u0142a daleko poni\u017cej 200-candle avg (d_ema200). Wskaz\u00f3wka: unikaj sygna\u0142\u00f3w, gdy cena jest poni\u017cej 200-candle avg o wi\u0119cej ni\u017c 0.015 (zakres 0.02772).",
-  "gain": 0.0,
-  "tested_at": 1798337195987,
-  "model_version": 163,
-  "adopted": false
- },
- "0a2a82907a": {
-  "name": "Kwantowy ryzyko",
-  "source": "internet research: Decrypt: Bitcoin Slides Under $46K",
-  "rule": "btc_r96 < -0.02681",
-  "why": "Z Decrypt: Bitcoin spad\u0142 poni\u017cej $46k z obawami kwantowych. Bot straci\u0142 pieni\u0105dze w sytuacjach, gdzie Bitcoin mia\u0142 negatywne zwracanie (btc_r96 < -0.02681). Wskaz\u00f3wka: unikaj sygna\u0142\u00f3w, gdy Bitcoin spada poni\u017cej 24h zwracania -0.02681.",
-  "gain": 0.0,
-  "tested_at": 1798337195987,
-  "model_version": 163,
-  "adopted": false
- },
  "3626e0bf99": {
   "name": "Ryzyko wolumenu",
   "source": "internet research: Cointelegraph: Hylo offers 10% bounty",
@@ -399,16 +369,6 @@
   "model_version": 172,
   "adopted": false
  },
- "496608e4fe": {
-  "name": "Wolna volatywno\u015b\u0107 24h",
-  "source": "internet research: arXiv: Oligopolistic Kyle Models, Decrypt: Crypto Thefts Topped $10B",
-  "rule": "vol_96 > 0.003",
-  "why": "Z bada\u0144 arXiv na temat modeli Kylea i dynamicznych ryzyk, vol_96 > 0.003 oznacza wysoki ryzyko. W b\u0142\u0119dach botu, btc_r96 < -0.01231 i rel_r672 < -0.01085 by\u0142y zbyt cz\u0119sto przewidywane, ale vol_96 > 0.003 zwi\u0119ksza ryzyko ataku North Korea, co zgodnie z Decrypt jest kluczowe dla dzi\u015b.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
  "399ac0404d": {
   "name": "Niski trend Bitcoinowy",
   "source": "internet research: arXiv research: The Missing Response Rule",
@@ -429,361 +389,11 @@
   "model_version": 172,
   "adopted": false
  },
- "973d462d43": {
-  "name": "Wysoka zmienno\u015b\u0107 w kr\u00f3tkim czasie",
-  "source": "internet research: arXiv research: On the Geometry of Signal-Driven Allocations",
-  "rule": "r_96 < -0.01231 and r_16 > 0.00602",
-  "why": "W ostatnich 24 godzinach (r_96) i 4 godzinach (r_16) obserwuje si\u0119 zbyt du\u017c\u0105 zmienno\u015b\u0107, co zwi\u0119ksza ryzyko dla botu. Zgodnie z badaniami, gdy r_96 < -0.01231 i r_16 > 0.00602, bot nie dzia\u0142a poprawnie. Wskazuje na brak stabilno\u015bci w sygnalach.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "ea20a1c6f8": {
-  "name": "Niski RSI",
-  "source": "internet research: arXiv",
-  "rule": "rsi < 0.6",
-  "why": "Z b\u0142\u0119d\u00f3w: rsi > 0.6 w 16% losowych transakcji. RSI < 0.6 oznacza, \u017ce cena jest nadmiernie obci\u0105\u017cona, co zwi\u0119ksza ryzyko. \u0179r\u00f3d\u0142o: [arXiv] On the Geometry of Signal-Driven Allocations: zbyt wysokie ryzyko w przypadku zbyt du\u017cych b\u0142\u0119d\u00f3w w sygnalach.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "00fb7c9c27": {
-  "name": "Daleki od 7-dniowego maximum",
-  "source": "internet research: arXiv research: TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting",
-  "rule": "dd_7d < -0.1589",
-  "why": "W ostatnich 7 dniach (dd_7d) obserwuje si\u0119 zbyt du\u017c\u0105 odleg\u0142o\u015b\u0107 od maximum, co sugeruje, \u017ce cena jest w stanie spadku. Wskazuje na brak stabilno\u015bci w sygnalach i potencjalne straty.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "0240648a51": {
-  "name": "Wzrost wolumenu BTC",
-  "source": "internet research: Decrypt",
-  "rule": "vz > 0.54",
-  "why": "Z ostatnich b\u0142\u0119d\u00f3w: BTC_r96 < -0.01231 i rel_r672 < -0.01085 sugeruj\u0105, \u017ce wzrost wolumenu (vz > 0.54) mo\u017ce zredukowa\u0107 ryzyko z powodu atak\u00f3w North Korea. \u0179r\u00f3d\u0142o: [Decrypt] Crypto Thefts Topped a Record $10 Billion w 2026 z North Korea.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "49fcadb334": {
-  "name": "Bitcoin w d\u00f3\u0142 24h",
-  "source": "internet research: arXiv: Building AI Agents for Nonstationary Environments, Decrypt: Bitcoin Whale Moves $23M",
-  "rule": "btc_r96 < -0.01231",
-  "why": "W b\u0142\u0119dach botu, btc_r96 < -0.01231 by\u0142o zbyt cz\u0119sto przewidywane, ale z Decrypt: Bitcoin Whale Moves $23M po 15 latach, Bitcoin wci\u0105\u017c jest bezpieczny. Zmniejszenie ryzyka przez btc_r96 < -0.01231 zgodnie z arXiv na temat Kylea i dynamicznych ryzyk.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": true
- },
- "7346e187bc": {
-  "name": "Ryzyko North Korea",
-  "source": "internet research: Decrypt: Crypto Thefts Topped $10B, arXiv: On the Geometry of Signal-Driven Allocations",
-  "rule": "vol_96 > 0.003 and dd_7d < -0.1589",
-  "why": "Z Decrypt: North Korea Can Drain Crypto w ci\u0105gu minut, vol_96 > 0.003 zwi\u0119ksza ryzyko ataku. W b\u0142\u0119dach botu, dd_7d < -0.1589 by\u0142o zbyt cz\u0119sto przewidywane, ale North Korea prowadzi ataki na $10B. Zgodnie z arXiv na temat modeli Kylea, volatywno\u015b\u0107 zwi\u0119ksza ryzyko.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "0f32c4a3a4": {
-  "name": "Odrzu\u0107 sygna\u0142y w panice i na spadkowym momentum",
-  "source": "internet research: W\u0142asne b\u0142\u0119dy: r_96 < -0.01231 i vol_96 > 0.0024 (aktywna strategia) oraz dd_7d < -0.1589 \u2014 wszystkie przynios\u0142y straty; dzi\u015b Fear & Greed 6-12 Extreme Fear, BTC_r96 \u2248 -0.027, r_672 ",
-  "rule": "r_96 > -0.004 and vol_96 < 0.0024 and rsi < 0.55",
-  "why": "Model kupuje w momentach, gdy rynek jest ju\u017c w panice i spadki s\u0105 silne \u2014 to dok\u0142adnie moment, w kt\u00f3rym cena ma dalszy dojazd. Ograniczenie do r_96 > -0.004, vol_96 < 0.0024 i rsi < 0.55 odrzuca sygna\u0142y z nadmiernego popytu i z rosn\u0105cej zmienno\u015bci, co jest zgodne z w\u0142asnymi b\u0142\u0119dami.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "c12619fcfa": {
-  "name": "Wymagaj struktury trendu i unikaj kupna w dolnej cz\u0119\u015bci zakresu",
-  "source": "internet research: W\u0142asne b\u0142\u0119dy: dd_7d < -0.1589 i vol_96 > 0.003 \u2014 sygna\u0142y z g\u0142\u0119bokiego spadku i rosn\u0105cej zmienno\u015bci przynios\u0142y straty; dzi\u015b BTC_r96 \u2248 -0.027, rel_r96 \u2248 -0.024.",
-  "rule": "d_ema50 > -0.005 and d_ema200 > -0.005 and bb < 0.1",
-  "why": "Kupno w dolnej cz\u0119\u015bci zakresu (bb < 0.1) z negatywnym momentum wzgl\u0119dem \u015brednich EMA50 i EMA200 to sygna\u0142, kt\u00f3ry model generuje w momentach, gdy cena ma dalszy dojazd. Wymaganie d_ema50 > -0.005 i d_ema200 > -0.005 odrzuca sygna\u0142y z nadmiernego popytu i z silnym spadkiem w kr\u00f3tkim horyzoncie.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "22fe1d84a7": {
-  "name": "Wymagaj relatywnego momentum i unikaj sygna\u0142\u00f3w na wysokim wolumenie",
-  "source": "internet research: W\u0142asne b\u0142\u0119dy: rank_r96 < 0.3, vz > 0.54 i vol_96 > 0.003 \u2014 wszystkie przynios\u0142y straty; dzi\u015b BTC_r96 \u2248 -0.027, rel_r96 \u2248 -0.024, Fear & Greed 6-12 Extreme Fear.",
-  "rule": "rank_r96 > 0.4 and rel_r96 > -0.005 and vz < 0.6",
-  "why": "Model kupuje na niskim rankingu momentum i wysokim wolumenie \u2014 to sygna\u0142y z nadmiernego popytu i z rosn\u0105cej zmienno\u015bci, kt\u00f3re przynios\u0142y straty. Wymaganie rank_r96 > 0.4, rel_r96 > -0.005 i vz < 0.6 odrzuca sygna\u0142y z nadmiernego popytu i z silnym spadkiem w kr\u00f3tkim horyzoncie.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "0ae5f21e45": {
-  "name": "Panika BTC \u2014 filtr",
-  "source": "internet research: B\u0142\u0105d botu: w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni, straty s\u0105 najwi\u0119ksze; Decrypt: 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K; Fear & Greed ",
-  "rule": "rel_r96 < -0.005 and dd_7d < -0.05 and r_96 < -0.005",
-  "why": "Bot kupuje w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni \u2014 to dok\u0142adnie kontekst, w kt\u00f3rym jego sygna\u0142y trac\u0105 pieni\u0105dze. W tym oknie BTC ma rekordowe pozycje futures i wi\u0119kszo\u015b\u0107 BTC jest w straty, wi\u0119c d\u017awiga i korelacja z BTC s\u0105 ryzykiem.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "4d744f7832": {
-  "name": "Rank momentum \u2014 filtr",
-  "source": "internet research: B\u0142\u0105d botu: rank_r96 < 0.3 i rank_r672 < 0.3 to cz\u0119ste w stratnych sygna\u0142ach; Decrypt: 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K.",
-  "rule": "rank_r96 < 0.3 and rank_r672 < 0.3",
-  "why": "Bot kupuje w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni \u2014 to dok\u0142adnie kontekst, w kt\u00f3rym jego sygna\u0142y trac\u0105 pieni\u0105dze. W tym oknie BTC ma rekordowe pozycje futures i wi\u0119kszo\u015b\u0107 BTC jest w straty, wi\u0119c d\u017awiga i korelacja z BTC s\u0105 ryzykiem.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "555268e225": {
-  "name": "Panika BTC \u2014 filtr",
-  "source": "internet research: B\u0142\u0105d botu: w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni, straty s\u0105 najwi\u0119ksze; Decrypt: 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K; Fear & Greed ",
-  "rule": "vz < 0.5 and vol_ratio < 0.9 and r_96 < -0.005",
-  "why": "Bot kupuje w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni \u2014 to dok\u0142adnie kontekst, w kt\u00f3rym jego sygna\u0142y trac\u0105 pieni\u0105dze. W tym oknie BTC ma rekordowe pozycje futures i wi\u0119kszo\u015b\u0107 BTC jest w straty, wi\u0119c d\u017awiga i korelacja z BTC s\u0105 ryzykiem.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "8aac11d6bb": {
-  "name": "Rejection: kr\u00f3tki impuls ro\u015bnie, ale d\u0142ugoterminowy trend jest wci\u0105\u017c ujemny",
-  "source": "internet research: B\u0142\u0119dy botu: btc_r96 i r_96 to g\u0142\u00f3wne cechy z najwi\u0119ksz\u0105 \u015bredni\u0105 strat\u0105 (-0.00279 i -0.01108); news o Fear & Greed 10-14 potwierdza, \u017ce rynek jest w panice.",
-  "rule": "r_96 < -0.004 and r_16 < -0.00122 and vol_ratio < 1",
-  "why": "Sygna\u0142 kupna jest akceptowany tylko przy btc_r96 < -0.01097, ale rejekcja na r_96 > -0.004 i r_16 > -0.00122 by\u0142a ju\u017c odrzucona. Nowa regu\u0142a dodaje vol_ratio < 1 jako warunek: bot kupuje w oknie, w kt\u00f3rym kr\u00f3tkoterminowa zmienno\u015b\u0107 ro\u015bnie wzgl\u0119dem d\u0142ugoterminowej \u2014 czyli w panice, gdzie kr\u00f3tkie odwr\u00f3",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "762f5dd3c6": {
-  "name": "Rejection: momentum rank 24h i 7d oba poni\u017cej mediana",
-  "source": "internet research: B\u0142\u0119dy botu: rank_r96 i rank_r672 to cechy z najwi\u0119ksz\u0105 \u015bredni\u0105 strat\u0105; news Decrypt o 'Trenches' i memecoinach pokazuje, \u017ce ranking momentum jest cz\u0119sto fa\u0142szywy.",
-  "rule": "rank_r96 < 0.3 and rank_r672 < 0.3 and rel_r96 < -0.005",
-  "why": "Bot kupuje tylko przy rank_r96 < 0.3 i rank_r672 < 0.3, ale odrzuca\u0142 ju\u017c rel_r96 > -0.005 i rel_r96 < -0.005 z dd_7d < -0.05. Nowa regu\u0142a dodaje rel_r96 < -0.005 jako warunek, co eliminuje sygna\u0142y, gdzie coin jest s\u0142abszy ni\u017c Bitcoin \u2014 dok\u0142adnie w oknie, w kt\u00f3rym straty s\u0105 najwi\u0119ksze.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "6de32681fa": {
-  "name": "Odrzu\u0107 sygna\u0142, gdy kr\u00f3tki momentum i \u015brednia 200 ju\u017c spadaj\u0105",
-  "source": "internet research: B\u0142\u0119dne sygna\u0142y: btc_r96, r_96, d_ema200 \u2014 wszystkie maj\u0105 ujemne \u015brednie straty; Cointelegraph o s\u0142abym rally pod $48,5K i Extreme Fear.",
-  "rule": "r_96 < -0.004 and d_ema200 < -0.00138 and r_32 < -0.00011",
-  "why": "Model kupuje na spadkach, ale kr\u00f3tkie spadki (r_96, r_32) i odst\u0119p od \u015bredniej 200 (d_ema200) to dok\u0142adnie cechy, kt\u00f3re ju\u017c kosztowa\u0142y kapita\u0142 \u2014 to t\u0142o, na kt\u00f3rym cena nie odrobi straty.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "95e94ae1a1": {
-  "name": "Panika i g\u0142\u0119boki oversell",
-  "source": "internet research: Cointelegraph: Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-  "rule": "rsi < 0.35 and r_96 < -0.02 and vol_ratio < 1",
-  "why": "RSI poni\u017cej 0.35 oznacza g\u0142\u0119boki oversell, a r_96 poni\u017cej -0.02 potwierdza spadkowy trend. vol_ratio poni\u017cej 1.0 oznacza, \u017ce kr\u00f3tkoterminowa zmienno\u015b\u0107 jest ni\u017csza ni\u017c d\u0142ugoterminowa, co sugeruje stabilizacj\u0119 rynku.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "f05fa262d8": {
-  "name": "Odrzu\u0107, gdy kr\u00f3tki i \u015bredni momentum s\u0105 negatywne",
-  "source": "internet research: B\u0142\u0119dne sygna\u0142y: btc_r16, d_ema50, d_ema200 \u2014 wszystkie z ujemnymi \u015brednimi strat.",
-  "rule": "btc_r16 < -0.002 and d_ema50 < -0.005 and d_ema200 < -0.005",
-  "why": "Model kupuje na spadkach, ale kr\u00f3tki momentum (btc_r16) i \u015brednie 50/200 (d_ema50, d_ema200) to cechy, kt\u00f3re ju\u017c kosztowa\u0142y kapita\u0142 \u2014 to t\u0142o, na kt\u00f3rym cena nie odrobi straty.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "c743e0d05a": {
-  "name": "Niski wolumen i brak momentum",
-  "source": "internet research: Bot's own mistakes: rank_r96, rel_r96, vz",
-  "rule": "vz < 0.5 and r_96 < -0.005 and rank_r96 < 0.3",
-  "why": "Niski wolumen (vz < 0.5) oznacza brak zainteresowania rynku, a niski rank_r96 (< 0.3) potwierdza brak momentum. To sygna\u0142, \u017ce rynek nie jest gotowy do wzrostu.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "4fe9896a5b": {
-  "name": "Panika to nie sygna\u0142 kupna",
-  "source": "internet research: Cointelegraph: Bitcoin taps $50K, Glassnode warns bottom may not be in; Fear & Greed 10-15; Lido validator breach; Coinbase exploit",
-  "rule": "r_96 < -0.006 and r_2016 > 0.02 and vol_ratio > 1.15",
-  "why": "Bot traci najwi\u0119cej na r_96 i r_2016 (\u22120.00282 / \u22120.181), a w panice ceny s\u0105 najni\u017cej informacyjnie \u2014 koszt weryfikacji ro\u015bnie, wi\u0119c sygna\u0142 \u201ekupuj na spadkach",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "b849c38f6c": {
-  "name": "Wysokie strachy i niskie p\u0142ynno\u015bci",
-  "source": "internet research: arXiv: Price of Being Right, Cointelegraph: Bitcoin went mainstream",
-  "rule": "r_96 < -0.00437 and vol_96 > 0.00107",
-  "why": "Czytanie arXiv: 'Price of Being Right' sugeruje, \u017ce cena nie jest pe\u0142nym informacj\u0105, co prowadzi do niskich poziom\u00f3w p\u0142ynno\u015bci. Wczoraj na Cointelegraph zauwa\u017cono, \u017ce Bitcoin wci\u0105\u017c jest w stanie strachu (16-14), co zwi\u0119ksza ryzyko obni\u017cenia. W zapisie b\u0142\u0119d\u00f3w botu, Bitcoin zyski w ci\u0105gu 24h (btc_r96)",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "739df5a01c": {
-  "name": "Ethereum i Lido: bezpiecze\u0144stwo",
-  "source": "internet research: arXiv: Store of Value, Cointelegraph: Lido operator Launchnodes",
-  "rule": "d_ema200 < -0.01507 and vz > 0.5404",
-  "why": "ArXiv 'Store of Value or Settlement Asset' pokazuje, \u017ce stabilne kryptowaluty s\u0105 kluczowe dla bezpiecze\u0144stwa. Wczoraj na Cointelegraph zauwa\u017cono, \u017ce Lido prze\u0142\u0105czy\u0142 si\u0119 z Ethereum, co sugeruje, \u017ce brak bezpiecze\u0144stwa w Ethereum mo\u017ce prowadzi\u0107 do obni\u017ce\u0144. W zapisie b\u0142\u0119d\u00f3w botu, Ethereum (d_ema200) by",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "0b9a4f8463": {
-  "name": "Ryzyko w trakcie obni\u017ce\u0144",
-  "source": "internet research: arXiv: Loss-Versus-Rebalancing, Cointelegraph: Bitcoin went mainstream",
-  "rule": "btc_r96 < -0.00437 and vol_ratio > 1.421",
-  "why": "ArXiv 'Loss-Versus-Rebalancing' pokazuje, \u017ce obni\u017cania w kryptowalutach s\u0105 zwi\u0105zane z brakiem p\u0142ynno\u015bci. Wczoraj na Cointelegraph zauwa\u017cono, \u017ce Bitcoin wci\u0105\u017c jest w stanie strachu (16-14), co zwi\u0119ksza ryzyko obni\u017cenia. W zapisie b\u0142\u0119d\u00f3w botu, Bitcoin zyski w ci\u0105gu 24h (btc_r96) by\u0142y niskie (avg -0.00",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "b900be84a7": {
-  "name": "Nie kupuj na spadkach, gdy zmienno\u015b\u0107 ro\u015bnie",
-  "source": "internet research: B\u0142\u0119dne sygna\u0142y: btc_r96 < -0.00437 i vol_ratio > 1.421; Fear & Greed w Extreme Fear (10-16).",
-  "rule": "r_96 < -0.00437 and vol_ratio < 1",
-  "why": "Spadek przy rosn\u0105cej zmienno\u015bci (vol_ratio > 1) oznacza panik\u0119, a nie okazj\u0119 \u2014 w warunkach hak\u00f3w i rekordowego strachu cena spada dalej zamiast odbija\u0107.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "a56c372eaa": {
-  "name": "Wra\u017cliwo\u015b\u0107 na zmiany rynkowe",
-  "source": "internet research: arXiv: State-Conditional Trading Behavior Across Onchain Execution Identities",
-  "rule": "vol_ratio > 1.421",
-  "why": "Z arXiv badania na temat zachowa\u0144 na rynku: adresy z transakcjami reaguj\u0105 r\u00f3\u017cnie na warunki rynkowe, co sugeruje, \u017ce modele z uwzgl\u0119dnieniem historii transakcji mog\u0105 poprawi\u0107 prognozy. W b\u0142\u0119dach botu: Bitcoin traci 0.00426 w 24h dla strat, co pokazuje brak stabilno\u015bci w kr\u00f3tkim terminie.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "e167a211d0": {
-  "name": "P\u0142ytno\u015b\u0107 w kryptowalutach",
-  "source": "internet research: Cointelegraph: Mt. Gox Wallets Move $1.66 Billion in Bitcoin",
-  "rule": "vz > 0.5401",
-  "why": "Z Cointelegraph: Mt. Gox przes\u0142a\u0142 34,358 BTC, co sugeruje ryzyko spadku w kryptowalutach. W b\u0142\u0119dach botu: Bitcoin traci 0.00989 w 4h dla strat, co pokazuje brak p\u0142ynno\u015bci w kr\u00f3tkim terminie.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "937ef14555": {
-  "name": "Ryzyko w stabilnych kryptowalutach",
-  "source": "internet research: arXiv: Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets",
-  "rule": "d_ema200 < -0.02795",
-  "why": "Z arXiv: Stabilne kryptowaluty jako \u015brodki p\u0142atnicze vs. zasob\u00f3w warto\u015bci. W b\u0142\u0119dach botu: Bitcoin traci 0.02742 w 24h dla strat, co pokazuje brak p\u0142ynno\u015bci w kr\u00f3tkim terminie.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "5d887f6a88": {
-  "name": "Filtracja na realn\u0105 zmienno\u015b\u0107 i koszt",
-  "source": "internet research: Badanie 'How Much Does the Fill Model Matter?' pokaza\u0142o, \u017ce naiwny fill model zawy\u017ca zysk strategii o ~55% (BTCUSDT: +341 vs -191 USDT).",
-  "rule": "vol_ratio < 0.95 and atr < 0.004 and r_96 < -0.008",
-  "why": "W warunkach paniki (Extreme Fear) kr\u00f3tkie ruchy s\u0105 drogie w handlu. Ograniczenie sygna\u0142\u00f3w do niskiej zmienno\u015bci i niskiej ATR ogranicza straty na kosztach i fa\u0142szywych sygna\u0142ach.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "8516ce2c22": {
-  "name": "Filtracja na g\u0142\u0119bok\u0105 panik\u0119",
-  "source": "internet research: Badanie 'What Backtests Cannot See' pokaza\u0142o, \u017ce sygna\u0142y w warunkach paniki maj\u0105 niski signal-to-noise ratio i s\u0105 trudne do rozr\u00f3\u017cnienia od szumu.",
-  "rule": "r_96 < -0.025 and r_2016 < -0.02 and vol_ratio < 1",
-  "why": "W warunkach paniki (Extreme Fear) kr\u00f3tkie ruchy s\u0105 drogie w handlu. Ograniczenie sygna\u0142\u00f3w do niskiej zmienno\u015bci i niskiej ATR ogranicza straty na kosztach i fa\u0142szywych sygna\u0142ach.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "2e8b86e149": {
-  "name": "Filtracja na panik\u0119 i nisk\u0105 p\u0142ynno\u015b\u0107",
-  "source": "internet research: Badanie 'How Much Does the Fill Model Matter?' pokaza\u0142o, \u017ce w warunkach paniki (Extreme Fear) kr\u00f3tkie ruchy s\u0105 drogie w handlu i sygna\u0142y s\u0105 trudne do rozr\u00f3\u017cnienia od szumu.",
-  "rule": "r_96 < -0.015 and r_288 < -0.03 and vz < 0.7",
-  "why": "W warunkach paniki (Extreme Fear) kr\u00f3tkie ruchy s\u0105 drogie w handlu. Ograniczenie sygna\u0142\u00f3w do niskiej zmienno\u015bci i niskiej ATR ogranicza straty na kosztach i fa\u0142szywych sygna\u0142ach.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "5cae4b736c": {
-  "name": "Kr\u00f3tkie spadki = fa\u0142szywy momentum",
-  "source": "internet research: Babypips 'Boredom Trades: How to Avoid Overtrading in Thin Markets' oraz 'What Backtests Cannot See'",
-  "rule": "r_1 < -0.002 and r_2 < -0.001 and r_4 < -0.001",
-  "why": "W warunkach paniki kr\u00f3tkie spadki (15-60 min) cz\u0119sto s\u0105 wynikiem cienkiej p\u0142ynno\u015bci, a nie realnego momentum. Bot kupuje w spadkach BTC, ale kr\u00f3tkie spadki w panice s\u0105 najbardziej zniekszta\u0142cone i naj\u0142atwiej do handlu fa\u0142szywego momentum.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "df7c1d5c2d": {
-  "name": "Panika + niska p\u0142ynno\u015b\u0107 = unikaj",
-  "source": "internet research: Cointelegraph 'Bitcoin price tests $49K as markets brace for Fed minutes' oraz 'How Much Does the Fill Model Matter?'",
-  "rule": "vz < 0.5 and vol_ratio < 0.9 and r_16 < -0.005",
-  "why": "W panice (Fear & Greed 10-16) i niskiej p\u0142ynno\u015bci (vz < 0.5) bot kupuje w momentach, gdy fill mo\u017ce by\u0107 znacznie gorszy ni\u017c oczekiwano. Niska p\u0142ynno\u015b\u0107 + spadki = ryzyko fa\u0142szywego momentum.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "ef9b20f21f": {
-  "name": "Spadki BTC + relatywne s\u0142abo\u015b\u0107 = unikaj",
-  "source": "internet research: Babypips 'Bitcoin 2026 Recap & What Could Shape 2027' oraz 'Real Returns, Misleading Lessons'",
-  "rule": "r_96 < -0.01 and r_16 < -0.005 and rel_r96 < -0.01",
-  "why": "Bot kupuje w spadkach BTC, ale je\u015bli BTC spada i coin spada wzgl\u0119dem niego, to sygna\u0142 jest fa\u0142szywy. W panice (Fear & Greed 10-16) i spadkach BTC (btc_r96 < -0.01), relatywne s\u0142abo\u015b\u0107 (rel_r96 < -0.01) oznacza, \u017ce sygna\u0142 jest fa\u0142szywy.",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
  "b54589c6b9": {
   "name": "unikaj dd_7d <= -0.1521",
   "source": "own mistakes (auto)",
   "rule": "dd_7d > -0.15208",
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: distance below the 7-day high (0 = at the high)",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "f7de133a11": {
-  "name": "Panika to nie sygna\u0142 kupna",
-  "source": "internet research: Cointelegraph: Bitcoin walczy o $50K, Fear & Greed na poziomie 19 Extreme Fear; Babypips: Bitcoin 2026 Recap \u2014 dwa zawa\u0142y z d\u017awigni\u0105 i 45,27% spadku w roku; Babypips: Bitcoin active",
-  "rule": "rsi < 0.35 and dd_7d < -0.05 and vz < 0.5",
-  "why": "W warunkach ekstremalnego strachu i spadaj\u0105cego aktywnego adresu, ka\u017cdy sygna\u0142 kupna na kr\u00f3tkim horyzoncie jest testowany przez dalsz\u0105 panik\u0119. RSI poni\u017cej 35 (dolna granica typowego zakresu) plus odst\u0119p poni\u017cej 5% od 7-dniowego maksimum i wolumen poni\u017cej 50% \u015bredniej 24h oznacza, \u017ce rynek nie ma jes",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "e5f7e08265": {
-  "name": "D\u0142ugie spadki to nie odrobocenie",
-  "source": "internet research: Babypips: Bitcoin 2026 Recap & What Could Shape 2027 \u2014 Bitcoin spad\u0142 45,27% w 2026 roku po dw\u00f3ch zawa\u0142ach z d\u017awigni\u0105; Decrypt: How AI and Quantum Fears Crashed Bitcoin in 2026 \u2014 Bit",
-  "rule": "r_96 < -0.02 and r_16 < -0.004 and d_ema200 < -0.02",
-  "why": "Bot ju\u017c odrzuci\u0142 pojedyncze warunki r_96 < -0.01, r_96 < -0.025 i d_ema200 < -0.02795, ale nie po\u0142\u0105czy\u0142 ich w jeden sp\u00f3jny filtr. D\u0142ugie spadki na 24h (poni\u017cej -2%), na 4h (poni\u017cej -0.4%) oraz g\u0142\u0119boka dysproporcja wzgl\u0119dem \u015bredniej 200-candle (poni\u017cej -2%) to dzi\u015b standard, a nie sygna\u0142 odrobocenia ",
-  "gain": 0.0,
-  "tested_at": 1798749020284,
-  "model_version": 172,
-  "adopted": false
- },
- "1aee74edf1": {
-  "name": "Korelacja z BTC decyduje",
-  "source": "internet research: Babypips: Bitcoin 2026 Recap \u2014 Bitcoin spad\u0142 45,27% w 2026 roku; Cointelegraph: Bitcoin battles for $50K as US stocks fall; Decrypt: How AI and Quantum Fears Crashed Bitcoin in 2026",
-  "rule": "r_96 < -0.015 and r_672 < -0.05 and rel_r672 < -0.02",
-  "why": "W warunkach globalnego strachu o AI i quantum, krypto porusza si\u0119 w tandemie z Bitcoinem \u2014 rel_r672 poni\u017cej -2% i r_672 poni\u017cej -5% oznaczaj\u0105, \u017ce spadki s\u0105 strukturalne, nie lokalne. Bot ju\u017c odrzuci\u0142 r_672 > -0.13511, ale nie uwzgl\u0119dni\u0142 korelacji z BTC, kt\u00f3ra w warunkach paniki decyduje, czy sygna\u0142 ",
   "gain": 0.0,
   "tested_at": 1798749020284,
   "model_version": 172,
@@ -797,6 +407,396 @@
   "gain": 0.0,
   "tested_at": 1798749020284,
   "model_version": 172,
+  "adopted": false
+ },
+ "496608e4fe": {
+  "name": "Wolna volatywno\u015b\u0107 24h",
+  "source": "internet research: arXiv: Oligopolistic Kyle Models, Decrypt: Crypto Thefts Topped $10B",
+  "rule": "vol_96 > 0.003",
+  "why": "Z bada\u0144 arXiv na temat modeli Kylea i dynamicznych ryzyk, vol_96 > 0.003 oznacza wysoki ryzyko. W b\u0142\u0119dach botu, btc_r96 < -0.01231 i rel_r672 < -0.01085 by\u0142y zbyt cz\u0119sto przewidywane, ale vol_96 > 0.003 zwi\u0119ksza ryzyko ataku North Korea, co zgodnie z Decrypt jest kluczowe dla dzi\u015b.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "973d462d43": {
+  "name": "Wysoka zmienno\u015b\u0107 w kr\u00f3tkim czasie",
+  "source": "internet research: arXiv research: On the Geometry of Signal-Driven Allocations",
+  "rule": "r_96 < -0.01231 and r_16 > 0.00602",
+  "why": "W ostatnich 24 godzinach (r_96) i 4 godzinach (r_16) obserwuje si\u0119 zbyt du\u017c\u0105 zmienno\u015b\u0107, co zwi\u0119ksza ryzyko dla botu. Zgodnie z badaniami, gdy r_96 < -0.01231 i r_16 > 0.00602, bot nie dzia\u0142a poprawnie. Wskazuje na brak stabilno\u015bci w sygnalach.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "ea20a1c6f8": {
+  "name": "Niski RSI",
+  "source": "internet research: arXiv",
+  "rule": "rsi < 0.6",
+  "why": "Z b\u0142\u0119d\u00f3w: rsi > 0.6 w 16% losowych transakcji. RSI < 0.6 oznacza, \u017ce cena jest nadmiernie obci\u0105\u017cona, co zwi\u0119ksza ryzyko. \u0179r\u00f3d\u0142o: [arXiv] On the Geometry of Signal-Driven Allocations: zbyt wysokie ryzyko w przypadku zbyt du\u017cych b\u0142\u0119d\u00f3w w sygnalach.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "00fb7c9c27": {
+  "name": "Daleki od 7-dniowego maximum",
+  "source": "internet research: arXiv research: TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting",
+  "rule": "dd_7d < -0.1589",
+  "why": "W ostatnich 7 dniach (dd_7d) obserwuje si\u0119 zbyt du\u017c\u0105 odleg\u0142o\u015b\u0107 od maximum, co sugeruje, \u017ce cena jest w stanie spadku. Wskazuje na brak stabilno\u015bci w sygnalach i potencjalne straty.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "0240648a51": {
+  "name": "Wzrost wolumenu BTC",
+  "source": "internet research: Decrypt",
+  "rule": "vz > 0.54",
+  "why": "Z ostatnich b\u0142\u0119d\u00f3w: BTC_r96 < -0.01231 i rel_r672 < -0.01085 sugeruj\u0105, \u017ce wzrost wolumenu (vz > 0.54) mo\u017ce zredukowa\u0107 ryzyko z powodu atak\u00f3w North Korea. \u0179r\u00f3d\u0142o: [Decrypt] Crypto Thefts Topped a Record $10 Billion w 2026 z North Korea.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "49fcadb334": {
+  "name": "Bitcoin w d\u00f3\u0142 24h",
+  "source": "internet research: arXiv: Building AI Agents for Nonstationary Environments, Decrypt: Bitcoin Whale Moves $23M",
+  "rule": "btc_r96 < -0.01231",
+  "why": "W b\u0142\u0119dach botu, btc_r96 < -0.01231 by\u0142o zbyt cz\u0119sto przewidywane, ale z Decrypt: Bitcoin Whale Moves $23M po 15 latach, Bitcoin wci\u0105\u017c jest bezpieczny. Zmniejszenie ryzyka przez btc_r96 < -0.01231 zgodnie z arXiv na temat Kylea i dynamicznych ryzyk.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": true
+ },
+ "7346e187bc": {
+  "name": "Ryzyko North Korea",
+  "source": "internet research: Decrypt: Crypto Thefts Topped $10B, arXiv: On the Geometry of Signal-Driven Allocations",
+  "rule": "vol_96 > 0.003 and dd_7d < -0.1589",
+  "why": "Z Decrypt: North Korea Can Drain Crypto w ci\u0105gu minut, vol_96 > 0.003 zwi\u0119ksza ryzyko ataku. W b\u0142\u0119dach botu, dd_7d < -0.1589 by\u0142o zbyt cz\u0119sto przewidywane, ale North Korea prowadzi ataki na $10B. Zgodnie z arXiv na temat modeli Kylea, volatywno\u015b\u0107 zwi\u0119ksza ryzyko.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "0f32c4a3a4": {
+  "name": "Odrzu\u0107 sygna\u0142y w panice i na spadkowym momentum",
+  "source": "internet research: W\u0142asne b\u0142\u0119dy: r_96 < -0.01231 i vol_96 > 0.0024 (aktywna strategia) oraz dd_7d < -0.1589 \u2014 wszystkie przynios\u0142y straty; dzi\u015b Fear & Greed 6-12 Extreme Fear, BTC_r96 \u2248 -0.027, r_672 ",
+  "rule": "r_96 > -0.004 and vol_96 < 0.0024 and rsi < 0.55",
+  "why": "Model kupuje w momentach, gdy rynek jest ju\u017c w panice i spadki s\u0105 silne \u2014 to dok\u0142adnie moment, w kt\u00f3rym cena ma dalszy dojazd. Ograniczenie do r_96 > -0.004, vol_96 < 0.0024 i rsi < 0.55 odrzuca sygna\u0142y z nadmiernego popytu i z rosn\u0105cej zmienno\u015bci, co jest zgodne z w\u0142asnymi b\u0142\u0119dami.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "c12619fcfa": {
+  "name": "Wymagaj struktury trendu i unikaj kupna w dolnej cz\u0119\u015bci zakresu",
+  "source": "internet research: W\u0142asne b\u0142\u0119dy: dd_7d < -0.1589 i vol_96 > 0.003 \u2014 sygna\u0142y z g\u0142\u0119bokiego spadku i rosn\u0105cej zmienno\u015bci przynios\u0142y straty; dzi\u015b BTC_r96 \u2248 -0.027, rel_r96 \u2248 -0.024.",
+  "rule": "d_ema50 > -0.005 and d_ema200 > -0.005 and bb < 0.1",
+  "why": "Kupno w dolnej cz\u0119\u015bci zakresu (bb < 0.1) z negatywnym momentum wzgl\u0119dem \u015brednich EMA50 i EMA200 to sygna\u0142, kt\u00f3ry model generuje w momentach, gdy cena ma dalszy dojazd. Wymaganie d_ema50 > -0.005 i d_ema200 > -0.005 odrzuca sygna\u0142y z nadmiernego popytu i z silnym spadkiem w kr\u00f3tkim horyzoncie.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "22fe1d84a7": {
+  "name": "Wymagaj relatywnego momentum i unikaj sygna\u0142\u00f3w na wysokim wolumenie",
+  "source": "internet research: W\u0142asne b\u0142\u0119dy: rank_r96 < 0.3, vz > 0.54 i vol_96 > 0.003 \u2014 wszystkie przynios\u0142y straty; dzi\u015b BTC_r96 \u2248 -0.027, rel_r96 \u2248 -0.024, Fear & Greed 6-12 Extreme Fear.",
+  "rule": "rank_r96 > 0.4 and rel_r96 > -0.005 and vz < 0.6",
+  "why": "Model kupuje na niskim rankingu momentum i wysokim wolumenie \u2014 to sygna\u0142y z nadmiernego popytu i z rosn\u0105cej zmienno\u015bci, kt\u00f3re przynios\u0142y straty. Wymaganie rank_r96 > 0.4, rel_r96 > -0.005 i vz < 0.6 odrzuca sygna\u0142y z nadmiernego popytu i z silnym spadkiem w kr\u00f3tkim horyzoncie.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "0ae5f21e45": {
+  "name": "Panika BTC \u2014 filtr",
+  "source": "internet research: B\u0142\u0105d botu: w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni, straty s\u0105 najwi\u0119ksze; Decrypt: 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K; Fear & Greed ",
+  "rule": "rel_r96 < -0.005 and dd_7d < -0.05 and r_96 < -0.005",
+  "why": "Bot kupuje w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni \u2014 to dok\u0142adnie kontekst, w kt\u00f3rym jego sygna\u0142y trac\u0105 pieni\u0105dze. W tym oknie BTC ma rekordowe pozycje futures i wi\u0119kszo\u015b\u0107 BTC jest w straty, wi\u0119c d\u017awiga i korelacja z BTC s\u0105 ryzykiem.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "4d744f7832": {
+  "name": "Rank momentum \u2014 filtr",
+  "source": "internet research: B\u0142\u0105d botu: rank_r96 < 0.3 i rank_r672 < 0.3 to cz\u0119ste w stratnych sygna\u0142ach; Decrypt: 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K.",
+  "rule": "rank_r96 < 0.3 and rank_r672 < 0.3",
+  "why": "Bot kupuje w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni \u2014 to dok\u0142adnie kontekst, w kt\u00f3rym jego sygna\u0142y trac\u0105 pieni\u0105dze. W tym oknie BTC ma rekordowe pozycje futures i wi\u0119kszo\u015b\u0107 BTC jest w straty, wi\u0119c d\u017awiga i korelacja z BTC s\u0105 ryzykiem.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "555268e225": {
+  "name": "Panika BTC \u2014 filtr",
+  "source": "internet research: B\u0142\u0105d botu: w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni, straty s\u0105 najwi\u0119ksze; Decrypt: 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K; Fear & Greed ",
+  "rule": "vz < 0.5 and vol_ratio < 0.9 and r_96 < -0.005",
+  "why": "Bot kupuje w oknie, w kt\u00f3rym BTC spad\u0142 24h i jest poni\u017cej \u015bredniej 7 dni \u2014 to dok\u0142adnie kontekst, w kt\u00f3rym jego sygna\u0142y trac\u0105 pieni\u0105dze. W tym oknie BTC ma rekordowe pozycje futures i wi\u0119kszo\u015b\u0107 BTC jest w straty, wi\u0119c d\u017awiga i korelacja z BTC s\u0105 ryzykiem.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "8aac11d6bb": {
+  "name": "Rejection: kr\u00f3tki impuls ro\u015bnie, ale d\u0142ugoterminowy trend jest wci\u0105\u017c ujemny",
+  "source": "internet research: B\u0142\u0119dy botu: btc_r96 i r_96 to g\u0142\u00f3wne cechy z najwi\u0119ksz\u0105 \u015bredni\u0105 strat\u0105 (-0.00279 i -0.01108); news o Fear & Greed 10-14 potwierdza, \u017ce rynek jest w panice.",
+  "rule": "r_96 < -0.004 and r_16 < -0.00122 and vol_ratio < 1",
+  "why": "Sygna\u0142 kupna jest akceptowany tylko przy btc_r96 < -0.01097, ale rejekcja na r_96 > -0.004 i r_16 > -0.00122 by\u0142a ju\u017c odrzucona. Nowa regu\u0142a dodaje vol_ratio < 1 jako warunek: bot kupuje w oknie, w kt\u00f3rym kr\u00f3tkoterminowa zmienno\u015b\u0107 ro\u015bnie wzgl\u0119dem d\u0142ugoterminowej \u2014 czyli w panice, gdzie kr\u00f3tkie odwr\u00f3",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "762f5dd3c6": {
+  "name": "Rejection: momentum rank 24h i 7d oba poni\u017cej mediana",
+  "source": "internet research: B\u0142\u0119dy botu: rank_r96 i rank_r672 to cechy z najwi\u0119ksz\u0105 \u015bredni\u0105 strat\u0105; news Decrypt o 'Trenches' i memecoinach pokazuje, \u017ce ranking momentum jest cz\u0119sto fa\u0142szywy.",
+  "rule": "rank_r96 < 0.3 and rank_r672 < 0.3 and rel_r96 < -0.005",
+  "why": "Bot kupuje tylko przy rank_r96 < 0.3 i rank_r672 < 0.3, ale odrzuca\u0142 ju\u017c rel_r96 > -0.005 i rel_r96 < -0.005 z dd_7d < -0.05. Nowa regu\u0142a dodaje rel_r96 < -0.005 jako warunek, co eliminuje sygna\u0142y, gdzie coin jest s\u0142abszy ni\u017c Bitcoin \u2014 dok\u0142adnie w oknie, w kt\u00f3rym straty s\u0105 najwi\u0119ksze.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "6de32681fa": {
+  "name": "Odrzu\u0107 sygna\u0142, gdy kr\u00f3tki momentum i \u015brednia 200 ju\u017c spadaj\u0105",
+  "source": "internet research: B\u0142\u0119dne sygna\u0142y: btc_r96, r_96, d_ema200 \u2014 wszystkie maj\u0105 ujemne \u015brednie straty; Cointelegraph o s\u0142abym rally pod $48,5K i Extreme Fear.",
+  "rule": "r_96 < -0.004 and d_ema200 < -0.00138 and r_32 < -0.00011",
+  "why": "Model kupuje na spadkach, ale kr\u00f3tkie spadki (r_96, r_32) i odst\u0119p od \u015bredniej 200 (d_ema200) to dok\u0142adnie cechy, kt\u00f3re ju\u017c kosztowa\u0142y kapita\u0142 \u2014 to t\u0142o, na kt\u00f3rym cena nie odrobi straty.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "95e94ae1a1": {
+  "name": "Panika i g\u0142\u0119boki oversell",
+  "source": "internet research: Cointelegraph: Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+  "rule": "rsi < 0.35 and r_96 < -0.02 and vol_ratio < 1",
+  "why": "RSI poni\u017cej 0.35 oznacza g\u0142\u0119boki oversell, a r_96 poni\u017cej -0.02 potwierdza spadkowy trend. vol_ratio poni\u017cej 1.0 oznacza, \u017ce kr\u00f3tkoterminowa zmienno\u015b\u0107 jest ni\u017csza ni\u017c d\u0142ugoterminowa, co sugeruje stabilizacj\u0119 rynku.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "f05fa262d8": {
+  "name": "Odrzu\u0107, gdy kr\u00f3tki i \u015bredni momentum s\u0105 negatywne",
+  "source": "internet research: B\u0142\u0119dne sygna\u0142y: btc_r16, d_ema50, d_ema200 \u2014 wszystkie z ujemnymi \u015brednimi strat.",
+  "rule": "btc_r16 < -0.002 and d_ema50 < -0.005 and d_ema200 < -0.005",
+  "why": "Model kupuje na spadkach, ale kr\u00f3tki momentum (btc_r16) i \u015brednie 50/200 (d_ema50, d_ema200) to cechy, kt\u00f3re ju\u017c kosztowa\u0142y kapita\u0142 \u2014 to t\u0142o, na kt\u00f3rym cena nie odrobi straty.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "c743e0d05a": {
+  "name": "Niski wolumen i brak momentum",
+  "source": "internet research: Bot's own mistakes: rank_r96, rel_r96, vz",
+  "rule": "vz < 0.5 and r_96 < -0.005 and rank_r96 < 0.3",
+  "why": "Niski wolumen (vz < 0.5) oznacza brak zainteresowania rynku, a niski rank_r96 (< 0.3) potwierdza brak momentum. To sygna\u0142, \u017ce rynek nie jest gotowy do wzrostu.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "4fe9896a5b": {
+  "name": "Panika to nie sygna\u0142 kupna",
+  "source": "internet research: Cointelegraph: Bitcoin taps $50K, Glassnode warns bottom may not be in; Fear & Greed 10-15; Lido validator breach; Coinbase exploit",
+  "rule": "r_96 < -0.006 and r_2016 > 0.02 and vol_ratio > 1.15",
+  "why": "Bot traci najwi\u0119cej na r_96 i r_2016 (\u22120.00282 / \u22120.181), a w panice ceny s\u0105 najni\u017cej informacyjnie \u2014 koszt weryfikacji ro\u015bnie, wi\u0119c sygna\u0142 \u201ekupuj na spadkach",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "b849c38f6c": {
+  "name": "Wysokie strachy i niskie p\u0142ynno\u015bci",
+  "source": "internet research: arXiv: Price of Being Right, Cointelegraph: Bitcoin went mainstream",
+  "rule": "r_96 < -0.00437 and vol_96 > 0.00107",
+  "why": "Czytanie arXiv: 'Price of Being Right' sugeruje, \u017ce cena nie jest pe\u0142nym informacj\u0105, co prowadzi do niskich poziom\u00f3w p\u0142ynno\u015bci. Wczoraj na Cointelegraph zauwa\u017cono, \u017ce Bitcoin wci\u0105\u017c jest w stanie strachu (16-14), co zwi\u0119ksza ryzyko obni\u017cenia. W zapisie b\u0142\u0119d\u00f3w botu, Bitcoin zyski w ci\u0105gu 24h (btc_r96)",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "739df5a01c": {
+  "name": "Ethereum i Lido: bezpiecze\u0144stwo",
+  "source": "internet research: arXiv: Store of Value, Cointelegraph: Lido operator Launchnodes",
+  "rule": "d_ema200 < -0.01507 and vz > 0.5404",
+  "why": "ArXiv 'Store of Value or Settlement Asset' pokazuje, \u017ce stabilne kryptowaluty s\u0105 kluczowe dla bezpiecze\u0144stwa. Wczoraj na Cointelegraph zauwa\u017cono, \u017ce Lido prze\u0142\u0105czy\u0142 si\u0119 z Ethereum, co sugeruje, \u017ce brak bezpiecze\u0144stwa w Ethereum mo\u017ce prowadzi\u0107 do obni\u017ce\u0144. W zapisie b\u0142\u0119d\u00f3w botu, Ethereum (d_ema200) by",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "0b9a4f8463": {
+  "name": "Ryzyko w trakcie obni\u017ce\u0144",
+  "source": "internet research: arXiv: Loss-Versus-Rebalancing, Cointelegraph: Bitcoin went mainstream",
+  "rule": "btc_r96 < -0.00437 and vol_ratio > 1.421",
+  "why": "ArXiv 'Loss-Versus-Rebalancing' pokazuje, \u017ce obni\u017cania w kryptowalutach s\u0105 zwi\u0105zane z brakiem p\u0142ynno\u015bci. Wczoraj na Cointelegraph zauwa\u017cono, \u017ce Bitcoin wci\u0105\u017c jest w stanie strachu (16-14), co zwi\u0119ksza ryzyko obni\u017cenia. W zapisie b\u0142\u0119d\u00f3w botu, Bitcoin zyski w ci\u0105gu 24h (btc_r96) by\u0142y niskie (avg -0.00",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "b900be84a7": {
+  "name": "Nie kupuj na spadkach, gdy zmienno\u015b\u0107 ro\u015bnie",
+  "source": "internet research: B\u0142\u0119dne sygna\u0142y: btc_r96 < -0.00437 i vol_ratio > 1.421; Fear & Greed w Extreme Fear (10-16).",
+  "rule": "r_96 < -0.00437 and vol_ratio < 1",
+  "why": "Spadek przy rosn\u0105cej zmienno\u015bci (vol_ratio > 1) oznacza panik\u0119, a nie okazj\u0119 \u2014 w warunkach hak\u00f3w i rekordowego strachu cena spada dalej zamiast odbija\u0107.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "a56c372eaa": {
+  "name": "Wra\u017cliwo\u015b\u0107 na zmiany rynkowe",
+  "source": "internet research: arXiv: State-Conditional Trading Behavior Across Onchain Execution Identities",
+  "rule": "vol_ratio > 1.421",
+  "why": "Z arXiv badania na temat zachowa\u0144 na rynku: adresy z transakcjami reaguj\u0105 r\u00f3\u017cnie na warunki rynkowe, co sugeruje, \u017ce modele z uwzgl\u0119dnieniem historii transakcji mog\u0105 poprawi\u0107 prognozy. W b\u0142\u0119dach botu: Bitcoin traci 0.00426 w 24h dla strat, co pokazuje brak stabilno\u015bci w kr\u00f3tkim terminie.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "e167a211d0": {
+  "name": "P\u0142ytno\u015b\u0107 w kryptowalutach",
+  "source": "internet research: Cointelegraph: Mt. Gox Wallets Move $1.66 Billion in Bitcoin",
+  "rule": "vz > 0.5401",
+  "why": "Z Cointelegraph: Mt. Gox przes\u0142a\u0142 34,358 BTC, co sugeruje ryzyko spadku w kryptowalutach. W b\u0142\u0119dach botu: Bitcoin traci 0.00989 w 4h dla strat, co pokazuje brak p\u0142ynno\u015bci w kr\u00f3tkim terminie.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "937ef14555": {
+  "name": "Ryzyko w stabilnych kryptowalutach",
+  "source": "internet research: arXiv: Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets",
+  "rule": "d_ema200 < -0.02795",
+  "why": "Z arXiv: Stabilne kryptowaluty jako \u015brodki p\u0142atnicze vs. zasob\u00f3w warto\u015bci. W b\u0142\u0119dach botu: Bitcoin traci 0.02742 w 24h dla strat, co pokazuje brak p\u0142ynno\u015bci w kr\u00f3tkim terminie.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "5d887f6a88": {
+  "name": "Filtracja na realn\u0105 zmienno\u015b\u0107 i koszt",
+  "source": "internet research: Badanie 'How Much Does the Fill Model Matter?' pokaza\u0142o, \u017ce naiwny fill model zawy\u017ca zysk strategii o ~55% (BTCUSDT: +341 vs -191 USDT).",
+  "rule": "vol_ratio < 0.95 and atr < 0.004 and r_96 < -0.008",
+  "why": "W warunkach paniki (Extreme Fear) kr\u00f3tkie ruchy s\u0105 drogie w handlu. Ograniczenie sygna\u0142\u00f3w do niskiej zmienno\u015bci i niskiej ATR ogranicza straty na kosztach i fa\u0142szywych sygna\u0142ach.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "8516ce2c22": {
+  "name": "Filtracja na g\u0142\u0119bok\u0105 panik\u0119",
+  "source": "internet research: Badanie 'What Backtests Cannot See' pokaza\u0142o, \u017ce sygna\u0142y w warunkach paniki maj\u0105 niski signal-to-noise ratio i s\u0105 trudne do rozr\u00f3\u017cnienia od szumu.",
+  "rule": "r_96 < -0.025 and r_2016 < -0.02 and vol_ratio < 1",
+  "why": "W warunkach paniki (Extreme Fear) kr\u00f3tkie ruchy s\u0105 drogie w handlu. Ograniczenie sygna\u0142\u00f3w do niskiej zmienno\u015bci i niskiej ATR ogranicza straty na kosztach i fa\u0142szywych sygna\u0142ach.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "2e8b86e149": {
+  "name": "Filtracja na panik\u0119 i nisk\u0105 p\u0142ynno\u015b\u0107",
+  "source": "internet research: Badanie 'How Much Does the Fill Model Matter?' pokaza\u0142o, \u017ce w warunkach paniki (Extreme Fear) kr\u00f3tkie ruchy s\u0105 drogie w handlu i sygna\u0142y s\u0105 trudne do rozr\u00f3\u017cnienia od szumu.",
+  "rule": "r_96 < -0.015 and r_288 < -0.03 and vz < 0.7",
+  "why": "W warunkach paniki (Extreme Fear) kr\u00f3tkie ruchy s\u0105 drogie w handlu. Ograniczenie sygna\u0142\u00f3w do niskiej zmienno\u015bci i niskiej ATR ogranicza straty na kosztach i fa\u0142szywych sygna\u0142ach.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "5cae4b736c": {
+  "name": "Kr\u00f3tkie spadki = fa\u0142szywy momentum",
+  "source": "internet research: Babypips 'Boredom Trades: How to Avoid Overtrading in Thin Markets' oraz 'What Backtests Cannot See'",
+  "rule": "r_1 < -0.002 and r_2 < -0.001 and r_4 < -0.001",
+  "why": "W warunkach paniki kr\u00f3tkie spadki (15-60 min) cz\u0119sto s\u0105 wynikiem cienkiej p\u0142ynno\u015bci, a nie realnego momentum. Bot kupuje w spadkach BTC, ale kr\u00f3tkie spadki w panice s\u0105 najbardziej zniekszta\u0142cone i naj\u0142atwiej do handlu fa\u0142szywego momentum.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "df7c1d5c2d": {
+  "name": "Panika + niska p\u0142ynno\u015b\u0107 = unikaj",
+  "source": "internet research: Cointelegraph 'Bitcoin price tests $49K as markets brace for Fed minutes' oraz 'How Much Does the Fill Model Matter?'",
+  "rule": "vz < 0.5 and vol_ratio < 0.9 and r_16 < -0.005",
+  "why": "W panice (Fear & Greed 10-16) i niskiej p\u0142ynno\u015bci (vz < 0.5) bot kupuje w momentach, gdy fill mo\u017ce by\u0107 znacznie gorszy ni\u017c oczekiwano. Niska p\u0142ynno\u015b\u0107 + spadki = ryzyko fa\u0142szywego momentum.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "ef9b20f21f": {
+  "name": "Spadki BTC + relatywne s\u0142abo\u015b\u0107 = unikaj",
+  "source": "internet research: Babypips 'Bitcoin 2026 Recap & What Could Shape 2027' oraz 'Real Returns, Misleading Lessons'",
+  "rule": "r_96 < -0.01 and r_16 < -0.005 and rel_r96 < -0.01",
+  "why": "Bot kupuje w spadkach BTC, ale je\u015bli BTC spada i coin spada wzgl\u0119dem niego, to sygna\u0142 jest fa\u0142szywy. W panice (Fear & Greed 10-16) i spadkach BTC (btc_r96 < -0.01), relatywne s\u0142abo\u015b\u0107 (rel_r96 < -0.01) oznacza, \u017ce sygna\u0142 jest fa\u0142szywy.",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "f7de133a11": {
+  "name": "Panika to nie sygna\u0142 kupna",
+  "source": "internet research: Cointelegraph: Bitcoin walczy o $50K, Fear & Greed na poziomie 19 Extreme Fear; Babypips: Bitcoin 2026 Recap \u2014 dwa zawa\u0142y z d\u017awigni\u0105 i 45,27% spadku w roku; Babypips: Bitcoin active",
+  "rule": "rsi < 0.35 and dd_7d < -0.05 and vz < 0.5",
+  "why": "W warunkach ekstremalnego strachu i spadaj\u0105cego aktywnego adresu, ka\u017cdy sygna\u0142 kupna na kr\u00f3tkim horyzoncie jest testowany przez dalsz\u0105 panik\u0119. RSI poni\u017cej 35 (dolna granica typowego zakresu) plus odst\u0119p poni\u017cej 5% od 7-dniowego maksimum i wolumen poni\u017cej 50% \u015bredniej 24h oznacza, \u017ce rynek nie ma jes",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "e5f7e08265": {
+  "name": "D\u0142ugie spadki to nie odrobocenie",
+  "source": "internet research: Babypips: Bitcoin 2026 Recap & What Could Shape 2027 \u2014 Bitcoin spad\u0142 45,27% w 2026 roku po dw\u00f3ch zawa\u0142ach z d\u017awigni\u0105; Decrypt: How AI and Quantum Fears Crashed Bitcoin in 2026 \u2014 Bit",
+  "rule": "r_96 < -0.02 and r_16 < -0.004 and d_ema200 < -0.02",
+  "why": "Bot ju\u017c odrzuci\u0142 pojedyncze warunki r_96 < -0.01, r_96 < -0.025 i d_ema200 < -0.02795, ale nie po\u0142\u0105czy\u0142 ich w jeden sp\u00f3jny filtr. D\u0142ugie spadki na 24h (poni\u017cej -2%), na 4h (poni\u017cej -0.4%) oraz g\u0142\u0119boka dysproporcja wzgl\u0119dem \u015bredniej 200-candle (poni\u017cej -2%) to dzi\u015b standard, a nie sygna\u0142 odrobocenia ",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "1aee74edf1": {
+  "name": "Korelacja z BTC decyduje",
+  "source": "internet research: Babypips: Bitcoin 2026 Recap \u2014 Bitcoin spad\u0142 45,27% w 2026 roku; Cointelegraph: Bitcoin battles for $50K as US stocks fall; Decrypt: How AI and Quantum Fears Crashed Bitcoin in 2026",
+  "rule": "r_96 < -0.015 and r_672 < -0.05 and rel_r672 < -0.02",
+  "why": "W warunkach globalnego strachu o AI i quantum, krypto porusza si\u0119 w tandemie z Bitcoinem \u2014 rel_r672 poni\u017cej -2% i r_672 poni\u017cej -5% oznaczaj\u0105, \u017ce spadki s\u0105 strukturalne, nie lokalne. Bot ju\u017c odrzuci\u0142 r_672 > -0.13511, ale nie uwzgl\u0119dni\u0142 korelacji z BTC, kt\u00f3ra w warunkach paniki decyduje, czy sygna\u0142 ",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "11a280b7c5": {
+  "name": "unikaj dd_7d <= -0.1474",
+  "source": "own mistakes (auto)",
+  "rule": "dd_7d > -0.14743",
+  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: distance below the 7-day high (0 = at the high)",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "25dd3d8351": {
+  "name": "unikaj r_672 <= -0.13",
+  "source": "own mistakes (auto)",
+  "rule": "r_672 > -0.13004",
+  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 7 days",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "a2b31507d5": {
+  "name": "unikaj vz <= 0.3984",
+  "source": "own mistakes (auto)",
+  "rule": "vz > 0.39837",
+  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: trading volume vs 24h average (0.69 = normal, higher = busier)",
+  "gain": 0.0,
+  "tested_at": 1798792642600,
+  "model_version": 173,
   "adopted": false
  }
 }
