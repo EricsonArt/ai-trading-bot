@@ -1,34 +1,4 @@
 {
- "3626e0bf99": {
-  "name": "Ryzyko wolumenu",
-  "source": "internet research: Cointelegraph: Hylo offers 10% bounty",
-  "rule": "vz < 0.5",
-  "why": "Z Cointelegraph: exploit Solana i wzrost wolumenu. Bot straci\u0142 pieni\u0105dze w sytuacjach, gdzie wolumen by\u0142 wysoki (vz > 0.8). Wskaz\u00f3wka: unikaj sygna\u0142\u00f3w, gdy wolumen jest poni\u017cej 0.5 (normalny zakres 0.26-1.1).",
-  "gain": 0.0,
-  "tested_at": 1798337195987,
-  "model_version": 163,
-  "adopted": false
- },
- "d7d0dc43b7": {
-  "name": "unikaj r_96 >= 0.003776",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.00378",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798337195987,
-  "model_version": 163,
-  "adopted": false
- },
- "d19fdba852": {
-  "name": "unikaj btc_r96 >= 0.01417",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.01417",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798381855931,
-  "model_version": 164,
-  "adopted": false
- },
  "3ead44d95f": {
   "name": "unikaj btc_r96 >= 0.006929",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: trading volume vs 24h average (0.69 = normal, higher = busier)",
   "gain": 0.0,
   "tested_at": 1798792642600,
+  "model_version": 173,
+  "adopted": false
+ },
+ "432a2562f5": {
+  "name": "Odrzu\u0107 sygna\u0142 w oknie 4h, gdy zmienno\u015b\u0107 24h jest niska",
+  "source": "internet research: Cointelegraph: BTC poni\u017cej 50K, ETF-y z wyprzeda\u017cami, Decrypt: panika z AI/quantum; bot traci na r_16 i r_96",
+  "rule": "r_16 < -0.002 and r_96 < -0.01231 and vol_96 < 0.00295",
+  "why": "Panika z 2026 r. by\u0142a nap\u0119dzana nag\u0142ymi informacjami (AI, quantum), a nie fundamentem. W oknie 4h spadki na tle niskiej zmienno\u015bci 24h to raczej wyciskanie z paniki ni\u017c pocz\u0105tek odwr\u00f3cenia \u2014 bot powinien czeka\u0107 na potwierdzenie.",
+  "gain": 0.0,
+  "tested_at": 1798813541840,
+  "model_version": 173,
+  "adopted": false
+ },
+ "ddcc207dfc": {
+  "name": "Wymagaj spadku 7-dniowego, nie tylko 24h",
+  "source": "internet research: Bot traci na r_16 i r_96; research: apparent predictability gaps",
+  "rule": "r_16 < -0.002 and r_96 < -0.01231 and r_672 < -0.05",
+  "why": "Kr\u00f3tkie okno 24h daje fa\u0142szywe sygna\u0142y w panice. Spadek 7-dniowy (-0.05) oddziela realn\u0105 korekcj\u0119 od chwilowego wyciskania, co jest zgodne z badaniami o fa\u0142szywej przewidywalno\u015bci luk.",
+  "gain": 0.0,
+  "tested_at": 1798813541840,
+  "model_version": 173,
+  "adopted": false
+ },
+ "d005bc2d48": {
+  "name": "Odrzu\u0107 sygna\u0142 przy niskiej wolumenie",
+  "source": "internet research: Bot traci na r_16 i r_96; research: cost of waiting",
+  "rule": "r_16 < -0.002 and r_96 < -0.01231 and vz < 0.5",
+  "why": "Niski wolumen przy spadku 4h oznacza brak potwierdzenia \u2014 to typowy scenariusz paniki bez p\u0142ynno\u015bci. Badania o kosztach czekania pokazuj\u0105, \u017ce wycena zysk\u00f3w jest zniekszta\u0142cona przez op\u00f3\u017anienia i koszty.",
+  "gain": 0.0,
+  "tested_at": 1798813541840,
   "model_version": 173,
   "adopted": false
  }
