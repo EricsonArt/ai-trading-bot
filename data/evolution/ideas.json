@@ -1,34 +1,4 @@
 {
- "3d1ea21e99": {
-  "name": "unikaj btc_r96 >= 0.01411",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.01411",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798437026892,
-  "model_version": 165,
-  "adopted": false
- },
- "399dea07c9": {
-  "name": "unikaj r_96 >= 0.01298",
-  "source": "own mistakes (auto)",
-  "rule": "r_96 < 0.01298",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798437026892,
-  "model_version": 165,
-  "adopted": false
- },
- "506b732780": {
-  "name": "unikaj btc_r96 >= 0.01355",
-  "source": "own mistakes (auto)",
-  "rule": "btc_r96 < 0.01355",
-  "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: Bitcoin return over the last 24 hours",
-  "gain": 0.0,
-  "tested_at": 1798481351919,
-  "model_version": 166,
-  "adopted": false
- },
  "8ec20c75fe": {
   "name": "unikaj r_96 >= 0.01153",
   "source": "own mistakes (auto)",
@@ -796,6 +766,36 @@
   "why": "Stratne sygna\u0142y najbardziej r\u00f3\u017cni\u0142y si\u0119 tym: return over the last 24 hours",
   "gain": 0.0,
   "tested_at": 1798880051396,
+  "model_version": 175,
+  "adopted": false
+ },
+ "c739994051": {
+  "name": "Korekta bez odzysku \u2014 weryfikacja impulsu",
+  "source": "internet research: B\u0142\u0105d botu: r_96 < -0.01 i r_16 < -0.005 (ostatnio odrzucone) oraz r_96 < -0.02 i r_16 < -0.004 i d_ema200 < -0.02 (ostatnio odrzucone).",
+  "rule": "r_96 < -0.02 and r_16 < -0.005 and r_4 < -0.0015",
+  "why": "Odrzucone ju\u017c same, ale brakowa\u0142o w nich kr\u00f3tkiego impulsu r_4 i warunku rosn\u0105cej zmienno\u015bci. W danych stratowych r_96 i r_16 mia\u0142y \u015brednio -0.0397 i -0.0146 \u2014 to nie powolne przecenienie, tylko aktywny krach. Dodanie r_4 < -0.0015 i vol_16 > 0.004 odrzuca sygna\u0142y, kt\u00f3re spad\u0142y powoli (tyle, co wida",
+  "gain": 0.0,
+  "tested_at": 1798886168496,
+  "model_version": 175,
+  "adopted": false
+ },
+ "853648956a": {
+  "name": "Odwr\u00f3cenie trendu bez potwierdzenia",
+  "source": "internet research: B\u0142\u0105d botu: r_96 < -0.015 i r_672 < -0.05 i rel_r672 < -0.02 (ostatnio odrzucone) oraz r_96 < -0.02 i r_16 < -0.004 i d_ema200 < -0.02 (ostatnio odrzucone).",
+  "rule": "r_96 < -0.012 and r_16 < -0.003 and d_ema200 < -0.01",
+  "why": "Odrzucone ju\u017c, ale ich wsp\u00f3lny problem to kupowanie na dnie bez potwierdzenia odwr\u00f3cenia. W danych stratowych r_672 mia\u0142o \u015brednio -0.1009 \u2014 to 7 dni spadku, nie odzysk. Dodanie d_ema200 < -0.01 (mi\u0119kki pr\u00f3g, by nie zabi\u0107 sygna\u0142u) i dd_7d < -0.02 (odci\u0119cie sygna\u0142\u00f3w tu\u017c po szczycie) oraz r_32 > -0.005",
+  "gain": 0.0,
+  "tested_at": 1798886168496,
+  "model_version": 175,
+  "adopted": false
+ },
+ "011e708d6e": {
+  "name": "S\u0142abo\u015b\u0107 wzgl\u0119dna bez ryzyka paniki",
+  "source": "internet research: B\u0142\u0105d botu: r_96 < -0.01 i r_16 < -0.005 i rel_r96 < -0.01 (ostatnio odrzucone) oraz r_96 < -0.015 i r_672 < -0.05 i rel_r672 < -0.02 (ostatnio odrzucone).",
+  "rule": "r_96 < -0.008 and r_16 < -0.002 and rel_r96 < -0.004",
+  "why": "Odrzucone ju\u017c, ale rel_r96 < -0.01 by\u0142o zbyt surowe \u2014 w danych stratowych rel_r96 mia\u0142o \u015brednio -0.024, wi\u0119c odrzuca\u0142o wi\u0119kszo\u015b\u0107 sygna\u0142\u00f3w. Wym\u00f3g rank_r96 < 0.35 (s\u0142abo\u015b\u0107 wzgl\u0119dna) i rel_r96 < -0.004 (mi\u0119kki pr\u00f3g) odrzuca tylko sygna\u0142y, kt\u00f3re spadaj\u0105 razem z BTC (tyle, co wida\u0107 na 24h), bo w tym przy",
+  "gain": 0.0,
+  "tested_at": 1798886168496,
   "model_version": 175,
   "adopted": false
  }
